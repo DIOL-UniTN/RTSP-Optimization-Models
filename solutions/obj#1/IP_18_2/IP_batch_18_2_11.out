@@ -1,0 +1,1163 @@
+37 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 160342
+solved
+f_1 sum: 58.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 315.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  2901.0
+Time: 160425
+---------------------
+48 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 14360
+solved
+f_1 sum: 35.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 90.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1751.0
+Time: 14382
+---------------------
+59 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 19080
+solved
+f_1 sum: 56.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 21.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  2801.0
+Time: 19101
+---------------------
+70 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 15813
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 85.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 15834
+---------------------
+81 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 6921
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 13.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 6933
+---------------------
+92 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 23419
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 2.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 23446
+---------------------
+103 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8310
+solved
+f_1 sum: 35.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 46.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1751.0
+Time: 8326
+---------------------
+114 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 16097
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 48.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 16119
+---------------------
+125 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 12352
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 32.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 12373
+---------------------
+136 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 6179
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 13.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 6192
+---------------------
+147 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 20042
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 57.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 20069
+---------------------
+158 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 13832
+solved
+f_1 sum: 35.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 46.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1751.0
+Time: 13848
+---------------------
+169 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 14904
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 40.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 14926
+---------------------
+180 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 10735
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 32.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 10749
+---------------------
+189 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 4982
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 9.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 4993
+---------------------
+195 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 9704
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 27.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 9716
+---------------------
+201 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 2432
+solved
+f_1 sum: 20.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 6.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1001.0
+Time: 2439
+---------------------
+208 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 7151
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 50.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 7166
+---------------------
+217 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 7826
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 9.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 7843
+---------------------
+226 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 3524
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 9.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 3539
+---------------------
+232 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8711
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 27.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 8727
+---------------------
+238 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 2268
+solved
+f_1 sum: 20.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 6.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1001.0
+Time: 2275
+---------------------
+245 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 6709
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 50.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 6719
+---------------------
+254 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 6901
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 9.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 6913
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 4140
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 9.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1.0
+Time: 4155
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 10
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 10
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 10
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 10
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 10
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 10
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 9
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 9
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 10
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 10
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 9
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 9
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 9
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 9
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 9
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 9
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 7
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 7
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 7
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 7
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 9
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 9
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 7
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 7
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 10
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 10
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 7
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 7
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 9
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 9
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 10
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 10
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 10
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 10
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 11
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 11
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 10
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 10
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 7
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 7
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 9
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 9
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 8
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 8
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 9
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 10
+---------------------
+263 out of 263 patients
+Solving with CPLEX library version 22.01.01.00
+Time in milliseconds: 11
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 11
+---------------------
+New rows appended successfully to solutions/batch_ortools_CPLEX.csv!

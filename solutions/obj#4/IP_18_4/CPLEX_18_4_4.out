@@ -1,0 +1,56 @@
+Version identifier: 12.10.0.0 | 2019-11-26 | 843d4de
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Aggregator has done 11799 substitutions...
+Tried aggregator 3 times.
+MIP Presolve eliminated 1954581 rows and 2010471 columns.
+MIP Presolve modified 376118 coefficients.
+Aggregator did 11803 substitutions.
+Reduced MIP has 1343903 rows, 2598938 columns, and 13075757 nonzeros.
+Reduced MIP has 2581707 binaries, 17231 generals, 0 SOSs, and 0 indicators.
+Presolve time = 19.90 sec. (15867.29 ticks)
+Elapsed time = 39.43 sec. (10001.05 ticks) for 13% of probing (1107 vars fixed)
+Probing fixed 5978 vars, tightened 163 bounds.
+Probing time = 70.64 sec. (18235.63 ticks)
+Aggregator has done 790 substitutions...
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 8307 rows and 11328 columns.
+MIP Presolve modified 6 coefficients.
+Aggregator did 790 substitutions.
+Reduced MIP has 1334806 rows, 2586820 columns, and 13031640 nonzeros.
+Reduced MIP has 2569671 binaries, 17149 generals, 0 SOSs, and 0 indicators.
+Presolve time = 27.70 sec. (20367.65 ticks)
+Elapsed time = 33.23 sec. (10001.54 ticks) for 12% of probing (1447 vars fixed)
+Probing fixed 2382 vars, tightened 15 bounds.
+Probing time = 57.37 sec. (18577.91 ticks)
+Clique table members: 7075851.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 1048.75 sec. (396188.56 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0    35647.4167 18433                  35647.4167       54         
+
+GUB cover cuts applied:  41
+Clique cuts applied:  2
+Cover cuts applied:  16
+Flow cuts applied:  4
+Mixed integer rounding cuts applied:  49
+Zero-half cuts applied:  179
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             = 3601.75 sec. (1935019.26 ticks)
+Parallel b&c, 32 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 3601.75 sec. (1935019.26 ticks)
+Solver time: 3602.7229 seconds
+Solution status: 108 (time limit exceeded, no integer solution)
+New rows appended successfully to solutions/python_CPLEX.csv!

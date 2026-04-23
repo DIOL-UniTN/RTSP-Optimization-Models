@@ -1,0 +1,803 @@
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+Tried aggregator 1 time.
+LP Presolve eliminated 1562 rows and 7356 columns.
+Reduced LP has 2189 rows, 9669 columns, and 154998 nonzeros.
+Presolve time = 0.05 sec. (37.92 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =         11355.000000
+
+Dual simplex solved model.
+
+Solver time: 0.1893 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  89.90825772285461
+iteration: 75
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -8.0
+84 -4.0
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Iteration log . . .
+Iteration:     1   Scaled dual infeas =             0.000000
+Iteration:     2   Dual objective     =         11394.132275
+
+Dual simplex solved model.
+
+Solver time: 0.0750 seconds
+Solution status: 1 (optimal)
+iteration: 76
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0443 seconds
+Solution status: 1 (optimal)
+iteration: 77
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0509 seconds
+Solution status: 1 (optimal)
+iteration: 78
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0467 seconds
+Solution status: 1 (optimal)
+iteration: 79
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0504 seconds
+Solution status: 1 (optimal)
+iteration: 80
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0493 seconds
+Solution status: 1 (optimal)
+iteration: 81
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0437 seconds
+Solution status: 1 (optimal)
+iteration: 82
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0482 seconds
+Solution status: 1 (optimal)
+iteration: 83
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0582 seconds
+Solution status: 1 (optimal)
+iteration: 84
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0462 seconds
+Solution status: 1 (optimal)
+iteration: 85
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0955 seconds
+Solution status: 1 (optimal)
+iteration: 86
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0528 seconds
+Solution status: 1 (optimal)
+iteration: 87
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0575 seconds
+Solution status: 1 (optimal)
+iteration: 88
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0534 seconds
+Solution status: 1 (optimal)
+iteration: 89
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0732 seconds
+Solution status: 1 (optimal)
+iteration: 90
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+Solver time: 0.0602 seconds
+Solution status: 1 (optimal)
+iteration: 91
+0 -50.0
+1 -50.0
+2 -24.999999999999996
+4 -24.999999999999996
+5 -20.999999999999996
+6 -34.0
+7 -50.0
+8 -24.999999999999996
+9 -20.999999999999996
+10 -20.999999999999996
+11 -8.296296296296296
+12 -24.999999999999996
+13 -20.999999999999996
+14 -24.999999999999996
+15 -20.999999999999996
+16 -3.111111111111111
+17 -24.999999999999996
+18 -34.0
+19 -20.999999999999996
+20 -24.999999999999996
+21 -4.0
+22 -8.0
+34 -8.0
+38 -1.3333333333333335
+51 -4.0
+66 -4.0
+71 -4.0
+72 -10.857142857142858
+101 -4.0
+121 -2.6666666666666665
+122 -5.333333333333333
+134 -8.0
+138 -4.0
+Sub problem was not feasible
+During sub problem, the time limit has been reached
+Solving with MIP cause time limit exceeded
+Solver time: 0.8011 seconds
+Solution status: 101 (integer optimal solution)
+New rows appended successfully to solutions/python_CPLEX_CG.csv!

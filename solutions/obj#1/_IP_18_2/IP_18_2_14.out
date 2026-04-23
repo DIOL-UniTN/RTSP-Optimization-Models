@@ -1,0 +1,6405 @@
+alpha1 50
+alpha2 100
+alpha3 1
+alpha4 0
+alpha5 10
+alpha6 10
+Solving with CPLEX library version 22.01.01.00
+solved
+f_1 sum: 286.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 1217.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+14301.0
+1382085
+Patient 0
+Machine M3, Day 0, Window 1
+Fraction 0
+Machine M3, Day 5, Window 1
+Fraction 5
+Machine M3, Day 6, Window 1
+Fraction 6
+Machine M3, Day 8, Window 1
+Fraction 8
+Machine M3, Day 10, Window 1
+Fraction 10
+Machine M3, Day 12, Window 1
+Fraction 12
+Machine M3, Day 14, Window 1
+Fraction 14
+Machine M3, Day 15, Window 1
+Fraction 15
+Machine M3, Day 16, Window 1
+Fraction 16
+Machine M3, Day 17, Window 1
+Fraction 17
+Machine M3, Day 18, Window 1
+Fraction 18
+Machine M3, Day 19, Window 1
+Fraction 19
+Machine M3, Day 21, Window 1
+Fraction 21
+Machine M9, Day 1, Window 1
+Fraction 1
+Machine M9, Day 2, Window 1
+Fraction 2
+Machine M9, Day 3, Window 1
+Fraction 3
+Machine M9, Day 4, Window 1
+Fraction 4
+Machine M9, Day 7, Window 1
+Fraction 7
+Machine M9, Day 9, Window 1
+Fraction 9
+Machine M9, Day 11, Window 1
+Fraction 11
+Machine M9, Day 13, Window 1
+Fraction 13
+Machine M9, Day 20, Window 1
+Fraction 20
+Patient 1
+Machine M10, Day 0, Window 0
+Fraction 0
+Machine M10, Day 1, Window 0
+Fraction 1
+Patient 2
+Machine M8, Day 0, Window 1
+Fraction 0
+Machine M8, Day 1, Window 1
+Fraction 1
+Machine M8, Day 2, Window 1
+Fraction 2
+Machine M8, Day 3, Window 1
+Fraction 3
+Machine M8, Day 4, Window 1
+Fraction 4
+Machine M8, Day 5, Window 1
+Fraction 5
+Machine M8, Day 6, Window 1
+Fraction 6
+Machine M8, Day 7, Window 1
+Fraction 7
+Machine M8, Day 8, Window 1
+Fraction 8
+Patient 3
+Machine M5, Day 1, Window 1
+Fraction 1
+Machine M5, Day 3, Window 1
+Fraction 3
+Machine M5, Day 4, Window 1
+Fraction 4
+Machine M5, Day 5, Window 1
+Fraction 5
+Machine M5, Day 6, Window 1
+Fraction 6
+Machine M5, Day 7, Window 1
+Fraction 7
+Machine M5, Day 8, Window 1
+Fraction 8
+Machine M5, Day 9, Window 1
+Fraction 9
+Machine M5, Day 11, Window 1
+Fraction 11
+Machine M5, Day 13, Window 1
+Fraction 13
+Machine M5, Day 14, Window 1
+Fraction 14
+Machine M5, Day 16, Window 1
+Fraction 16
+Machine M5, Day 19, Window 1
+Fraction 19
+Machine M5, Day 22, Window 1
+Fraction 22
+Machine M5, Day 23, Window 1
+Fraction 23
+Machine M6, Day 0, Window 1
+Fraction 0
+Machine M6, Day 2, Window 1
+Fraction 2
+Machine M6, Day 10, Window 1
+Fraction 10
+Machine M6, Day 12, Window 1
+Fraction 12
+Machine M6, Day 15, Window 1
+Fraction 15
+Machine M6, Day 17, Window 1
+Fraction 17
+Machine M6, Day 18, Window 1
+Fraction 18
+Machine M6, Day 20, Window 1
+Fraction 20
+Machine M6, Day 21, Window 1
+Fraction 21
+Machine M6, Day 24, Window 1
+Fraction 24
+Patient 4
+Machine M5, Day 3, Window 1
+Fraction 3
+Machine M5, Day 7, Window 1
+Fraction 7
+Machine M5, Day 8, Window 1
+Fraction 8
+Machine M5, Day 12, Window 1
+Fraction 12
+Machine M5, Day 13, Window 1
+Fraction 13
+Machine M5, Day 25, Window 1
+Fraction 25
+Machine M6, Day 0, Window 1
+Fraction 0
+Machine M6, Day 1, Window 1
+Fraction 1
+Machine M6, Day 2, Window 1
+Fraction 2
+Machine M6, Day 4, Window 1
+Fraction 4
+Machine M6, Day 5, Window 1
+Fraction 5
+Machine M6, Day 6, Window 1
+Fraction 6
+Machine M6, Day 9, Window 1
+Fraction 9
+Machine M6, Day 10, Window 1
+Fraction 10
+Machine M6, Day 11, Window 1
+Fraction 11
+Machine M6, Day 14, Window 1
+Fraction 14
+Machine M6, Day 15, Window 1
+Fraction 15
+Machine M6, Day 16, Window 1
+Fraction 16
+Machine M6, Day 17, Window 1
+Fraction 17
+Machine M6, Day 18, Window 1
+Fraction 18
+Machine M6, Day 19, Window 1
+Fraction 19
+Machine M6, Day 20, Window 1
+Fraction 20
+Machine M6, Day 21, Window 1
+Fraction 21
+Machine M6, Day 22, Window 1
+Fraction 22
+Machine M6, Day 23, Window 1
+Fraction 23
+Machine M6, Day 24, Window 1
+Fraction 24
+Patient 5
+Machine M4, Day 0, Window 1
+Fraction 0
+Machine M4, Day 1, Window 1
+Fraction 1
+Machine M4, Day 2, Window 1
+Fraction 2
+Machine M4, Day 3, Window 1
+Fraction 3
+Machine M4, Day 4, Window 1
+Fraction 4
+Machine M4, Day 5, Window 1
+Fraction 5
+Machine M4, Day 6, Window 1
+Fraction 6
+Machine M4, Day 7, Window 1
+Fraction 7
+Machine M4, Day 8, Window 1
+Fraction 8
+Patient 6
+Machine M1, Day 0, Window 1
+Fraction 0
+Machine M1, Day 1, Window 1
+Fraction 1
+Machine M1, Day 2, Window 1
+Fraction 2
+Machine M1, Day 3, Window 1
+Fraction 3
+Machine M1, Day 4, Window 1
+Fraction 4
+Machine M1, Day 5, Window 1
+Fraction 5
+Machine M1, Day 6, Window 1
+Fraction 6
+Machine M1, Day 7, Window 1
+Fraction 7
+Machine M1, Day 8, Window 1
+Fraction 8
+Machine M1, Day 9, Window 1
+Fraction 9
+Machine M1, Day 10, Window 1
+Fraction 10
+Machine M1, Day 11, Window 1
+Fraction 11
+Machine M1, Day 12, Window 1
+Fraction 12
+Patient 7
+Machine M4, Day 0, Window 1
+Fraction 0
+Machine M4, Day 1, Window 1
+Fraction 1
+Machine M4, Day 2, Window 1
+Fraction 2
+Machine M4, Day 3, Window 1
+Fraction 3
+Machine M4, Day 4, Window 1
+Fraction 4
+Machine M4, Day 5, Window 1
+Fraction 5
+Machine M4, Day 6, Window 1
+Fraction 6
+Machine M4, Day 7, Window 1
+Fraction 7
+Machine M4, Day 8, Window 1
+Fraction 8
+Patient 8
+Machine M2, Day 0, Window 1
+Fraction 0
+Machine M2, Day 1, Window 1
+Fraction 1
+Machine M2, Day 2, Window 1
+Fraction 2
+Patient 9
+Machine M5, Day 5, Window 0
+Fraction 5
+Machine M5, Day 6, Window 0
+Fraction 6
+Machine M5, Day 7, Window 0
+Fraction 7
+Machine M5, Day 8, Window 0
+Fraction 8
+Machine M6, Day 0, Window 0
+Fraction 0
+Machine M6, Day 1, Window 0
+Fraction 1
+Machine M6, Day 2, Window 0
+Fraction 2
+Machine M6, Day 3, Window 0
+Fraction 3
+Machine M6, Day 4, Window 0
+Fraction 4
+Patient 10
+Machine M2, Day 0, Window 0
+Fraction 0
+Machine M2, Day 1, Window 0
+Fraction 1
+Machine M2, Day 2, Window 0
+Fraction 2
+Machine M2, Day 3, Window 0
+Fraction 3
+Machine M2, Day 4, Window 0
+Fraction 4
+Machine M2, Day 5, Window 0
+Fraction 5
+Machine M2, Day 6, Window 0
+Fraction 6
+Machine M2, Day 7, Window 0
+Fraction 7
+Machine M2, Day 8, Window 0
+Fraction 8
+Machine M2, Day 9, Window 0
+Fraction 9
+Machine M2, Day 10, Window 0
+Fraction 10
+Machine M2, Day 11, Window 0
+Fraction 11
+Machine M2, Day 12, Window 0
+Fraction 12
+Machine M2, Day 13, Window 0
+Fraction 13
+Machine M2, Day 14, Window 0
+Fraction 14
+Machine M2, Day 15, Window 0
+Fraction 15
+Machine M2, Day 16, Window 0
+Fraction 16
+Machine M2, Day 17, Window 0
+Fraction 17
+Machine M2, Day 18, Window 0
+Fraction 18
+Machine M2, Day 19, Window 0
+Fraction 19
+Machine M2, Day 20, Window 0
+Fraction 20
+Machine M2, Day 21, Window 0
+Fraction 21
+Machine M2, Day 22, Window 0
+Fraction 22
+Machine M2, Day 23, Window 0
+Fraction 23
+Machine M2, Day 24, Window 0
+Fraction 24
+Machine M2, Day 25, Window 0
+Fraction 25
+Patient 11
+Machine M5, Day 0, Window 0
+Fraction 0
+Machine M5, Day 3, Window 0
+Fraction 3
+Machine M5, Day 4, Window 0
+Fraction 4
+Machine M5, Day 5, Window 0
+Fraction 5
+Machine M5, Day 6, Window 0
+Fraction 6
+Machine M5, Day 8, Window 0
+Fraction 8
+Machine M5, Day 10, Window 0
+Fraction 10
+Machine M5, Day 12, Window 0
+Fraction 12
+Machine M6, Day 1, Window 0
+Fraction 1
+Machine M6, Day 2, Window 0
+Fraction 2
+Machine M6, Day 7, Window 0
+Fraction 7
+Machine M6, Day 9, Window 0
+Fraction 9
+Machine M6, Day 11, Window 0
+Fraction 11
+Patient 12
+Machine M9, Day 0, Window 1
+Fraction 0
+Machine M9, Day 1, Window 1
+Fraction 1
+Machine M9, Day 2, Window 1
+Fraction 2
+Machine M9, Day 3, Window 1
+Fraction 3
+Machine M9, Day 4, Window 1
+Fraction 4
+Machine M9, Day 5, Window 1
+Fraction 5
+Machine M9, Day 6, Window 1
+Fraction 6
+Machine M9, Day 7, Window 1
+Fraction 7
+Machine M9, Day 8, Window 1
+Fraction 8
+Machine M9, Day 9, Window 1
+Fraction 9
+Machine M9, Day 10, Window 1
+Fraction 10
+Machine M9, Day 11, Window 1
+Fraction 11
+Machine M9, Day 12, Window 1
+Fraction 12
+Machine M9, Day 13, Window 1
+Fraction 13
+Machine M9, Day 14, Window 1
+Fraction 14
+Machine M9, Day 15, Window 1
+Fraction 15
+Machine M9, Day 16, Window 1
+Fraction 16
+Machine M9, Day 17, Window 1
+Fraction 17
+Machine M9, Day 18, Window 1
+Fraction 18
+Machine M9, Day 19, Window 1
+Fraction 19
+Machine M9, Day 20, Window 1
+Fraction 20
+Machine M9, Day 21, Window 1
+Fraction 21
+Machine M9, Day 22, Window 1
+Fraction 22
+Machine M9, Day 23, Window 1
+Fraction 23
+Patient 13
+Machine M8, Day 0, Window 1
+Fraction 0
+Machine M8, Day 1, Window 1
+Fraction 1
+Machine M8, Day 2, Window 1
+Fraction 2
+Machine M8, Day 3, Window 1
+Fraction 3
+Machine M8, Day 4, Window 1
+Fraction 4
+Machine M8, Day 5, Window 1
+Fraction 5
+Machine M8, Day 6, Window 1
+Fraction 6
+Machine M8, Day 7, Window 1
+Fraction 7
+Machine M8, Day 8, Window 1
+Fraction 8
+Patient 14
+Machine M4, Day 0, Window 1
+Fraction 0
+Machine M4, Day 1, Window 1
+Fraction 1
+Machine M4, Day 2, Window 1
+Fraction 2
+Patient 15
+Machine M8, Day 0, Window 0
+Fraction 0
+Machine M8, Day 1, Window 0
+Fraction 1
+Machine M8, Day 2, Window 0
+Fraction 2
+Patient 16
+Machine M7, Day 0, Window 1
+Fraction 0
+Machine M7, Day 1, Window 1
+Fraction 1
+Machine M7, Day 2, Window 1
+Fraction 2
+Patient 17
+Machine M1, Day 0, Window 1
+Fraction 0
+Machine M1, Day 1, Window 1
+Fraction 1
+Machine M1, Day 2, Window 1
+Fraction 2
+Machine M1, Day 3, Window 1
+Fraction 3
+Machine M1, Day 4, Window 1
+Fraction 4
+Machine M1, Day 5, Window 1
+Fraction 5
+Machine M1, Day 6, Window 1
+Fraction 6
+Machine M1, Day 7, Window 1
+Fraction 7
+Machine M1, Day 8, Window 1
+Fraction 8
+Patient 18
+Machine M10, Day 0, Window 1
+Fraction 0
+Machine M10, Day 1, Window 1
+Fraction 1
+Machine M10, Day 2, Window 1
+Fraction 2
+Machine M10, Day 3, Window 1
+Fraction 3
+Machine M10, Day 4, Window 1
+Fraction 4
+Machine M10, Day 5, Window 1
+Fraction 5
+Patient 19
+Machine M3, Day 0, Window 0
+Fraction 0
+Machine M3, Day 2, Window 0
+Fraction 2
+Machine M3, Day 4, Window 0
+Fraction 4
+Machine M3, Day 6, Window 0
+Fraction 6
+Machine M3, Day 7, Window 0
+Fraction 7
+Machine M3, Day 8, Window 0
+Fraction 8
+Machine M3, Day 9, Window 0
+Fraction 9
+Machine M3, Day 10, Window 0
+Fraction 10
+Machine M3, Day 11, Window 0
+Fraction 11
+Machine M3, Day 13, Window 0
+Fraction 13
+Machine M3, Day 17, Window 0
+Fraction 17
+Machine M3, Day 20, Window 0
+Fraction 20
+Machine M3, Day 25, Window 0
+Fraction 25
+Machine M9, Day 1, Window 0
+Fraction 1
+Machine M9, Day 3, Window 0
+Fraction 3
+Machine M9, Day 5, Window 0
+Fraction 5
+Machine M9, Day 12, Window 0
+Fraction 12
+Machine M9, Day 14, Window 0
+Fraction 14
+Machine M9, Day 15, Window 0
+Fraction 15
+Machine M9, Day 16, Window 0
+Fraction 16
+Machine M9, Day 18, Window 0
+Fraction 18
+Machine M9, Day 19, Window 0
+Fraction 19
+Machine M9, Day 21, Window 0
+Fraction 21
+Machine M9, Day 22, Window 0
+Fraction 22
+Machine M9, Day 23, Window 0
+Fraction 23
+Machine M9, Day 24, Window 0
+Fraction 24
+Patient 20
+Machine M3, Day 1, Window 1
+Fraction 1
+Machine M3, Day 4, Window 1
+Fraction 4
+Machine M3, Day 7, Window 1
+Fraction 7
+Machine M3, Day 8, Window 1
+Fraction 8
+Machine M3, Day 9, Window 1
+Fraction 9
+Machine M3, Day 11, Window 1
+Fraction 11
+Machine M3, Day 16, Window 1
+Fraction 16
+Machine M3, Day 18, Window 1
+Fraction 18
+Machine M3, Day 19, Window 1
+Fraction 19
+Machine M3, Day 22, Window 1
+Fraction 22
+Machine M3, Day 24, Window 1
+Fraction 24
+Machine M9, Day 0, Window 1
+Fraction 0
+Machine M9, Day 2, Window 1
+Fraction 2
+Machine M9, Day 3, Window 1
+Fraction 3
+Machine M9, Day 5, Window 1
+Fraction 5
+Machine M9, Day 6, Window 1
+Fraction 6
+Machine M9, Day 10, Window 1
+Fraction 10
+Machine M9, Day 12, Window 1
+Fraction 12
+Machine M9, Day 13, Window 1
+Fraction 13
+Machine M9, Day 14, Window 1
+Fraction 14
+Machine M9, Day 15, Window 1
+Fraction 15
+Machine M9, Day 17, Window 1
+Fraction 17
+Machine M9, Day 20, Window 1
+Fraction 20
+Machine M9, Day 21, Window 1
+Fraction 21
+Machine M9, Day 23, Window 1
+Fraction 23
+Machine M9, Day 25, Window 1
+Fraction 25
+Patient 21
+Machine M3, Day 1, Window 0
+Fraction 1
+Machine M3, Day 3, Window 0
+Fraction 3
+Machine M3, Day 7, Window 0
+Fraction 7
+Machine M3, Day 8, Window 0
+Fraction 8
+Machine M3, Day 9, Window 0
+Fraction 9
+Machine M3, Day 12, Window 0
+Fraction 12
+Machine M3, Day 14, Window 0
+Fraction 14
+Machine M3, Day 16, Window 0
+Fraction 16
+Machine M3, Day 17, Window 0
+Fraction 17
+Machine M3, Day 18, Window 0
+Fraction 18
+Machine M3, Day 19, Window 0
+Fraction 19
+Machine M3, Day 21, Window 0
+Fraction 21
+Machine M3, Day 25, Window 0
+Fraction 25
+Machine M9, Day 0, Window 0
+Fraction 0
+Machine M9, Day 2, Window 0
+Fraction 2
+Machine M9, Day 4, Window 0
+Fraction 4
+Machine M9, Day 5, Window 0
+Fraction 5
+Machine M9, Day 6, Window 0
+Fraction 6
+Machine M9, Day 10, Window 0
+Fraction 10
+Machine M9, Day 11, Window 0
+Fraction 11
+Machine M9, Day 13, Window 0
+Fraction 13
+Machine M9, Day 15, Window 0
+Fraction 15
+Machine M9, Day 20, Window 0
+Fraction 20
+Machine M9, Day 22, Window 0
+Fraction 22
+Machine M9, Day 23, Window 0
+Fraction 23
+Machine M9, Day 24, Window 0
+Fraction 24
+Patient 22
+Machine M10, Day 0, Window 0
+Fraction 0
+Machine M10, Day 1, Window 0
+Fraction 1
+Patient 23
+Machine M4, Day 0, Window 1
+Fraction 0
+Machine M4, Day 1, Window 1
+Fraction 1
+Machine M4, Day 2, Window 1
+Fraction 2
+Machine M4, Day 3, Window 1
+Fraction 3
+Machine M4, Day 4, Window 1
+Fraction 4
+Machine M4, Day 5, Window 1
+Fraction 5
+Machine M4, Day 6, Window 1
+Fraction 6
+Machine M4, Day 7, Window 1
+Fraction 7
+Machine M4, Day 8, Window 1
+Fraction 8
+Machine M4, Day 9, Window 1
+Fraction 9
+Machine M4, Day 10, Window 1
+Fraction 10
+Machine M4, Day 11, Window 1
+Fraction 11
+Machine M4, Day 12, Window 1
+Fraction 12
+Machine M4, Day 13, Window 1
+Fraction 13
+Machine M4, Day 14, Window 1
+Fraction 14
+Machine M4, Day 15, Window 1
+Fraction 15
+Machine M4, Day 16, Window 1
+Fraction 16
+Machine M4, Day 17, Window 1
+Fraction 17
+Machine M4, Day 18, Window 1
+Fraction 18
+Machine M4, Day 19, Window 1
+Fraction 19
+Machine M4, Day 20, Window 1
+Fraction 20
+Machine M4, Day 21, Window 1
+Fraction 21
+Machine M4, Day 22, Window 1
+Fraction 22
+Machine M4, Day 23, Window 1
+Fraction 23
+Machine M4, Day 24, Window 1
+Fraction 24
+Patient 24
+Machine M3, Day 1, Window 1
+Fraction 1
+Machine M3, Day 6, Window 1
+Fraction 6
+Machine M3, Day 7, Window 1
+Fraction 7
+Machine M3, Day 10, Window 1
+Fraction 10
+Machine M3, Day 11, Window 1
+Fraction 11
+Machine M3, Day 13, Window 1
+Fraction 13
+Machine M3, Day 16, Window 1
+Fraction 16
+Machine M3, Day 18, Window 1
+Fraction 18
+Machine M3, Day 19, Window 1
+Fraction 19
+Machine M3, Day 20, Window 1
+Fraction 20
+Machine M9, Day 0, Window 1
+Fraction 0
+Machine M9, Day 2, Window 1
+Fraction 2
+Machine M9, Day 3, Window 1
+Fraction 3
+Machine M9, Day 4, Window 1
+Fraction 4
+Machine M9, Day 5, Window 1
+Fraction 5
+Machine M9, Day 8, Window 1
+Fraction 8
+Machine M9, Day 9, Window 1
+Fraction 9
+Machine M9, Day 12, Window 1
+Fraction 12
+Machine M9, Day 14, Window 1
+Fraction 14
+Machine M9, Day 15, Window 1
+Fraction 15
+Machine M9, Day 17, Window 1
+Fraction 17
+Machine M9, Day 21, Window 1
+Fraction 21
+Patient 25
+Machine M7, Day 0, Window 1
+Fraction 0
+Machine M7, Day 1, Window 1
+Fraction 1
+Machine M7, Day 2, Window 1
+Fraction 2
+Patient 26
+Machine M5, Day 0, Window 1
+Fraction 0
+Machine M5, Day 3, Window 1
+Fraction 3
+Machine M5, Day 4, Window 1
+Fraction 4
+Machine M5, Day 6, Window 1
+Fraction 6
+Machine M5, Day 7, Window 1
+Fraction 7
+Machine M5, Day 8, Window 1
+Fraction 8
+Machine M5, Day 10, Window 1
+Fraction 10
+Machine M5, Day 11, Window 1
+Fraction 11
+Machine M5, Day 13, Window 1
+Fraction 13
+Machine M5, Day 14, Window 1
+Fraction 14
+Machine M5, Day 16, Window 1
+Fraction 16
+Machine M5, Day 17, Window 1
+Fraction 17
+Machine M5, Day 18, Window 1
+Fraction 18
+Machine M5, Day 20, Window 1
+Fraction 20
+Machine M5, Day 21, Window 1
+Fraction 21
+Machine M6, Day 1, Window 1
+Fraction 1
+Machine M6, Day 2, Window 1
+Fraction 2
+Machine M6, Day 5, Window 1
+Fraction 5
+Machine M6, Day 9, Window 1
+Fraction 9
+Machine M6, Day 12, Window 1
+Fraction 12
+Machine M6, Day 15, Window 1
+Fraction 15
+Machine M6, Day 19, Window 1
+Fraction 19
+Machine M6, Day 22, Window 1
+Fraction 22
+Machine M6, Day 23, Window 1
+Fraction 23
+Patient 27
+Machine M5, Day 4, Window 1
+Fraction 4
+Machine M5, Day 6, Window 1
+Fraction 6
+Machine M5, Day 7, Window 1
+Fraction 7
+Machine M5, Day 8, Window 1
+Fraction 8
+Machine M5, Day 9, Window 1
+Fraction 9
+Machine M5, Day 10, Window 1
+Fraction 10
+Machine M5, Day 12, Window 1
+Fraction 12
+Machine M5, Day 14, Window 1
+Fraction 14
+Machine M5, Day 17, Window 1
+Fraction 17
+Machine M5, Day 19, Window 1
+Fraction 19
+Machine M5, Day 22, Window 1
+Fraction 22
+Machine M6, Day 0, Window 1
+Fraction 0
+Machine M6, Day 1, Window 1
+Fraction 1
+Machine M6, Day 2, Window 1
+Fraction 2
+Machine M6, Day 3, Window 1
+Fraction 3
+Machine M6, Day 5, Window 1
+Fraction 5
+Machine M6, Day 11, Window 1
+Fraction 11
+Machine M6, Day 13, Window 1
+Fraction 13
+Machine M6, Day 15, Window 1
+Fraction 15
+Machine M6, Day 16, Window 1
+Fraction 16
+Machine M6, Day 18, Window 1
+Fraction 18
+Machine M6, Day 20, Window 1
+Fraction 20
+Machine M6, Day 21, Window 1
+Fraction 21
+Machine M6, Day 23, Window 1
+Fraction 23
+Machine M6, Day 24, Window 1
+Fraction 24
+Patient 28
+Machine M3, Day 2, Window 1
+Fraction 2
+Machine M3, Day 3, Window 1
+Fraction 3
+Machine M3, Day 4, Window 1
+Fraction 4
+Machine M3, Day 5, Window 1
+Fraction 5
+Machine M3, Day 6, Window 1
+Fraction 6
+Machine M3, Day 12, Window 1
+Fraction 12
+Machine M3, Day 13, Window 1
+Fraction 13
+Machine M3, Day 14, Window 1
+Fraction 14
+Machine M3, Day 15, Window 1
+Fraction 15
+Machine M3, Day 16, Window 1
+Fraction 16
+Machine M3, Day 18, Window 1
+Fraction 18
+Machine M3, Day 19, Window 1
+Fraction 19
+Machine M3, Day 21, Window 1
+Fraction 21
+Machine M3, Day 22, Window 1
+Fraction 22
+Machine M3, Day 23, Window 1
+Fraction 23
+Machine M3, Day 24, Window 1
+Fraction 24
+Machine M9, Day 0, Window 1
+Fraction 0
+Machine M9, Day 1, Window 1
+Fraction 1
+Machine M9, Day 7, Window 1
+Fraction 7
+Machine M9, Day 8, Window 1
+Fraction 8
+Machine M9, Day 9, Window 1
+Fraction 9
+Machine M9, Day 10, Window 1
+Fraction 10
+Machine M9, Day 11, Window 1
+Fraction 11
+Machine M9, Day 17, Window 1
+Fraction 17
+Machine M9, Day 20, Window 1
+Fraction 20
+Machine M9, Day 25, Window 1
+Fraction 25
+Patient 29
+Machine M3, Day 6, Window 1
+Fraction 5
+Machine M3, Day 12, Window 1
+Fraction 11
+Machine M3, Day 13, Window 1
+Fraction 12
+Machine M3, Day 14, Window 1
+Fraction 13
+Machine M3, Day 15, Window 1
+Fraction 14
+Machine M3, Day 16, Window 1
+Fraction 15
+Machine M3, Day 17, Window 1
+Fraction 16
+Machine M3, Day 18, Window 1
+Fraction 17
+Machine M3, Day 21, Window 1
+Fraction 20
+Machine M9, Day 1, Window 1
+Fraction 0
+Machine M9, Day 2, Window 1
+Fraction 1
+Machine M9, Day 3, Window 1
+Fraction 2
+Machine M9, Day 4, Window 1
+Fraction 3
+Machine M9, Day 5, Window 1
+Fraction 4
+Machine M9, Day 7, Window 1
+Fraction 6
+Machine M9, Day 8, Window 1
+Fraction 7
+Machine M9, Day 9, Window 1
+Fraction 8
+Machine M9, Day 10, Window 1
+Fraction 9
+Machine M9, Day 11, Window 1
+Fraction 10
+Machine M9, Day 19, Window 1
+Fraction 18
+Machine M9, Day 20, Window 1
+Fraction 19
+Patient 30
+Machine M5, Day 3, Window 0
+Fraction 2
+Machine M5, Day 14, Window 0
+Fraction 13
+Machine M5, Day 16, Window 0
+Fraction 15
+Machine M6, Day 1, Window 0
+Fraction 0
+Machine M6, Day 2, Window 0
+Fraction 1
+Machine M6, Day 4, Window 0
+Fraction 3
+Machine M6, Day 5, Window 0
+Fraction 4
+Machine M6, Day 6, Window 0
+Fraction 5
+Machine M6, Day 7, Window 0
+Fraction 6
+Machine M6, Day 8, Window 0
+Fraction 7
+Machine M6, Day 9, Window 0
+Fraction 8
+Machine M6, Day 10, Window 0
+Fraction 9
+Machine M6, Day 11, Window 0
+Fraction 10
+Machine M6, Day 12, Window 0
+Fraction 11
+Machine M6, Day 13, Window 0
+Fraction 12
+Machine M6, Day 15, Window 0
+Fraction 14
+Machine M6, Day 17, Window 0
+Fraction 16
+Machine M6, Day 18, Window 0
+Fraction 17
+Machine M6, Day 19, Window 0
+Fraction 18
+Machine M6, Day 20, Window 0
+Fraction 19
+Machine M6, Day 21, Window 0
+Fraction 20
+Machine M6, Day 22, Window 0
+Fraction 21
+Machine M6, Day 23, Window 0
+Fraction 22
+Machine M6, Day 24, Window 0
+Fraction 23
+Patient 31
+Machine M3, Day 7, Window 1
+Fraction 6
+Machine M3, Day 12, Window 1
+Fraction 11
+Machine M3, Day 13, Window 1
+Fraction 12
+Machine M3, Day 14, Window 1
+Fraction 13
+Machine M3, Day 15, Window 1
+Fraction 14
+Machine M3, Day 17, Window 1
+Fraction 16
+Machine M3, Day 18, Window 1
+Fraction 17
+Machine M3, Day 20, Window 1
+Fraction 19
+Machine M3, Day 22, Window 1
+Fraction 21
+Machine M9, Day 1, Window 1
+Fraction 0
+Machine M9, Day 2, Window 1
+Fraction 1
+Machine M9, Day 3, Window 1
+Fraction 2
+Machine M9, Day 4, Window 1
+Fraction 3
+Machine M9, Day 5, Window 1
+Fraction 4
+Machine M9, Day 6, Window 1
+Fraction 5
+Machine M9, Day 8, Window 1
+Fraction 7
+Machine M9, Day 9, Window 1
+Fraction 8
+Machine M9, Day 10, Window 1
+Fraction 9
+Machine M9, Day 11, Window 1
+Fraction 10
+Machine M9, Day 16, Window 1
+Fraction 15
+Machine M9, Day 19, Window 1
+Fraction 18
+Machine M9, Day 21, Window 1
+Fraction 20
+Patient 32
+Machine M7, Day 1, Window 0
+Fraction 0
+Machine M7, Day 2, Window 0
+Fraction 1
+Machine M7, Day 3, Window 0
+Fraction 2
+Machine M7, Day 4, Window 0
+Fraction 3
+Machine M7, Day 5, Window 0
+Fraction 4
+Machine M7, Day 6, Window 0
+Fraction 5
+Machine M7, Day 7, Window 0
+Fraction 6
+Machine M7, Day 8, Window 0
+Fraction 7
+Machine M7, Day 9, Window 0
+Fraction 8
+Machine M7, Day 10, Window 0
+Fraction 9
+Machine M7, Day 11, Window 0
+Fraction 10
+Machine M7, Day 12, Window 0
+Fraction 11
+Machine M7, Day 13, Window 0
+Fraction 12
+Machine M7, Day 14, Window 0
+Fraction 13
+Machine M7, Day 15, Window 0
+Fraction 14
+Machine M7, Day 16, Window 0
+Fraction 15
+Machine M7, Day 17, Window 0
+Fraction 16
+Machine M7, Day 18, Window 0
+Fraction 17
+Machine M7, Day 19, Window 0
+Fraction 18
+Machine M7, Day 20, Window 0
+Fraction 19
+Machine M7, Day 21, Window 0
+Fraction 20
+Machine M7, Day 22, Window 0
+Fraction 21
+Patient 33
+Machine M7, Day 1, Window 0
+Fraction 0
+Machine M7, Day 2, Window 0
+Fraction 1
+Machine M7, Day 3, Window 0
+Fraction 2
+Patient 34
+Machine M5, Day 3, Window 1
+Fraction 2
+Machine M6, Day 1, Window 1
+Fraction 0
+Machine M6, Day 2, Window 1
+Fraction 1
+Patient 35
+Machine M1, Day 1, Window 0
+Fraction 0
+Machine M1, Day 2, Window 0
+Fraction 1
+Machine M1, Day 3, Window 0
+Fraction 2
+Patient 36
+Machine M8, Day 1, Window 0
+Fraction 0
+Machine M8, Day 2, Window 0
+Fraction 1
+Machine M8, Day 3, Window 0
+Fraction 2
+Patient 37
+Machine M5, Day 3, Window 1
+Fraction 2
+Machine M5, Day 6, Window 1
+Fraction 5
+Machine M5, Day 7, Window 1
+Fraction 6
+Machine M5, Day 8, Window 1
+Fraction 7
+Machine M5, Day 10, Window 1
+Fraction 9
+Machine M5, Day 12, Window 1
+Fraction 11
+Machine M5, Day 15, Window 1
+Fraction 14
+Machine M6, Day 1, Window 1
+Fraction 0
+Machine M6, Day 2, Window 1
+Fraction 1
+Machine M6, Day 4, Window 1
+Fraction 3
+Machine M6, Day 5, Window 1
+Fraction 4
+Machine M6, Day 9, Window 1
+Fraction 8
+Machine M6, Day 11, Window 1
+Fraction 10
+Machine M6, Day 13, Window 1
+Fraction 12
+Machine M6, Day 14, Window 1
+Fraction 13
+Machine M6, Day 16, Window 1
+Fraction 15
+Machine M6, Day 17, Window 1
+Fraction 16
+Machine M6, Day 18, Window 1
+Fraction 17
+Machine M6, Day 19, Window 1
+Fraction 18
+Machine M6, Day 20, Window 1
+Fraction 19
+Machine M6, Day 21, Window 1
+Fraction 20
+Machine M6, Day 22, Window 1
+Fraction 21
+Patient 38
+Machine M10, Day 1, Window 0
+Fraction 0
+Machine M10, Day 2, Window 0
+Fraction 1
+Machine M10, Day 3, Window 0
+Fraction 2
+Patient 39
+Machine M3, Day 2, Window 1
+Fraction 1
+Machine M3, Day 3, Window 1
+Fraction 2
+Machine M3, Day 4, Window 1
+Fraction 3
+Machine M3, Day 5, Window 1
+Fraction 4
+Machine M3, Day 6, Window 1
+Fraction 5
+Machine M3, Day 7, Window 1
+Fraction 6
+Machine M3, Day 8, Window 1
+Fraction 7
+Machine M3, Day 9, Window 1
+Fraction 8
+Machine M3, Day 10, Window 1
+Fraction 9
+Machine M3, Day 11, Window 1
+Fraction 10
+Machine M3, Day 12, Window 1
+Fraction 11
+Machine M3, Day 13, Window 1
+Fraction 12
+Machine M3, Day 14, Window 1
+Fraction 13
+Machine M3, Day 15, Window 1
+Fraction 14
+Machine M3, Day 16, Window 1
+Fraction 15
+Machine M3, Day 17, Window 1
+Fraction 16
+Machine M3, Day 18, Window 1
+Fraction 17
+Machine M3, Day 19, Window 1
+Fraction 18
+Machine M3, Day 20, Window 1
+Fraction 19
+Machine M9, Day 1, Window 1
+Fraction 0
+Patient 40
+Machine M3, Day 3, Window 1
+Fraction 0
+Machine M3, Day 10, Window 1
+Fraction 7
+Machine M3, Day 12, Window 1
+Fraction 9
+Machine M3, Day 13, Window 1
+Fraction 10
+Machine M3, Day 15, Window 1
+Fraction 12
+Machine M3, Day 17, Window 1
+Fraction 14
+Machine M9, Day 4, Window 1
+Fraction 1
+Machine M9, Day 5, Window 1
+Fraction 2
+Machine M9, Day 6, Window 1
+Fraction 3
+Machine M9, Day 7, Window 1
+Fraction 4
+Machine M9, Day 8, Window 1
+Fraction 5
+Machine M9, Day 9, Window 1
+Fraction 6
+Machine M9, Day 11, Window 1
+Fraction 8
+Machine M9, Day 14, Window 1
+Fraction 11
+Machine M9, Day 16, Window 1
+Fraction 13
+Machine M9, Day 18, Window 1
+Fraction 15
+Machine M9, Day 19, Window 1
+Fraction 16
+Machine M9, Day 20, Window 1
+Fraction 17
+Machine M9, Day 21, Window 1
+Fraction 18
+Patient 41
+Machine M10, Day 3, Window 0
+Fraction 0
+Machine M10, Day 4, Window 0
+Fraction 1
+Machine M10, Day 5, Window 0
+Fraction 2
+Machine M10, Day 6, Window 0
+Fraction 3
+Patient 42
+Machine M5, Day 4, Window 0
+Fraction 1
+Machine M5, Day 6, Window 0
+Fraction 3
+Machine M5, Day 7, Window 0
+Fraction 4
+Machine M5, Day 8, Window 0
+Fraction 5
+Machine M5, Day 9, Window 0
+Fraction 6
+Machine M5, Day 10, Window 0
+Fraction 7
+Machine M5, Day 11, Window 0
+Fraction 8
+Machine M5, Day 13, Window 0
+Fraction 10
+Machine M5, Day 14, Window 0
+Fraction 11
+Machine M6, Day 3, Window 0
+Fraction 0
+Machine M6, Day 5, Window 0
+Fraction 2
+Machine M6, Day 12, Window 0
+Fraction 9
+Machine M6, Day 15, Window 0
+Fraction 12
+Patient 43
+Machine M3, Day 10, Window 1
+Fraction 7
+Machine M3, Day 12, Window 1
+Fraction 9
+Machine M3, Day 13, Window 1
+Fraction 10
+Machine M3, Day 15, Window 1
+Fraction 12
+Machine M3, Day 17, Window 1
+Fraction 14
+Machine M3, Day 20, Window 1
+Fraction 17
+Machine M3, Day 22, Window 1
+Fraction 19
+Machine M3, Day 23, Window 1
+Fraction 20
+Machine M3, Day 24, Window 1
+Fraction 21
+Machine M3, Day 25, Window 1
+Fraction 22
+Machine M9, Day 3, Window 1
+Fraction 0
+Machine M9, Day 4, Window 1
+Fraction 1
+Machine M9, Day 5, Window 1
+Fraction 2
+Machine M9, Day 6, Window 1
+Fraction 3
+Machine M9, Day 7, Window 1
+Fraction 4
+Machine M9, Day 8, Window 1
+Fraction 5
+Machine M9, Day 9, Window 1
+Fraction 6
+Machine M9, Day 11, Window 1
+Fraction 8
+Machine M9, Day 14, Window 1
+Fraction 11
+Machine M9, Day 16, Window 1
+Fraction 13
+Machine M9, Day 18, Window 1
+Fraction 15
+Machine M9, Day 19, Window 1
+Fraction 16
+Machine M9, Day 21, Window 1
+Fraction 18
+Machine M9, Day 26, Window 1
+Fraction 23
+Patient 44
+Machine M10, Day 3, Window 0
+Fraction 0
+Patient 45
+Machine M7, Day 2, Window 0
+Fraction 0
+Machine M7, Day 3, Window 0
+Fraction 1
+Machine M7, Day 4, Window 0
+Fraction 2
+Patient 46
+Machine M3, Day 3, Window 1
+Fraction 0
+Machine M3, Day 4, Window 1
+Fraction 1
+Machine M3, Day 5, Window 1
+Fraction 2
+Machine M3, Day 6, Window 1
+Fraction 3
+Machine M3, Day 7, Window 1
+Fraction 4
+Machine M3, Day 8, Window 1
+Fraction 5
+Machine M3, Day 9, Window 1
+Fraction 6
+Machine M3, Day 10, Window 1
+Fraction 7
+Machine M3, Day 11, Window 1
+Fraction 8
+Machine M3, Day 12, Window 1
+Fraction 9
+Machine M3, Day 13, Window 1
+Fraction 10
+Machine M3, Day 14, Window 1
+Fraction 11
+Machine M3, Day 18, Window 1
+Fraction 15
+Machine M3, Day 19, Window 1
+Fraction 16
+Machine M3, Day 20, Window 1
+Fraction 17
+Machine M3, Day 21, Window 1
+Fraction 18
+Machine M3, Day 22, Window 1
+Fraction 19
+Machine M3, Day 23, Window 1
+Fraction 20
+Machine M3, Day 24, Window 1
+Fraction 21
+Machine M9, Day 15, Window 1
+Fraction 12
+Machine M9, Day 16, Window 1
+Fraction 13
+Machine M9, Day 17, Window 1
+Fraction 14
+Patient 47
+Machine M5, Day 5, Window 0
+Fraction 2
+Machine M5, Day 8, Window 0
+Fraction 5
+Machine M5, Day 9, Window 0
+Fraction 6
+Machine M5, Day 13, Window 0
+Fraction 10
+Machine M5, Day 15, Window 0
+Fraction 12
+Machine M5, Day 16, Window 0
+Fraction 13
+Machine M5, Day 18, Window 0
+Fraction 15
+Machine M5, Day 23, Window 0
+Fraction 20
+Machine M5, Day 24, Window 0
+Fraction 21
+Machine M5, Day 25, Window 0
+Fraction 22
+Machine M5, Day 26, Window 0
+Fraction 23
+Machine M6, Day 3, Window 0
+Fraction 0
+Machine M6, Day 4, Window 0
+Fraction 1
+Machine M6, Day 6, Window 0
+Fraction 3
+Machine M6, Day 7, Window 0
+Fraction 4
+Machine M6, Day 10, Window 0
+Fraction 7
+Machine M6, Day 11, Window 0
+Fraction 8
+Machine M6, Day 12, Window 0
+Fraction 9
+Machine M6, Day 14, Window 0
+Fraction 11
+Machine M6, Day 17, Window 0
+Fraction 14
+Machine M6, Day 19, Window 0
+Fraction 16
+Machine M6, Day 20, Window 0
+Fraction 17
+Machine M6, Day 21, Window 0
+Fraction 18
+Machine M6, Day 22, Window 0
+Fraction 19
+Machine M6, Day 27, Window 0
+Fraction 24
+Machine M6, Day 28, Window 0
+Fraction 25
+Patient 48
+Machine M5, Day 3, Window 0
+Fraction 0
+Machine M5, Day 5, Window 0
+Fraction 2
+Machine M5, Day 7, Window 0
+Fraction 4
+Machine M5, Day 8, Window 0
+Fraction 5
+Machine M5, Day 10, Window 0
+Fraction 7
+Machine M5, Day 11, Window 0
+Fraction 8
+Machine M5, Day 12, Window 0
+Fraction 9
+Machine M5, Day 25, Window 0
+Fraction 22
+Machine M6, Day 4, Window 0
+Fraction 1
+Machine M6, Day 6, Window 0
+Fraction 3
+Machine M6, Day 9, Window 0
+Fraction 6
+Machine M6, Day 13, Window 0
+Fraction 10
+Machine M6, Day 14, Window 0
+Fraction 11
+Machine M6, Day 15, Window 0
+Fraction 12
+Machine M6, Day 16, Window 0
+Fraction 13
+Machine M6, Day 17, Window 0
+Fraction 14
+Machine M6, Day 18, Window 0
+Fraction 15
+Machine M6, Day 19, Window 0
+Fraction 16
+Machine M6, Day 20, Window 0
+Fraction 17
+Machine M6, Day 21, Window 0
+Fraction 18
+Machine M6, Day 22, Window 0
+Fraction 19
+Machine M6, Day 23, Window 0
+Fraction 20
+Machine M6, Day 24, Window 0
+Fraction 21
+Machine M6, Day 26, Window 0
+Fraction 23
+Patient 49
+Machine M10, Day 3, Window 1
+Fraction 0
+Machine M10, Day 4, Window 1
+Fraction 1
+Machine M10, Day 5, Window 1
+Fraction 2
+Machine M10, Day 6, Window 1
+Fraction 3
+Patient 50
+Machine M3, Day 2, Window 0
+Fraction 0
+Machine M3, Day 3, Window 0
+Fraction 1
+Machine M3, Day 4, Window 0
+Fraction 2
+Patient 51
+Machine M8, Day 3, Window 1
+Fraction 0
+Machine M8, Day 4, Window 1
+Fraction 1
+Machine M8, Day 5, Window 1
+Fraction 2
+Patient 52
+Machine M3, Day 4, Window 1
+Fraction 1
+Machine M3, Day 5, Window 1
+Fraction 2
+Machine M3, Day 6, Window 1
+Fraction 3
+Machine M3, Day 7, Window 1
+Fraction 4
+Machine M3, Day 8, Window 1
+Fraction 5
+Machine M3, Day 9, Window 1
+Fraction 6
+Machine M3, Day 10, Window 1
+Fraction 7
+Machine M3, Day 11, Window 1
+Fraction 8
+Machine M3, Day 12, Window 1
+Fraction 9
+Machine M3, Day 13, Window 1
+Fraction 10
+Machine M3, Day 17, Window 1
+Fraction 14
+Machine M3, Day 19, Window 1
+Fraction 16
+Machine M3, Day 21, Window 1
+Fraction 18
+Machine M3, Day 22, Window 1
+Fraction 19
+Machine M3, Day 23, Window 1
+Fraction 20
+Machine M9, Day 3, Window 1
+Fraction 0
+Machine M9, Day 14, Window 1
+Fraction 11
+Machine M9, Day 15, Window 1
+Fraction 12
+Machine M9, Day 16, Window 1
+Fraction 13
+Machine M9, Day 18, Window 1
+Fraction 15
+Machine M9, Day 20, Window 1
+Fraction 17
+Patient 53
+Machine M8, Day 3, Window 1
+Fraction 0
+Machine M8, Day 4, Window 1
+Fraction 1
+Machine M8, Day 5, Window 1
+Fraction 2
+Patient 54
+Machine M6, Day 3, Window 0
+Fraction 0
+Machine M6, Day 4, Window 0
+Fraction 1
+Machine M6, Day 5, Window 0
+Fraction 2
+Patient 55
+Machine M10, Day 3, Window 0
+Fraction 0
+Machine M10, Day 4, Window 0
+Fraction 1
+Patient 56
+Machine M2, Day 3, Window 1
+Fraction 0
+Machine M2, Day 4, Window 1
+Fraction 1
+Machine M2, Day 5, Window 1
+Fraction 2
+Machine M2, Day 6, Window 1
+Fraction 3
+Machine M2, Day 7, Window 1
+Fraction 4
+Machine M2, Day 8, Window 1
+Fraction 5
+Machine M2, Day 9, Window 1
+Fraction 6
+Machine M2, Day 10, Window 1
+Fraction 7
+Machine M2, Day 11, Window 1
+Fraction 8
+Machine M2, Day 12, Window 1
+Fraction 9
+Machine M2, Day 13, Window 1
+Fraction 10
+Machine M2, Day 14, Window 1
+Fraction 11
+Machine M2, Day 15, Window 1
+Fraction 12
+Machine M2, Day 16, Window 1
+Fraction 13
+Machine M2, Day 17, Window 1
+Fraction 14
+Machine M2, Day 18, Window 1
+Fraction 15
+Machine M2, Day 19, Window 1
+Fraction 16
+Machine M2, Day 20, Window 1
+Fraction 17
+Machine M2, Day 21, Window 1
+Fraction 18
+Machine M2, Day 22, Window 1
+Fraction 19
+Machine M2, Day 23, Window 1
+Fraction 20
+Machine M2, Day 24, Window 1
+Fraction 21
+Machine M2, Day 25, Window 1
+Fraction 22
+Machine M2, Day 26, Window 1
+Fraction 23
+Machine M2, Day 27, Window 1
+Fraction 24
+Machine M2, Day 28, Window 1
+Fraction 25
+Patient 57
+Machine M3, Day 4, Window 1
+Fraction 1
+Machine M3, Day 6, Window 1
+Fraction 3
+Machine M3, Day 7, Window 1
+Fraction 4
+Machine M3, Day 8, Window 1
+Fraction 5
+Machine M3, Day 9, Window 1
+Fraction 6
+Machine M3, Day 10, Window 1
+Fraction 7
+Machine M3, Day 12, Window 1
+Fraction 9
+Machine M3, Day 13, Window 1
+Fraction 10
+Machine M3, Day 15, Window 1
+Fraction 12
+Machine M3, Day 17, Window 1
+Fraction 14
+Machine M3, Day 19, Window 1
+Fraction 16
+Machine M3, Day 20, Window 1
+Fraction 17
+Machine M3, Day 21, Window 1
+Fraction 18
+Machine M3, Day 22, Window 1
+Fraction 19
+Machine M3, Day 23, Window 1
+Fraction 20
+Machine M3, Day 24, Window 1
+Fraction 21
+Machine M3, Day 25, Window 1
+Fraction 22
+Machine M3, Day 26, Window 1
+Fraction 23
+Machine M3, Day 27, Window 1
+Fraction 24
+Machine M9, Day 3, Window 1
+Fraction 0
+Machine M9, Day 5, Window 1
+Fraction 2
+Machine M9, Day 11, Window 1
+Fraction 8
+Machine M9, Day 14, Window 1
+Fraction 11
+Machine M9, Day 16, Window 1
+Fraction 13
+Machine M9, Day 18, Window 1
+Fraction 15
+Machine M9, Day 28, Window 1
+Fraction 25
+Patient 58
+Machine M8, Day 3, Window 0
+Fraction 0
+Machine M8, Day 4, Window 0
+Fraction 1
+Machine M8, Day 5, Window 0
+Fraction 2
+Patient 59
+Machine M8, Day 3, Window 0
+Fraction 0
+Machine M8, Day 4, Window 0
+Fraction 1
+Machine M8, Day 5, Window 0
+Fraction 2
+Patient 60
+Machine M5, Day 3, Window 1
+Fraction 0
+Machine M5, Day 5, Window 1
+Fraction 2
+Machine M6, Day 4, Window 1
+Fraction 1
+Patient 61
+Machine M5, Day 3, Window 1
+Fraction 0
+Machine M5, Day 5, Window 1
+Fraction 2
+Machine M5, Day 10, Window 1
+Fraction 7
+Machine M5, Day 12, Window 1
+Fraction 9
+Machine M5, Day 13, Window 1
+Fraction 10
+Machine M5, Day 15, Window 1
+Fraction 12
+Machine M5, Day 16, Window 1
+Fraction 13
+Machine M5, Day 21, Window 1
+Fraction 18
+Machine M5, Day 25, Window 1
+Fraction 22
+Machine M5, Day 26, Window 1
+Fraction 23
+Machine M5, Day 27, Window 1
+Fraction 24
+Machine M6, Day 4, Window 1
+Fraction 1
+Machine M6, Day 6, Window 1
+Fraction 3
+Machine M6, Day 7, Window 1
+Fraction 4
+Machine M6, Day 8, Window 1
+Fraction 5
+Machine M6, Day 9, Window 1
+Fraction 6
+Machine M6, Day 11, Window 1
+Fraction 8
+Machine M6, Day 14, Window 1
+Fraction 11
+Machine M6, Day 17, Window 1
+Fraction 14
+Machine M6, Day 18, Window 1
+Fraction 15
+Machine M6, Day 19, Window 1
+Fraction 16
+Machine M6, Day 20, Window 1
+Fraction 17
+Machine M6, Day 22, Window 1
+Fraction 19
+Machine M6, Day 23, Window 1
+Fraction 20
+Machine M6, Day 24, Window 1
+Fraction 21
+Machine M6, Day 28, Window 1
+Fraction 25
+Patient 62
+Machine M5, Day 4, Window 1
+Fraction 0
+Machine M5, Day 7, Window 1
+Fraction 3
+Machine M6, Day 5, Window 1
+Fraction 1
+Machine M6, Day 6, Window 1
+Fraction 2
+Machine M6, Day 8, Window 1
+Fraction 4
+Patient 63
+Machine M7, Day 4, Window 0
+Fraction 0
+Machine M7, Day 5, Window 0
+Fraction 1
+Machine M7, Day 6, Window 0
+Fraction 2
+Patient 64
+Machine M7, Day 4, Window 0
+Fraction 0
+Machine M7, Day 5, Window 0
+Fraction 1
+Machine M7, Day 6, Window 0
+Fraction 2
+Patient 65
+Machine M5, Day 4, Window 0
+Fraction 0
+Machine M6, Day 5, Window 0
+Fraction 1
+Machine M6, Day 6, Window 0
+Fraction 2
+Patient 66
+Machine M2, Day 4, Window 0
+Fraction 0
+Machine M2, Day 5, Window 0
+Fraction 1
+Machine M2, Day 6, Window 0
+Fraction 2
+Patient 67
+Machine M10, Day 4, Window 1
+Fraction 0
+Machine M10, Day 5, Window 1
+Fraction 1
+Machine M10, Day 6, Window 1
+Fraction 2
+Machine M10, Day 7, Window 1
+Fraction 3
+Machine M10, Day 8, Window 1
+Fraction 4
+Patient 68
+Machine M3, Day 4, Window 0
+Fraction 0
+Machine M3, Day 5, Window 0
+Fraction 1
+Machine M3, Day 12, Window 0
+Fraction 8
+Machine M3, Day 14, Window 0
+Fraction 10
+Machine M3, Day 16, Window 0
+Fraction 12
+Machine M3, Day 17, Window 0
+Fraction 13
+Machine M3, Day 18, Window 0
+Fraction 14
+Machine M3, Day 20, Window 0
+Fraction 16
+Machine M3, Day 25, Window 0
+Fraction 21
+Machine M3, Day 26, Window 0
+Fraction 22
+Machine M3, Day 27, Window 0
+Fraction 23
+Machine M3, Day 28, Window 0
+Fraction 24
+Machine M9, Day 6, Window 0
+Fraction 2
+Machine M9, Day 7, Window 0
+Fraction 3
+Machine M9, Day 8, Window 0
+Fraction 4
+Machine M9, Day 9, Window 0
+Fraction 5
+Machine M9, Day 10, Window 0
+Fraction 6
+Machine M9, Day 11, Window 0
+Fraction 7
+Machine M9, Day 13, Window 0
+Fraction 9
+Machine M9, Day 15, Window 0
+Fraction 11
+Machine M9, Day 19, Window 0
+Fraction 15
+Machine M9, Day 21, Window 0
+Fraction 17
+Machine M9, Day 22, Window 0
+Fraction 18
+Machine M9, Day 23, Window 0
+Fraction 19
+Machine M9, Day 24, Window 0
+Fraction 20
+Patient 69
+Machine M10, Day 4, Window 0
+Fraction 0
+Machine M10, Day 5, Window 0
+Fraction 1
+Machine M10, Day 6, Window 0
+Fraction 2
+Machine M10, Day 7, Window 0
+Fraction 3
+Patient 70
+Machine M7, Day 4, Window 0
+Fraction 0
+Machine M7, Day 5, Window 0
+Fraction 1
+Machine M7, Day 6, Window 0
+Fraction 2
+Patient 71
+Machine M1, Day 4, Window 1
+Fraction 0
+Machine M1, Day 5, Window 1
+Fraction 1
+Machine M1, Day 6, Window 1
+Fraction 2
+Patient 72
+Machine M2, Day 4, Window 0
+Fraction 0
+Machine M2, Day 5, Window 0
+Fraction 1
+Machine M2, Day 6, Window 0
+Fraction 2
+Patient 73
+Machine M10, Day 5, Window 1
+Fraction 0
+Machine M10, Day 6, Window 1
+Fraction 1
+Machine M10, Day 7, Window 1
+Fraction 2
+Machine M10, Day 8, Window 1
+Fraction 3
+Machine M10, Day 9, Window 1
+Fraction 4
+Machine M10, Day 10, Window 1
+Fraction 5
+Patient 74
+Machine M2, Day 5, Window 0
+Fraction 0
+Machine M2, Day 6, Window 0
+Fraction 1
+Machine M2, Day 7, Window 0
+Fraction 2
+Machine M2, Day 8, Window 0
+Fraction 3
+Machine M2, Day 9, Window 0
+Fraction 4
+Machine M2, Day 10, Window 0
+Fraction 5
+Machine M2, Day 11, Window 0
+Fraction 6
+Machine M2, Day 12, Window 0
+Fraction 7
+Machine M2, Day 13, Window 0
+Fraction 8
+Machine M2, Day 14, Window 0
+Fraction 9
+Machine M2, Day 15, Window 0
+Fraction 10
+Machine M2, Day 16, Window 0
+Fraction 11
+Machine M2, Day 17, Window 0
+Fraction 12
+Machine M2, Day 18, Window 0
+Fraction 13
+Machine M2, Day 19, Window 0
+Fraction 14
+Machine M2, Day 20, Window 0
+Fraction 15
+Machine M2, Day 21, Window 0
+Fraction 16
+Machine M2, Day 22, Window 0
+Fraction 17
+Machine M2, Day 23, Window 0
+Fraction 18
+Machine M2, Day 24, Window 0
+Fraction 19
+Machine M2, Day 25, Window 0
+Fraction 20
+Machine M2, Day 26, Window 0
+Fraction 21
+Machine M2, Day 27, Window 0
+Fraction 22
+Machine M2, Day 28, Window 0
+Fraction 23
+Machine M2, Day 29, Window 0
+Fraction 24
+Machine M2, Day 30, Window 0
+Fraction 25
+Patient 75
+Machine M5, Day 6, Window 1
+Fraction 1
+Machine M5, Day 8, Window 1
+Fraction 3
+Machine M5, Day 9, Window 1
+Fraction 4
+Machine M5, Day 10, Window 1
+Fraction 5
+Machine M5, Day 12, Window 1
+Fraction 7
+Machine M5, Day 14, Window 1
+Fraction 9
+Machine M5, Day 17, Window 1
+Fraction 12
+Machine M5, Day 18, Window 1
+Fraction 13
+Machine M5, Day 19, Window 1
+Fraction 14
+Machine M5, Day 24, Window 1
+Fraction 19
+Machine M5, Day 25, Window 1
+Fraction 20
+Machine M5, Day 26, Window 1
+Fraction 21
+Machine M5, Day 27, Window 1
+Fraction 22
+Machine M5, Day 29, Window 1
+Fraction 24
+Machine M6, Day 5, Window 1
+Fraction 0
+Machine M6, Day 7, Window 1
+Fraction 2
+Machine M6, Day 11, Window 1
+Fraction 6
+Machine M6, Day 13, Window 1
+Fraction 8
+Machine M6, Day 15, Window 1
+Fraction 10
+Machine M6, Day 16, Window 1
+Fraction 11
+Machine M6, Day 20, Window 1
+Fraction 15
+Machine M6, Day 21, Window 1
+Fraction 16
+Machine M6, Day 22, Window 1
+Fraction 17
+Machine M6, Day 23, Window 1
+Fraction 18
+Machine M6, Day 28, Window 1
+Fraction 23
+Machine M6, Day 30, Window 1
+Fraction 25
+Patient 76
+Machine M3, Day 5, Window 0
+Fraction 0
+Machine M3, Day 7, Window 0
+Fraction 2
+Machine M3, Day 15, Window 0
+Fraction 10
+Machine M3, Day 17, Window 0
+Fraction 12
+Machine M3, Day 18, Window 0
+Fraction 13
+Machine M3, Day 21, Window 0
+Fraction 16
+Machine M3, Day 25, Window 0
+Fraction 20
+Machine M3, Day 28, Window 0
+Fraction 23
+Machine M9, Day 6, Window 0
+Fraction 1
+Machine M9, Day 8, Window 0
+Fraction 3
+Machine M9, Day 9, Window 0
+Fraction 4
+Machine M9, Day 10, Window 0
+Fraction 5
+Machine M9, Day 11, Window 0
+Fraction 6
+Machine M9, Day 12, Window 0
+Fraction 7
+Machine M9, Day 13, Window 0
+Fraction 8
+Machine M9, Day 14, Window 0
+Fraction 9
+Machine M9, Day 16, Window 0
+Fraction 11
+Machine M9, Day 19, Window 0
+Fraction 14
+Machine M9, Day 20, Window 0
+Fraction 15
+Machine M9, Day 22, Window 0
+Fraction 17
+Machine M9, Day 23, Window 0
+Fraction 18
+Machine M9, Day 24, Window 0
+Fraction 19
+Machine M9, Day 26, Window 0
+Fraction 21
+Machine M9, Day 27, Window 0
+Fraction 22
+Machine M9, Day 29, Window 0
+Fraction 24
+Machine M9, Day 30, Window 0
+Fraction 25
+Patient 77
+Machine M10, Day 5, Window 0
+Fraction 0
+Machine M10, Day 6, Window 0
+Fraction 1
+Patient 78
+Machine M3, Day 5, Window 1
+Fraction 0
+Machine M3, Day 6, Window 1
+Fraction 1
+Machine M3, Day 7, Window 1
+Fraction 2
+Machine M3, Day 8, Window 1
+Fraction 3
+Machine M3, Day 9, Window 1
+Fraction 4
+Machine M3, Day 10, Window 1
+Fraction 5
+Machine M3, Day 11, Window 1
+Fraction 6
+Machine M3, Day 14, Window 1
+Fraction 9
+Machine M3, Day 19, Window 1
+Fraction 14
+Machine M3, Day 21, Window 1
+Fraction 16
+Machine M3, Day 22, Window 1
+Fraction 17
+Machine M3, Day 23, Window 1
+Fraction 18
+Machine M3, Day 25, Window 1
+Fraction 20
+Machine M3, Day 26, Window 1
+Fraction 21
+Machine M3, Day 27, Window 1
+Fraction 22
+Machine M9, Day 12, Window 1
+Fraction 7
+Machine M9, Day 13, Window 1
+Fraction 8
+Machine M9, Day 15, Window 1
+Fraction 10
+Machine M9, Day 16, Window 1
+Fraction 11
+Machine M9, Day 17, Window 1
+Fraction 12
+Machine M9, Day 18, Window 1
+Fraction 13
+Machine M9, Day 20, Window 1
+Fraction 15
+Machine M9, Day 24, Window 1
+Fraction 19
+Machine M9, Day 28, Window 1
+Fraction 23
+Machine M9, Day 29, Window 1
+Fraction 24
+Patient 79
+Machine M2, Day 5, Window 0
+Fraction 0
+Machine M2, Day 6, Window 0
+Fraction 1
+Machine M2, Day 7, Window 0
+Fraction 2
+Machine M2, Day 8, Window 0
+Fraction 3
+Machine M2, Day 9, Window 0
+Fraction 4
+Machine M2, Day 10, Window 0
+Fraction 5
+Machine M2, Day 11, Window 0
+Fraction 6
+Machine M2, Day 12, Window 0
+Fraction 7
+Machine M2, Day 13, Window 0
+Fraction 8
+Machine M2, Day 14, Window 0
+Fraction 9
+Machine M2, Day 15, Window 0
+Fraction 10
+Machine M2, Day 16, Window 0
+Fraction 11
+Machine M2, Day 17, Window 0
+Fraction 12
+Machine M2, Day 18, Window 0
+Fraction 13
+Machine M2, Day 19, Window 0
+Fraction 14
+Machine M2, Day 20, Window 0
+Fraction 15
+Machine M2, Day 21, Window 0
+Fraction 16
+Machine M2, Day 22, Window 0
+Fraction 17
+Machine M2, Day 23, Window 0
+Fraction 18
+Machine M2, Day 24, Window 0
+Fraction 19
+Machine M2, Day 25, Window 0
+Fraction 20
+Machine M2, Day 26, Window 0
+Fraction 21
+Patient 80
+Machine M5, Day 6, Window 1
+Fraction 1
+Machine M6, Day 5, Window 1
+Fraction 0
+Machine M6, Day 7, Window 1
+Fraction 2
+Patient 81
+Machine M9, Day 5, Window 0
+Fraction 0
+Machine M9, Day 6, Window 0
+Fraction 1
+Machine M9, Day 7, Window 0
+Fraction 2
+Machine M9, Day 8, Window 0
+Fraction 3
+Machine M9, Day 9, Window 0
+Fraction 4
+Machine M9, Day 10, Window 0
+Fraction 5
+Machine M9, Day 11, Window 0
+Fraction 6
+Machine M9, Day 12, Window 0
+Fraction 7
+Machine M9, Day 13, Window 0
+Fraction 8
+Machine M9, Day 14, Window 0
+Fraction 9
+Machine M9, Day 15, Window 0
+Fraction 10
+Machine M9, Day 16, Window 0
+Fraction 11
+Machine M9, Day 17, Window 0
+Fraction 12
+Machine M9, Day 18, Window 0
+Fraction 13
+Machine M9, Day 19, Window 0
+Fraction 14
+Machine M9, Day 20, Window 0
+Fraction 15
+Machine M9, Day 21, Window 0
+Fraction 16
+Machine M9, Day 22, Window 0
+Fraction 17
+Machine M9, Day 23, Window 0
+Fraction 18
+Machine M9, Day 24, Window 0
+Fraction 19
+Machine M9, Day 25, Window 0
+Fraction 20
+Machine M9, Day 26, Window 0
+Fraction 21
+Machine M9, Day 27, Window 0
+Fraction 22
+Machine M9, Day 28, Window 0
+Fraction 23
+Patient 82
+Machine M5, Day 5, Window 1
+Fraction 0
+Machine M5, Day 6, Window 1
+Fraction 1
+Machine M5, Day 7, Window 1
+Fraction 2
+Machine M5, Day 8, Window 1
+Fraction 3
+Machine M5, Day 9, Window 1
+Fraction 4
+Machine M5, Day 10, Window 1
+Fraction 5
+Machine M5, Day 11, Window 1
+Fraction 6
+Machine M5, Day 12, Window 1
+Fraction 7
+Machine M5, Day 18, Window 1
+Fraction 13
+Machine M5, Day 21, Window 1
+Fraction 16
+Machine M5, Day 23, Window 1
+Fraction 18
+Machine M5, Day 25, Window 1
+Fraction 20
+Machine M5, Day 26, Window 1
+Fraction 21
+Machine M5, Day 27, Window 1
+Fraction 22
+Machine M6, Day 13, Window 1
+Fraction 8
+Machine M6, Day 14, Window 1
+Fraction 9
+Machine M6, Day 15, Window 1
+Fraction 10
+Machine M6, Day 16, Window 1
+Fraction 11
+Machine M6, Day 17, Window 1
+Fraction 12
+Machine M6, Day 19, Window 1
+Fraction 14
+Machine M6, Day 20, Window 1
+Fraction 15
+Machine M6, Day 22, Window 1
+Fraction 17
+Machine M6, Day 24, Window 1
+Fraction 19
+Machine M6, Day 28, Window 1
+Fraction 23
+Machine M6, Day 29, Window 1
+Fraction 24
+Patient 83
+Machine M2, Day 5, Window 0
+Fraction 0
+Machine M2, Day 6, Window 0
+Fraction 1
+Machine M2, Day 7, Window 0
+Fraction 2
+Machine M2, Day 8, Window 0
+Fraction 3
+Machine M2, Day 9, Window 0
+Fraction 4
+Machine M2, Day 10, Window 0
+Fraction 5
+Machine M2, Day 11, Window 0
+Fraction 6
+Machine M2, Day 12, Window 0
+Fraction 7
+Machine M2, Day 13, Window 0
+Fraction 8
+Machine M2, Day 14, Window 0
+Fraction 9
+Machine M2, Day 15, Window 0
+Fraction 10
+Machine M2, Day 16, Window 0
+Fraction 11
+Machine M2, Day 17, Window 0
+Fraction 12
+Machine M2, Day 18, Window 0
+Fraction 13
+Machine M2, Day 19, Window 0
+Fraction 14
+Machine M2, Day 20, Window 0
+Fraction 15
+Machine M2, Day 21, Window 0
+Fraction 16
+Machine M2, Day 22, Window 0
+Fraction 17
+Machine M2, Day 23, Window 0
+Fraction 18
+Machine M2, Day 24, Window 0
+Fraction 19
+Machine M2, Day 25, Window 0
+Fraction 20
+Machine M2, Day 26, Window 0
+Fraction 21
+Machine M2, Day 27, Window 0
+Fraction 22
+Machine M2, Day 28, Window 0
+Fraction 23
+Machine M2, Day 29, Window 0
+Fraction 24
+Machine M2, Day 30, Window 0
+Fraction 25
+Patient 84
+Machine M5, Day 6, Window 0
+Fraction 0
+Machine M5, Day 7, Window 0
+Fraction 1
+Machine M5, Day 10, Window 0
+Fraction 4
+Machine M5, Day 11, Window 0
+Fraction 5
+Machine M5, Day 12, Window 0
+Fraction 6
+Machine M5, Day 16, Window 0
+Fraction 10
+Machine M5, Day 17, Window 0
+Fraction 11
+Machine M5, Day 19, Window 0
+Fraction 13
+Machine M5, Day 22, Window 0
+Fraction 16
+Machine M5, Day 25, Window 0
+Fraction 19
+Machine M5, Day 26, Window 0
+Fraction 20
+Machine M6, Day 8, Window 0
+Fraction 2
+Machine M6, Day 9, Window 0
+Fraction 3
+Machine M6, Day 13, Window 0
+Fraction 7
+Machine M6, Day 14, Window 0
+Fraction 8
+Machine M6, Day 15, Window 0
+Fraction 9
+Machine M6, Day 18, Window 0
+Fraction 12
+Machine M6, Day 20, Window 0
+Fraction 14
+Machine M6, Day 21, Window 0
+Fraction 15
+Machine M6, Day 23, Window 0
+Fraction 17
+Machine M6, Day 24, Window 0
+Fraction 18
+Patient 85
+Machine M5, Day 6, Window 1
+Fraction 0
+Machine M5, Day 7, Window 1
+Fraction 1
+Machine M5, Day 8, Window 1
+Fraction 2
+Machine M5, Day 12, Window 1
+Fraction 6
+Machine M5, Day 26, Window 1
+Fraction 20
+Machine M5, Day 27, Window 1
+Fraction 21
+Machine M6, Day 9, Window 1
+Fraction 3
+Machine M6, Day 10, Window 1
+Fraction 4
+Machine M6, Day 11, Window 1
+Fraction 5
+Machine M6, Day 13, Window 1
+Fraction 7
+Machine M6, Day 14, Window 1
+Fraction 8
+Machine M6, Day 15, Window 1
+Fraction 9
+Machine M6, Day 16, Window 1
+Fraction 10
+Machine M6, Day 17, Window 1
+Fraction 11
+Machine M6, Day 18, Window 1
+Fraction 12
+Machine M6, Day 19, Window 1
+Fraction 13
+Machine M6, Day 20, Window 1
+Fraction 14
+Machine M6, Day 21, Window 1
+Fraction 15
+Machine M6, Day 22, Window 1
+Fraction 16
+Machine M6, Day 23, Window 1
+Fraction 17
+Machine M6, Day 24, Window 1
+Fraction 18
+Machine M6, Day 25, Window 1
+Fraction 19
+Machine M6, Day 28, Window 1
+Fraction 22
+Machine M6, Day 29, Window 1
+Fraction 23
+Patient 86
+Machine M3, Day 7, Window 1
+Fraction 1
+Machine M3, Day 8, Window 1
+Fraction 2
+Machine M3, Day 9, Window 1
+Fraction 3
+Machine M3, Day 10, Window 1
+Fraction 4
+Machine M3, Day 11, Window 1
+Fraction 5
+Machine M3, Day 12, Window 1
+Fraction 6
+Machine M3, Day 15, Window 1
+Fraction 9
+Machine M3, Day 16, Window 1
+Fraction 10
+Machine M3, Day 18, Window 1
+Fraction 12
+Machine M3, Day 21, Window 1
+Fraction 15
+Machine M3, Day 23, Window 1
+Fraction 17
+Machine M3, Day 25, Window 1
+Fraction 19
+Machine M3, Day 26, Window 1
+Fraction 20
+Machine M9, Day 6, Window 1
+Fraction 0
+Machine M9, Day 13, Window 1
+Fraction 7
+Machine M9, Day 14, Window 1
+Fraction 8
+Machine M9, Day 17, Window 1
+Fraction 11
+Machine M9, Day 19, Window 1
+Fraction 13
+Machine M9, Day 20, Window 1
+Fraction 14
+Machine M9, Day 22, Window 1
+Fraction 16
+Machine M9, Day 24, Window 1
+Fraction 18
+Machine M9, Day 27, Window 1
+Fraction 21
+Patient 87
+Machine M5, Day 6, Window 1
+Fraction 0
+Machine M5, Day 7, Window 1
+Fraction 1
+Machine M5, Day 8, Window 1
+Fraction 2
+Machine M5, Day 10, Window 1
+Fraction 4
+Machine M5, Day 12, Window 1
+Fraction 6
+Machine M5, Day 18, Window 1
+Fraction 12
+Machine M5, Day 26, Window 1
+Fraction 20
+Machine M6, Day 9, Window 1
+Fraction 3
+Machine M6, Day 11, Window 1
+Fraction 5
+Machine M6, Day 13, Window 1
+Fraction 7
+Machine M6, Day 14, Window 1
+Fraction 8
+Machine M6, Day 15, Window 1
+Fraction 9
+Machine M6, Day 16, Window 1
+Fraction 10
+Machine M6, Day 17, Window 1
+Fraction 11
+Machine M6, Day 19, Window 1
+Fraction 13
+Machine M6, Day 20, Window 1
+Fraction 14
+Machine M6, Day 21, Window 1
+Fraction 15
+Machine M6, Day 22, Window 1
+Fraction 16
+Machine M6, Day 23, Window 1
+Fraction 17
+Machine M6, Day 24, Window 1
+Fraction 18
+Machine M6, Day 25, Window 1
+Fraction 19
+Machine M6, Day 27, Window 1
+Fraction 21
+Patient 88
+Machine M7, Day 6, Window 0
+Fraction 0
+Machine M7, Day 7, Window 0
+Fraction 1
+Machine M7, Day 8, Window 0
+Fraction 2
+Patient 89
+Machine M7, Day 6, Window 1
+Fraction 0
+Machine M7, Day 7, Window 1
+Fraction 1
+Machine M7, Day 8, Window 1
+Fraction 2
+Patient 90
+Machine M1, Day 6, Window 0
+Fraction 0
+Machine M1, Day 7, Window 0
+Fraction 1
+Machine M1, Day 8, Window 0
+Fraction 2
+Patient 91
+Machine M1, Day 6, Window 0
+Fraction 0
+Machine M1, Day 7, Window 0
+Fraction 1
+Machine M1, Day 8, Window 0
+Fraction 2
+Patient 92
+Machine M5, Day 7, Window 1
+Fraction 1
+Machine M5, Day 10, Window 1
+Fraction 4
+Machine M5, Day 12, Window 1
+Fraction 6
+Machine M5, Day 16, Window 1
+Fraction 10
+Machine M5, Day 21, Window 1
+Fraction 15
+Machine M6, Day 6, Window 1
+Fraction 0
+Machine M6, Day 8, Window 1
+Fraction 2
+Machine M6, Day 9, Window 1
+Fraction 3
+Machine M6, Day 11, Window 1
+Fraction 5
+Machine M6, Day 13, Window 1
+Fraction 7
+Machine M6, Day 14, Window 1
+Fraction 8
+Machine M6, Day 15, Window 1
+Fraction 9
+Machine M6, Day 17, Window 1
+Fraction 11
+Machine M6, Day 18, Window 1
+Fraction 12
+Machine M6, Day 19, Window 1
+Fraction 13
+Machine M6, Day 20, Window 1
+Fraction 14
+Machine M6, Day 22, Window 1
+Fraction 16
+Machine M6, Day 23, Window 1
+Fraction 17
+Machine M6, Day 24, Window 1
+Fraction 18
+Machine M6, Day 25, Window 1
+Fraction 19
+Machine M6, Day 26, Window 1
+Fraction 20
+Machine M6, Day 27, Window 1
+Fraction 21
+Patient 93
+Machine M10, Day 6, Window 0
+Fraction 0
+Machine M10, Day 7, Window 0
+Fraction 1
+Machine M10, Day 8, Window 0
+Fraction 2
+Patient 94
+Machine M5, Day 6, Window 1
+Fraction 0
+Machine M5, Day 7, Window 1
+Fraction 1
+Machine M5, Day 8, Window 1
+Fraction 2
+Machine M5, Day 9, Window 1
+Fraction 3
+Machine M5, Day 11, Window 1
+Fraction 5
+Machine M5, Day 14, Window 1
+Fraction 8
+Machine M5, Day 18, Window 1
+Fraction 12
+Machine M6, Day 10, Window 1
+Fraction 4
+Machine M6, Day 12, Window 1
+Fraction 6
+Machine M6, Day 13, Window 1
+Fraction 7
+Machine M6, Day 15, Window 1
+Fraction 9
+Machine M6, Day 16, Window 1
+Fraction 10
+Machine M6, Day 17, Window 1
+Fraction 11
+Machine M6, Day 19, Window 1
+Fraction 13
+Machine M6, Day 20, Window 1
+Fraction 14
+Machine M6, Day 21, Window 1
+Fraction 15
+Machine M6, Day 22, Window 1
+Fraction 16
+Machine M6, Day 23, Window 1
+Fraction 17
+Machine M6, Day 24, Window 1
+Fraction 18
+Machine M6, Day 25, Window 1
+Fraction 19
+Patient 95
+Machine M3, Day 16, Window 1
+Fraction 8
+Machine M3, Day 17, Window 1
+Fraction 9
+Machine M3, Day 18, Window 1
+Fraction 10
+Machine M9, Day 8, Window 1
+Fraction 0
+Machine M9, Day 9, Window 1
+Fraction 1
+Machine M9, Day 10, Window 1
+Fraction 2
+Machine M9, Day 11, Window 1
+Fraction 3
+Machine M9, Day 12, Window 1
+Fraction 4
+Machine M9, Day 13, Window 1
+Fraction 5
+Machine M9, Day 14, Window 1
+Fraction 6
+Machine M9, Day 15, Window 1
+Fraction 7
+Machine M9, Day 19, Window 1
+Fraction 11
+Machine M9, Day 20, Window 1
+Fraction 12
+Machine M9, Day 21, Window 1
+Fraction 13
+Machine M9, Day 22, Window 1
+Fraction 14
+Machine M9, Day 23, Window 1
+Fraction 15
+Machine M9, Day 24, Window 1
+Fraction 16
+Machine M9, Day 25, Window 1
+Fraction 17
+Machine M9, Day 26, Window 1
+Fraction 18
+Patient 96
+Machine M10, Day 8, Window 0
+Fraction 0
+Machine M10, Day 9, Window 0
+Fraction 1
+Machine M10, Day 10, Window 0
+Fraction 2
+Machine M10, Day 11, Window 0
+Fraction 3
+Patient 97
+Machine M5, Day 8, Window 0
+Fraction 0
+Machine M5, Day 9, Window 0
+Fraction 1
+Machine M5, Day 12, Window 0
+Fraction 4
+Machine M5, Day 13, Window 0
+Fraction 5
+Machine M5, Day 16, Window 0
+Fraction 8
+Machine M5, Day 18, Window 0
+Fraction 10
+Machine M6, Day 10, Window 0
+Fraction 2
+Machine M6, Day 11, Window 0
+Fraction 3
+Machine M6, Day 14, Window 0
+Fraction 6
+Machine M6, Day 15, Window 0
+Fraction 7
+Machine M6, Day 17, Window 0
+Fraction 9
+Machine M6, Day 19, Window 0
+Fraction 11
+Machine M6, Day 20, Window 0
+Fraction 12
+Patient 98
+Machine M7, Day 8, Window 0
+Fraction 0
+Machine M7, Day 9, Window 0
+Fraction 1
+Machine M7, Day 10, Window 0
+Fraction 2
+Machine M7, Day 11, Window 0
+Fraction 3
+Machine M7, Day 12, Window 0
+Fraction 4
+Machine M7, Day 13, Window 0
+Fraction 5
+Machine M7, Day 14, Window 0
+Fraction 6
+Machine M7, Day 15, Window 0
+Fraction 7
+Machine M7, Day 16, Window 0
+Fraction 8
+Machine M7, Day 17, Window 0
+Fraction 9
+Machine M7, Day 18, Window 0
+Fraction 10
+Machine M7, Day 19, Window 0
+Fraction 11
+Machine M7, Day 20, Window 0
+Fraction 12
+Machine M7, Day 21, Window 0
+Fraction 13
+Machine M7, Day 22, Window 0
+Fraction 14
+Machine M7, Day 23, Window 0
+Fraction 15
+Machine M7, Day 24, Window 0
+Fraction 16
+Machine M7, Day 25, Window 0
+Fraction 17
+Machine M7, Day 26, Window 0
+Fraction 18
+Machine M7, Day 27, Window 0
+Fraction 19
+Machine M7, Day 28, Window 0
+Fraction 20
+Machine M7, Day 29, Window 0
+Fraction 21
+Machine M7, Day 30, Window 0
+Fraction 22
+Machine M7, Day 31, Window 0
+Fraction 23
+Patient 99
+Machine M10, Day 8, Window 0
+Fraction 0
+Patient 100
+Machine M1, Day 7, Window 1
+Fraction 0
+Machine M1, Day 8, Window 1
+Fraction 1
+Machine M1, Day 9, Window 1
+Fraction 2
+Patient 101
+Machine M2, Day 8, Window 0
+Fraction 0
+Machine M2, Day 9, Window 0
+Fraction 1
+Machine M2, Day 10, Window 0
+Fraction 2
+Machine M2, Day 11, Window 0
+Fraction 3
+Machine M2, Day 12, Window 0
+Fraction 4
+Machine M2, Day 13, Window 0
+Fraction 5
+Machine M2, Day 14, Window 0
+Fraction 6
+Machine M2, Day 15, Window 0
+Fraction 7
+Machine M2, Day 16, Window 0
+Fraction 8
+Machine M2, Day 17, Window 0
+Fraction 9
+Machine M2, Day 18, Window 0
+Fraction 10
+Machine M2, Day 19, Window 0
+Fraction 11
+Machine M2, Day 20, Window 0
+Fraction 12
+Machine M2, Day 21, Window 0
+Fraction 13
+Machine M2, Day 22, Window 0
+Fraction 14
+Machine M2, Day 23, Window 0
+Fraction 15
+Machine M2, Day 24, Window 0
+Fraction 16
+Machine M2, Day 25, Window 0
+Fraction 17
+Machine M2, Day 26, Window 0
+Fraction 18
+Machine M2, Day 27, Window 0
+Fraction 19
+Machine M2, Day 28, Window 0
+Fraction 20
+Machine M2, Day 29, Window 0
+Fraction 21
+Patient 102
+Machine M3, Day 9, Window 1
+Fraction 1
+Machine M3, Day 10, Window 1
+Fraction 2
+Machine M3, Day 13, Window 1
+Fraction 5
+Machine M3, Day 14, Window 1
+Fraction 6
+Machine M3, Day 16, Window 1
+Fraction 8
+Machine M3, Day 18, Window 1
+Fraction 10
+Machine M3, Day 20, Window 1
+Fraction 12
+Machine M3, Day 22, Window 1
+Fraction 14
+Machine M3, Day 23, Window 1
+Fraction 15
+Machine M3, Day 24, Window 1
+Fraction 16
+Machine M3, Day 25, Window 1
+Fraction 17
+Machine M3, Day 26, Window 1
+Fraction 18
+Machine M3, Day 27, Window 1
+Fraction 19
+Machine M3, Day 28, Window 1
+Fraction 20
+Machine M3, Day 29, Window 1
+Fraction 21
+Machine M3, Day 30, Window 1
+Fraction 22
+Machine M3, Day 31, Window 1
+Fraction 23
+Machine M3, Day 32, Window 1
+Fraction 24
+Machine M3, Day 33, Window 1
+Fraction 25
+Machine M9, Day 8, Window 1
+Fraction 0
+Machine M9, Day 11, Window 1
+Fraction 3
+Machine M9, Day 12, Window 1
+Fraction 4
+Machine M9, Day 15, Window 1
+Fraction 7
+Machine M9, Day 17, Window 1
+Fraction 9
+Machine M9, Day 19, Window 1
+Fraction 11
+Machine M9, Day 21, Window 1
+Fraction 13
+Patient 103
+Machine M5, Day 9, Window 0
+Fraction 1
+Machine M5, Day 11, Window 0
+Fraction 3
+Machine M5, Day 12, Window 0
+Fraction 4
+Machine M5, Day 13, Window 0
+Fraction 5
+Machine M5, Day 25, Window 0
+Fraction 17
+Machine M5, Day 27, Window 0
+Fraction 19
+Machine M5, Day 28, Window 0
+Fraction 20
+Machine M5, Day 31, Window 0
+Fraction 23
+Machine M6, Day 8, Window 0
+Fraction 0
+Machine M6, Day 10, Window 0
+Fraction 2
+Machine M6, Day 14, Window 0
+Fraction 6
+Machine M6, Day 15, Window 0
+Fraction 7
+Machine M6, Day 16, Window 0
+Fraction 8
+Machine M6, Day 17, Window 0
+Fraction 9
+Machine M6, Day 18, Window 0
+Fraction 10
+Machine M6, Day 19, Window 0
+Fraction 11
+Machine M6, Day 20, Window 0
+Fraction 12
+Machine M6, Day 21, Window 0
+Fraction 13
+Machine M6, Day 22, Window 0
+Fraction 14
+Machine M6, Day 23, Window 0
+Fraction 15
+Machine M6, Day 24, Window 0
+Fraction 16
+Machine M6, Day 26, Window 0
+Fraction 18
+Machine M6, Day 29, Window 0
+Fraction 21
+Machine M6, Day 30, Window 0
+Fraction 22
+Patient 104
+Machine M10, Day 8, Window 0
+Fraction 0
+Machine M10, Day 9, Window 0
+Fraction 1
+Machine M10, Day 10, Window 0
+Fraction 2
+Machine M10, Day 11, Window 0
+Fraction 3
+Patient 105
+Machine M7, Day 7, Window 0
+Fraction 0
+Machine M7, Day 8, Window 0
+Fraction 1
+Machine M7, Day 9, Window 0
+Fraction 2
+Patient 106
+Machine M1, Day 8, Window 1
+Fraction 0
+Machine M1, Day 9, Window 1
+Fraction 1
+Machine M1, Day 10, Window 1
+Fraction 2
+Patient 107
+Machine M3, Day 12, Window 1
+Fraction 4
+Machine M3, Day 13, Window 1
+Fraction 5
+Machine M3, Day 18, Window 1
+Fraction 10
+Machine M3, Day 20, Window 1
+Fraction 12
+Machine M3, Day 21, Window 1
+Fraction 13
+Machine M3, Day 23, Window 1
+Fraction 15
+Machine M3, Day 24, Window 1
+Fraction 16
+Machine M3, Day 27, Window 1
+Fraction 19
+Machine M9, Day 8, Window 1
+Fraction 0
+Machine M9, Day 9, Window 1
+Fraction 1
+Machine M9, Day 10, Window 1
+Fraction 2
+Machine M9, Day 11, Window 1
+Fraction 3
+Machine M9, Day 14, Window 1
+Fraction 6
+Machine M9, Day 15, Window 1
+Fraction 7
+Machine M9, Day 16, Window 1
+Fraction 8
+Machine M9, Day 17, Window 1
+Fraction 9
+Machine M9, Day 19, Window 1
+Fraction 11
+Machine M9, Day 22, Window 1
+Fraction 14
+Machine M9, Day 25, Window 1
+Fraction 17
+Machine M9, Day 26, Window 1
+Fraction 18
+Machine M9, Day 28, Window 1
+Fraction 20
+Patient 108
+Machine M1, Day 8, Window 1
+Fraction 0
+Machine M1, Day 9, Window 1
+Fraction 1
+Machine M1, Day 10, Window 1
+Fraction 2
+Patient 109
+Machine M1, Day 8, Window 0
+Fraction 0
+Machine M1, Day 9, Window 0
+Fraction 1
+Machine M1, Day 10, Window 0
+Fraction 2
+Patient 110
+Machine M10, Day 8, Window 0
+Fraction 0
+Machine M10, Day 9, Window 0
+Fraction 1
+Patient 111
+Machine M3, Day 8, Window 1
+Fraction 0
+Machine M3, Day 11, Window 1
+Fraction 3
+Machine M3, Day 15, Window 1
+Fraction 7
+Machine M3, Day 16, Window 1
+Fraction 8
+Machine M3, Day 17, Window 1
+Fraction 9
+Machine M3, Day 18, Window 1
+Fraction 10
+Machine M3, Day 21, Window 1
+Fraction 13
+Machine M3, Day 30, Window 1
+Fraction 22
+Machine M3, Day 31, Window 1
+Fraction 23
+Machine M9, Day 9, Window 1
+Fraction 1
+Machine M9, Day 10, Window 1
+Fraction 2
+Machine M9, Day 12, Window 1
+Fraction 4
+Machine M9, Day 13, Window 1
+Fraction 5
+Machine M9, Day 14, Window 1
+Fraction 6
+Machine M9, Day 19, Window 1
+Fraction 11
+Machine M9, Day 20, Window 1
+Fraction 12
+Machine M9, Day 22, Window 1
+Fraction 14
+Machine M9, Day 23, Window 1
+Fraction 15
+Machine M9, Day 24, Window 1
+Fraction 16
+Machine M9, Day 25, Window 1
+Fraction 17
+Machine M9, Day 26, Window 1
+Fraction 18
+Machine M9, Day 27, Window 1
+Fraction 19
+Machine M9, Day 28, Window 1
+Fraction 20
+Machine M9, Day 29, Window 1
+Fraction 21
+Machine M9, Day 32, Window 1
+Fraction 24
+Machine M9, Day 33, Window 1
+Fraction 25
+Patient 112
+Machine M5, Day 9, Window 1
+Fraction 1
+Machine M5, Day 10, Window 1
+Fraction 2
+Machine M5, Day 12, Window 1
+Fraction 4
+Machine M5, Day 15, Window 1
+Fraction 7
+Machine M5, Day 18, Window 1
+Fraction 10
+Machine M5, Day 25, Window 1
+Fraction 17
+Machine M5, Day 26, Window 1
+Fraction 18
+Machine M5, Day 27, Window 1
+Fraction 19
+Machine M5, Day 29, Window 1
+Fraction 21
+Machine M5, Day 31, Window 1
+Fraction 23
+Machine M6, Day 8, Window 1
+Fraction 0
+Machine M6, Day 11, Window 1
+Fraction 3
+Machine M6, Day 13, Window 1
+Fraction 5
+Machine M6, Day 14, Window 1
+Fraction 6
+Machine M6, Day 16, Window 1
+Fraction 8
+Machine M6, Day 17, Window 1
+Fraction 9
+Machine M6, Day 19, Window 1
+Fraction 11
+Machine M6, Day 20, Window 1
+Fraction 12
+Machine M6, Day 21, Window 1
+Fraction 13
+Machine M6, Day 22, Window 1
+Fraction 14
+Machine M6, Day 23, Window 1
+Fraction 15
+Machine M6, Day 24, Window 1
+Fraction 16
+Machine M6, Day 28, Window 1
+Fraction 20
+Machine M6, Day 30, Window 1
+Fraction 22
+Machine M6, Day 32, Window 1
+Fraction 24
+Machine M6, Day 33, Window 1
+Fraction 25
+Patient 113
+Machine M1, Day 8, Window 0
+Fraction 0
+Machine M1, Day 9, Window 0
+Fraction 1
+Machine M1, Day 10, Window 0
+Fraction 2
+Patient 114
+Machine M3, Day 8, Window 0
+Fraction 0
+Machine M3, Day 9, Window 0
+Fraction 1
+Machine M3, Day 10, Window 0
+Fraction 2
+Patient 115
+Machine M2, Day 8, Window 1
+Fraction 0
+Machine M2, Day 9, Window 1
+Fraction 1
+Machine M2, Day 10, Window 1
+Fraction 2
+Patient 116
+Machine M3, Day 17, Window 0
+Fraction 9
+Machine M3, Day 18, Window 0
+Fraction 10
+Machine M3, Day 19, Window 0
+Fraction 11
+Machine M3, Day 22, Window 0
+Fraction 14
+Machine M3, Day 24, Window 0
+Fraction 16
+Machine M3, Day 25, Window 0
+Fraction 17
+Machine M3, Day 31, Window 0
+Fraction 23
+Machine M9, Day 8, Window 0
+Fraction 0
+Machine M9, Day 9, Window 0
+Fraction 1
+Machine M9, Day 10, Window 0
+Fraction 2
+Machine M9, Day 11, Window 0
+Fraction 3
+Machine M9, Day 12, Window 0
+Fraction 4
+Machine M9, Day 13, Window 0
+Fraction 5
+Machine M9, Day 14, Window 0
+Fraction 6
+Machine M9, Day 15, Window 0
+Fraction 7
+Machine M9, Day 16, Window 0
+Fraction 8
+Machine M9, Day 20, Window 0
+Fraction 12
+Machine M9, Day 21, Window 0
+Fraction 13
+Machine M9, Day 23, Window 0
+Fraction 15
+Machine M9, Day 26, Window 0
+Fraction 18
+Machine M9, Day 27, Window 0
+Fraction 19
+Machine M9, Day 28, Window 0
+Fraction 20
+Machine M9, Day 29, Window 0
+Fraction 21
+Machine M9, Day 30, Window 0
+Fraction 22
+Machine M9, Day 32, Window 0
+Fraction 24
+Machine M9, Day 33, Window 0
+Fraction 25
+Patient 117
+Machine M5, Day 9, Window 1
+Fraction 0
+Machine M5, Day 10, Window 1
+Fraction 1
+Machine M5, Day 11, Window 1
+Fraction 2
+Machine M6, Day 12, Window 1
+Fraction 3
+Machine M6, Day 13, Window 1
+Fraction 4
+Patient 118
+Machine M4, Day 9, Window 0
+Fraction 0
+Machine M4, Day 10, Window 0
+Fraction 1
+Machine M4, Day 11, Window 0
+Fraction 2
+Patient 119
+Machine M1, Day 9, Window 1
+Fraction 0
+Machine M1, Day 10, Window 1
+Fraction 1
+Machine M1, Day 11, Window 1
+Fraction 2
+Patient 120
+Machine M7, Day 9, Window 0
+Fraction 0
+Machine M7, Day 10, Window 0
+Fraction 1
+Machine M7, Day 11, Window 0
+Fraction 2
+Patient 121
+Machine M1, Day 9, Window 0
+Fraction 0
+Machine M1, Day 10, Window 0
+Fraction 1
+Machine M1, Day 11, Window 0
+Fraction 2
+Patient 122
+Machine M10, Day 9, Window 1
+Fraction 0
+Machine M10, Day 10, Window 1
+Fraction 1
+Machine M10, Day 11, Window 1
+Fraction 2
+Machine M10, Day 12, Window 1
+Fraction 3
+Machine M10, Day 13, Window 1
+Fraction 4
+Patient 123
+Machine M5, Day 10, Window 0
+Fraction 1
+Machine M5, Day 13, Window 0
+Fraction 4
+Machine M5, Day 23, Window 0
+Fraction 14
+Machine M5, Day 24, Window 0
+Fraction 15
+Machine M5, Day 25, Window 0
+Fraction 16
+Machine M5, Day 26, Window 0
+Fraction 17
+Machine M5, Day 28, Window 0
+Fraction 19
+Machine M5, Day 29, Window 0
+Fraction 20
+Machine M5, Day 30, Window 0
+Fraction 21
+Machine M5, Day 33, Window 0
+Fraction 24
+Machine M6, Day 9, Window 0
+Fraction 0
+Machine M6, Day 11, Window 0
+Fraction 2
+Machine M6, Day 12, Window 0
+Fraction 3
+Machine M6, Day 14, Window 0
+Fraction 5
+Machine M6, Day 15, Window 0
+Fraction 6
+Machine M6, Day 16, Window 0
+Fraction 7
+Machine M6, Day 17, Window 0
+Fraction 8
+Machine M6, Day 18, Window 0
+Fraction 9
+Machine M6, Day 19, Window 0
+Fraction 10
+Machine M6, Day 20, Window 0
+Fraction 11
+Machine M6, Day 21, Window 0
+Fraction 12
+Machine M6, Day 22, Window 0
+Fraction 13
+Machine M6, Day 27, Window 0
+Fraction 18
+Machine M6, Day 31, Window 0
+Fraction 22
+Machine M6, Day 32, Window 0
+Fraction 23
+Patient 124
+Machine M10, Day 9, Window 0
+Fraction 0
+Machine M10, Day 10, Window 0
+Fraction 1
+Machine M10, Day 11, Window 0
+Fraction 2
+Machine M10, Day 12, Window 0
+Fraction 3
+Patient 125
+Machine M1, Day 9, Window 0
+Fraction 0
+Machine M1, Day 10, Window 0
+Fraction 1
+Machine M1, Day 11, Window 0
+Fraction 2
+Patient 126
+Machine M1, Day 9, Window 1
+Fraction 0
+Machine M1, Day 10, Window 1
+Fraction 1
+Machine M1, Day 11, Window 1
+Fraction 2
+Patient 127
+Machine M1, Day 9, Window 0
+Fraction 0
+Machine M1, Day 10, Window 0
+Fraction 1
+Machine M1, Day 11, Window 0
+Fraction 2
+Patient 128
+Machine M10, Day 10, Window 1
+Fraction 0
+Machine M10, Day 11, Window 1
+Fraction 1
+Machine M10, Day 12, Window 1
+Fraction 2
+Machine M10, Day 13, Window 1
+Fraction 3
+Machine M10, Day 14, Window 1
+Fraction 4
+Machine M10, Day 15, Window 1
+Fraction 5
+Patient 129
+Machine M3, Day 12, Window 1
+Fraction 2
+Machine M3, Day 14, Window 1
+Fraction 4
+Machine M3, Day 15, Window 1
+Fraction 5
+Machine M3, Day 17, Window 1
+Fraction 7
+Machine M3, Day 19, Window 1
+Fraction 9
+Machine M3, Day 20, Window 1
+Fraction 10
+Machine M3, Day 21, Window 1
+Fraction 11
+Machine M3, Day 22, Window 1
+Fraction 12
+Machine M3, Day 25, Window 1
+Fraction 15
+Machine M3, Day 28, Window 1
+Fraction 18
+Machine M3, Day 30, Window 1
+Fraction 20
+Machine M3, Day 33, Window 1
+Fraction 23
+Machine M3, Day 35, Window 1
+Fraction 25
+Machine M9, Day 10, Window 1
+Fraction 0
+Machine M9, Day 11, Window 1
+Fraction 1
+Machine M9, Day 13, Window 1
+Fraction 3
+Machine M9, Day 16, Window 1
+Fraction 6
+Machine M9, Day 18, Window 1
+Fraction 8
+Machine M9, Day 23, Window 1
+Fraction 13
+Machine M9, Day 24, Window 1
+Fraction 14
+Machine M9, Day 26, Window 1
+Fraction 16
+Machine M9, Day 27, Window 1
+Fraction 17
+Machine M9, Day 29, Window 1
+Fraction 19
+Machine M9, Day 31, Window 1
+Fraction 21
+Machine M9, Day 32, Window 1
+Fraction 22
+Machine M9, Day 34, Window 1
+Fraction 24
+Patient 130
+Machine M5, Day 10, Window 0
+Fraction 0
+Machine M5, Day 12, Window 0
+Fraction 2
+Machine M5, Day 13, Window 0
+Fraction 3
+Machine M5, Day 16, Window 0
+Fraction 6
+Machine M5, Day 18, Window 0
+Fraction 8
+Machine M5, Day 19, Window 0
+Fraction 9
+Machine M5, Day 21, Window 0
+Fraction 11
+Machine M5, Day 23, Window 0
+Fraction 13
+Machine M5, Day 25, Window 0
+Fraction 15
+Machine M5, Day 27, Window 0
+Fraction 17
+Machine M5, Day 28, Window 0
+Fraction 18
+Machine M5, Day 29, Window 0
+Fraction 19
+Machine M5, Day 32, Window 0
+Fraction 22
+Machine M5, Day 35, Window 0
+Fraction 25
+Machine M6, Day 11, Window 0
+Fraction 1
+Machine M6, Day 14, Window 0
+Fraction 4
+Machine M6, Day 15, Window 0
+Fraction 5
+Machine M6, Day 17, Window 0
+Fraction 7
+Machine M6, Day 20, Window 0
+Fraction 10
+Machine M6, Day 22, Window 0
+Fraction 12
+Machine M6, Day 24, Window 0
+Fraction 14
+Machine M6, Day 26, Window 0
+Fraction 16
+Machine M6, Day 30, Window 0
+Fraction 20
+Machine M6, Day 31, Window 0
+Fraction 21
+Machine M6, Day 33, Window 0
+Fraction 23
+Machine M6, Day 34, Window 0
+Fraction 24
+Patient 131
+Machine M2, Day 10, Window 1
+Fraction 0
+Machine M2, Day 11, Window 1
+Fraction 1
+Machine M2, Day 12, Window 1
+Fraction 2
+Machine M2, Day 13, Window 1
+Fraction 3
+Machine M2, Day 14, Window 1
+Fraction 4
+Machine M2, Day 15, Window 1
+Fraction 5
+Machine M2, Day 16, Window 1
+Fraction 6
+Machine M2, Day 17, Window 1
+Fraction 7
+Machine M2, Day 18, Window 1
+Fraction 8
+Machine M2, Day 19, Window 1
+Fraction 9
+Machine M2, Day 20, Window 1
+Fraction 10
+Machine M2, Day 21, Window 1
+Fraction 11
+Machine M2, Day 22, Window 1
+Fraction 12
+Machine M2, Day 23, Window 1
+Fraction 13
+Machine M2, Day 24, Window 1
+Fraction 14
+Machine M2, Day 25, Window 1
+Fraction 15
+Machine M2, Day 26, Window 1
+Fraction 16
+Machine M2, Day 27, Window 1
+Fraction 17
+Machine M2, Day 28, Window 1
+Fraction 18
+Machine M2, Day 29, Window 1
+Fraction 19
+Machine M2, Day 30, Window 1
+Fraction 20
+Machine M2, Day 31, Window 1
+Fraction 21
+Machine M2, Day 32, Window 1
+Fraction 22
+Machine M2, Day 33, Window 1
+Fraction 23
+Machine M2, Day 34, Window 1
+Fraction 24
+Machine M2, Day 35, Window 1
+Fraction 25
+Patient 132
+Machine M10, Day 10, Window 0
+Fraction 0
+Machine M10, Day 11, Window 0
+Fraction 1
+Patient 133
+Machine M3, Day 11, Window 1
+Fraction 1
+Machine M3, Day 12, Window 1
+Fraction 2
+Machine M3, Day 14, Window 1
+Fraction 4
+Machine M3, Day 21, Window 1
+Fraction 11
+Machine M3, Day 22, Window 1
+Fraction 12
+Machine M3, Day 23, Window 1
+Fraction 13
+Machine M3, Day 24, Window 1
+Fraction 14
+Machine M3, Day 25, Window 1
+Fraction 15
+Machine M3, Day 27, Window 1
+Fraction 17
+Machine M3, Day 28, Window 1
+Fraction 18
+Machine M3, Day 33, Window 1
+Fraction 23
+Machine M3, Day 34, Window 1
+Fraction 24
+Machine M9, Day 10, Window 1
+Fraction 0
+Machine M9, Day 13, Window 1
+Fraction 3
+Machine M9, Day 15, Window 1
+Fraction 5
+Machine M9, Day 16, Window 1
+Fraction 6
+Machine M9, Day 17, Window 1
+Fraction 7
+Machine M9, Day 18, Window 1
+Fraction 8
+Machine M9, Day 19, Window 1
+Fraction 9
+Machine M9, Day 20, Window 1
+Fraction 10
+Machine M9, Day 26, Window 1
+Fraction 16
+Machine M9, Day 29, Window 1
+Fraction 19
+Machine M9, Day 30, Window 1
+Fraction 20
+Machine M9, Day 31, Window 1
+Fraction 21
+Machine M9, Day 32, Window 1
+Fraction 22
+Patient 134
+Machine M3, Day 11, Window 1
+Fraction 1
+Machine M3, Day 12, Window 1
+Fraction 2
+Machine M3, Day 13, Window 1
+Fraction 3
+Machine M3, Day 14, Window 1
+Fraction 4
+Machine M3, Day 16, Window 1
+Fraction 6
+Machine M3, Day 17, Window 1
+Fraction 7
+Machine M3, Day 19, Window 1
+Fraction 9
+Machine M3, Day 20, Window 1
+Fraction 10
+Machine M3, Day 24, Window 1
+Fraction 14
+Machine M3, Day 26, Window 1
+Fraction 16
+Machine M3, Day 30, Window 1
+Fraction 20
+Machine M9, Day 10, Window 1
+Fraction 0
+Machine M9, Day 15, Window 1
+Fraction 5
+Machine M9, Day 18, Window 1
+Fraction 8
+Machine M9, Day 21, Window 1
+Fraction 11
+Machine M9, Day 22, Window 1
+Fraction 12
+Machine M9, Day 23, Window 1
+Fraction 13
+Machine M9, Day 25, Window 1
+Fraction 15
+Machine M9, Day 27, Window 1
+Fraction 17
+Machine M9, Day 28, Window 1
+Fraction 18
+Machine M9, Day 29, Window 1
+Fraction 19
+Machine M9, Day 31, Window 1
+Fraction 21
+Patient 135
+Machine M5, Day 12, Window 1
+Fraction 2
+Machine M6, Day 10, Window 1
+Fraction 0
+Machine M6, Day 11, Window 1
+Fraction 1
+Patient 136
+Machine M5, Day 10, Window 1
+Fraction 0
+Machine M5, Day 11, Window 1
+Fraction 1
+Machine M5, Day 12, Window 1
+Fraction 2
+Machine M5, Day 17, Window 1
+Fraction 7
+Machine M5, Day 19, Window 1
+Fraction 9
+Machine M5, Day 28, Window 1
+Fraction 18
+Machine M5, Day 29, Window 1
+Fraction 19
+Machine M5, Day 30, Window 1
+Fraction 20
+Machine M5, Day 31, Window 1
+Fraction 21
+Machine M5, Day 32, Window 1
+Fraction 22
+Machine M6, Day 13, Window 1
+Fraction 3
+Machine M6, Day 14, Window 1
+Fraction 4
+Machine M6, Day 15, Window 1
+Fraction 5
+Machine M6, Day 16, Window 1
+Fraction 6
+Machine M6, Day 18, Window 1
+Fraction 8
+Machine M6, Day 20, Window 1
+Fraction 10
+Machine M6, Day 21, Window 1
+Fraction 11
+Machine M6, Day 22, Window 1
+Fraction 12
+Machine M6, Day 23, Window 1
+Fraction 13
+Machine M6, Day 24, Window 1
+Fraction 14
+Machine M6, Day 25, Window 1
+Fraction 15
+Machine M6, Day 26, Window 1
+Fraction 16
+Machine M6, Day 27, Window 1
+Fraction 17
+Machine M6, Day 33, Window 1
+Fraction 23
+Patient 137
+Machine M5, Day 10, Window 1
+Fraction 0
+Machine M5, Day 11, Window 1
+Fraction 1
+Machine M5, Day 12, Window 1
+Fraction 2
+Machine M5, Day 13, Window 1
+Fraction 3
+Machine M5, Day 25, Window 1
+Fraction 15
+Machine M5, Day 26, Window 1
+Fraction 16
+Machine M5, Day 27, Window 1
+Fraction 17
+Machine M5, Day 28, Window 1
+Fraction 18
+Machine M5, Day 29, Window 1
+Fraction 19
+Machine M5, Day 30, Window 1
+Fraction 20
+Machine M5, Day 31, Window 1
+Fraction 21
+Machine M5, Day 32, Window 1
+Fraction 22
+Machine M5, Day 33, Window 1
+Fraction 23
+Machine M5, Day 34, Window 1
+Fraction 24
+Machine M6, Day 14, Window 1
+Fraction 4
+Machine M6, Day 15, Window 1
+Fraction 5
+Machine M6, Day 16, Window 1
+Fraction 6
+Machine M6, Day 17, Window 1
+Fraction 7
+Machine M6, Day 18, Window 1
+Fraction 8
+Machine M6, Day 19, Window 1
+Fraction 9
+Machine M6, Day 20, Window 1
+Fraction 10
+Machine M6, Day 21, Window 1
+Fraction 11
+Machine M6, Day 22, Window 1
+Fraction 12
+Machine M6, Day 23, Window 1
+Fraction 13
+Machine M6, Day 24, Window 1
+Fraction 14
+Patient 138
+Machine M2, Day 10, Window 0
+Fraction 0
+Machine M2, Day 11, Window 0
+Fraction 1
+Machine M2, Day 12, Window 0
+Fraction 2
+Machine M2, Day 13, Window 0
+Fraction 3
+Machine M2, Day 14, Window 0
+Fraction 4
+Machine M2, Day 15, Window 0
+Fraction 5
+Machine M2, Day 16, Window 0
+Fraction 6
+Machine M2, Day 17, Window 0
+Fraction 7
+Machine M2, Day 18, Window 0
+Fraction 8
+Machine M2, Day 19, Window 0
+Fraction 9
+Machine M2, Day 20, Window 0
+Fraction 10
+Machine M2, Day 21, Window 0
+Fraction 11
+Machine M2, Day 22, Window 0
+Fraction 12
+Machine M2, Day 23, Window 0
+Fraction 13
+Machine M2, Day 24, Window 0
+Fraction 14
+Machine M2, Day 25, Window 0
+Fraction 15
+Machine M2, Day 26, Window 0
+Fraction 16
+Machine M2, Day 27, Window 0
+Fraction 17
+Machine M2, Day 28, Window 0
+Fraction 18
+Machine M2, Day 29, Window 0
+Fraction 19
+Machine M2, Day 30, Window 0
+Fraction 20
+Machine M2, Day 31, Window 0
+Fraction 21
+Machine M2, Day 32, Window 0
+Fraction 22
+Machine M2, Day 33, Window 0
+Fraction 23
+Machine M2, Day 34, Window 0
+Fraction 24
+Machine M2, Day 35, Window 0
+Fraction 25
+Patient 139
+Machine M3, Day 12, Window 0
+Fraction 1
+Machine M3, Day 13, Window 0
+Fraction 2
+Machine M3, Day 15, Window 0
+Fraction 4
+Machine M3, Day 26, Window 0
+Fraction 15
+Machine M3, Day 29, Window 0
+Fraction 18
+Machine M3, Day 30, Window 0
+Fraction 19
+Machine M3, Day 31, Window 0
+Fraction 20
+Machine M9, Day 11, Window 0
+Fraction 0
+Machine M9, Day 14, Window 0
+Fraction 3
+Machine M9, Day 16, Window 0
+Fraction 5
+Machine M9, Day 17, Window 0
+Fraction 6
+Machine M9, Day 18, Window 0
+Fraction 7
+Machine M9, Day 19, Window 0
+Fraction 8
+Machine M9, Day 20, Window 0
+Fraction 9
+Machine M9, Day 21, Window 0
+Fraction 10
+Machine M9, Day 22, Window 0
+Fraction 11
+Machine M9, Day 23, Window 0
+Fraction 12
+Machine M9, Day 24, Window 0
+Fraction 13
+Machine M9, Day 25, Window 0
+Fraction 14
+Machine M9, Day 27, Window 0
+Fraction 16
+Machine M9, Day 28, Window 0
+Fraction 17
+Patient 140
+Machine M5, Day 11, Window 1
+Fraction 0
+Machine M5, Day 12, Window 1
+Fraction 1
+Machine M5, Day 13, Window 1
+Fraction 2
+Machine M5, Day 16, Window 1
+Fraction 5
+Machine M5, Day 18, Window 1
+Fraction 7
+Machine M5, Day 20, Window 1
+Fraction 9
+Machine M5, Day 22, Window 1
+Fraction 11
+Machine M5, Day 23, Window 1
+Fraction 12
+Machine M5, Day 24, Window 1
+Fraction 13
+Machine M5, Day 26, Window 1
+Fraction 15
+Machine M5, Day 27, Window 1
+Fraction 16
+Machine M5, Day 28, Window 1
+Fraction 17
+Machine M5, Day 30, Window 1
+Fraction 19
+Machine M5, Day 31, Window 1
+Fraction 20
+Machine M5, Day 34, Window 1
+Fraction 23
+Machine M6, Day 14, Window 1
+Fraction 3
+Machine M6, Day 15, Window 1
+Fraction 4
+Machine M6, Day 17, Window 1
+Fraction 6
+Machine M6, Day 19, Window 1
+Fraction 8
+Machine M6, Day 21, Window 1
+Fraction 10
+Machine M6, Day 25, Window 1
+Fraction 14
+Machine M6, Day 29, Window 1
+Fraction 18
+Machine M6, Day 32, Window 1
+Fraction 21
+Machine M6, Day 33, Window 1
+Fraction 22
+Patient 141
+Machine M2, Day 11, Window 1
+Fraction 0
+Machine M2, Day 12, Window 1
+Fraction 1
+Machine M2, Day 13, Window 1
+Fraction 2
+Machine M2, Day 14, Window 1
+Fraction 3
+Machine M2, Day 15, Window 1
+Fraction 4
+Machine M2, Day 16, Window 1
+Fraction 5
+Machine M2, Day 17, Window 1
+Fraction 6
+Machine M2, Day 18, Window 1
+Fraction 7
+Machine M2, Day 19, Window 1
+Fraction 8
+Machine M2, Day 20, Window 1
+Fraction 9
+Machine M2, Day 21, Window 1
+Fraction 10
+Machine M2, Day 22, Window 1
+Fraction 11
+Machine M2, Day 23, Window 1
+Fraction 12
+Machine M2, Day 24, Window 1
+Fraction 13
+Machine M2, Day 25, Window 1
+Fraction 14
+Machine M2, Day 26, Window 1
+Fraction 15
+Machine M2, Day 27, Window 1
+Fraction 16
+Machine M2, Day 28, Window 1
+Fraction 17
+Machine M2, Day 29, Window 1
+Fraction 18
+Machine M2, Day 30, Window 1
+Fraction 19
+Machine M2, Day 31, Window 1
+Fraction 20
+Machine M2, Day 32, Window 1
+Fraction 21
+Patient 142
+Machine M3, Day 12, Window 1
+Fraction 1
+Machine M3, Day 13, Window 1
+Fraction 2
+Machine M3, Day 14, Window 1
+Fraction 3
+Machine M3, Day 15, Window 1
+Fraction 4
+Machine M3, Day 17, Window 1
+Fraction 6
+Machine M3, Day 18, Window 1
+Fraction 7
+Machine M3, Day 20, Window 1
+Fraction 9
+Machine M3, Day 28, Window 1
+Fraction 17
+Machine M3, Day 31, Window 1
+Fraction 20
+Machine M9, Day 11, Window 1
+Fraction 0
+Machine M9, Day 16, Window 1
+Fraction 5
+Machine M9, Day 19, Window 1
+Fraction 8
+Machine M9, Day 21, Window 1
+Fraction 10
+Machine M9, Day 22, Window 1
+Fraction 11
+Machine M9, Day 23, Window 1
+Fraction 12
+Machine M9, Day 24, Window 1
+Fraction 13
+Machine M9, Day 25, Window 1
+Fraction 14
+Machine M9, Day 26, Window 1
+Fraction 15
+Machine M9, Day 27, Window 1
+Fraction 16
+Machine M9, Day 29, Window 1
+Fraction 18
+Machine M9, Day 30, Window 1
+Fraction 19
+Machine M9, Day 32, Window 1
+Fraction 21
+Patient 143
+Machine M5, Day 13, Window 0
+Fraction 2
+Machine M6, Day 11, Window 0
+Fraction 0
+Machine M6, Day 12, Window 0
+Fraction 1
+Patient 144
+Machine M4, Day 11, Window 1
+Fraction 0
+Machine M4, Day 12, Window 1
+Fraction 1
+Machine M4, Day 13, Window 1
+Fraction 2
+Patient 145
+Machine M5, Day 13, Window 0
+Fraction 2
+Machine M6, Day 11, Window 0
+Fraction 0
+Machine M6, Day 12, Window 0
+Fraction 1
+Patient 146
+Machine M4, Day 11, Window 1
+Fraction 0
+Machine M4, Day 12, Window 1
+Fraction 1
+Machine M4, Day 13, Window 1
+Fraction 2
+Patient 147
+Machine M2, Day 11, Window 0
+Fraction 0
+Machine M2, Day 12, Window 0
+Fraction 1
+Machine M2, Day 13, Window 0
+Fraction 2
+Machine M2, Day 14, Window 0
+Fraction 3
+Machine M2, Day 15, Window 0
+Fraction 4
+Machine M2, Day 16, Window 0
+Fraction 5
+Machine M2, Day 17, Window 0
+Fraction 6
+Machine M2, Day 18, Window 0
+Fraction 7
+Machine M2, Day 19, Window 0
+Fraction 8
+Machine M2, Day 20, Window 0
+Fraction 9
+Machine M2, Day 21, Window 0
+Fraction 10
+Machine M2, Day 22, Window 0
+Fraction 11
+Machine M2, Day 23, Window 0
+Fraction 12
+Machine M2, Day 24, Window 0
+Fraction 13
+Machine M2, Day 25, Window 0
+Fraction 14
+Machine M2, Day 26, Window 0
+Fraction 15
+Machine M2, Day 27, Window 0
+Fraction 16
+Machine M2, Day 28, Window 0
+Fraction 17
+Machine M2, Day 29, Window 0
+Fraction 18
+Machine M2, Day 30, Window 0
+Fraction 19
+Machine M2, Day 31, Window 0
+Fraction 20
+Machine M2, Day 32, Window 0
+Fraction 21
+Patient 148
+Machine M10, Day 11, Window 0
+Fraction 0
+Machine M10, Day 12, Window 0
+Fraction 1
+Machine M10, Day 13, Window 0
+Fraction 2
+Patient 149
+Machine M7, Day 11, Window 0
+Fraction 0
+Machine M7, Day 12, Window 0
+Fraction 1
+Machine M7, Day 13, Window 0
+Fraction 2
+Machine M7, Day 14, Window 0
+Fraction 3
+Machine M7, Day 15, Window 0
+Fraction 4
+Machine M7, Day 16, Window 0
+Fraction 5
+Machine M7, Day 17, Window 0
+Fraction 6
+Machine M7, Day 18, Window 0
+Fraction 7
+Machine M7, Day 19, Window 0
+Fraction 8
+Machine M7, Day 20, Window 0
+Fraction 9
+Machine M7, Day 21, Window 0
+Fraction 10
+Machine M7, Day 22, Window 0
+Fraction 11
+Machine M7, Day 23, Window 0
+Fraction 12
+Machine M7, Day 24, Window 0
+Fraction 13
+Machine M7, Day 25, Window 0
+Fraction 14
+Machine M7, Day 26, Window 0
+Fraction 15
+Machine M7, Day 27, Window 0
+Fraction 16
+Machine M7, Day 28, Window 0
+Fraction 17
+Machine M7, Day 29, Window 0
+Fraction 18
+Machine M7, Day 30, Window 0
+Fraction 19
+Patient 150
+Machine M3, Day 20, Window 1
+Fraction 7
+Machine M9, Day 13, Window 1
+Fraction 0
+Machine M9, Day 14, Window 1
+Fraction 1
+Machine M9, Day 15, Window 1
+Fraction 2
+Machine M9, Day 16, Window 1
+Fraction 3
+Machine M9, Day 17, Window 1
+Fraction 4
+Machine M9, Day 18, Window 1
+Fraction 5
+Machine M9, Day 19, Window 1
+Fraction 6
+Machine M9, Day 21, Window 1
+Fraction 8
+Machine M9, Day 22, Window 1
+Fraction 9
+Machine M9, Day 23, Window 1
+Fraction 10
+Machine M9, Day 24, Window 1
+Fraction 11
+Machine M9, Day 25, Window 1
+Fraction 12
+Machine M9, Day 26, Window 1
+Fraction 13
+Machine M9, Day 27, Window 1
+Fraction 14
+Machine M9, Day 28, Window 1
+Fraction 15
+Machine M9, Day 29, Window 1
+Fraction 16
+Machine M9, Day 30, Window 1
+Fraction 17
+Machine M9, Day 31, Window 1
+Fraction 18
+Patient 151
+Machine M10, Day 13, Window 0
+Fraction 0
+Machine M10, Day 14, Window 0
+Fraction 1
+Machine M10, Day 15, Window 0
+Fraction 2
+Machine M10, Day 16, Window 0
+Fraction 3
+Patient 152
+Machine M5, Day 14, Window 0
+Fraction 1
+Machine M5, Day 15, Window 0
+Fraction 2
+Machine M5, Day 17, Window 0
+Fraction 4
+Machine M5, Day 18, Window 0
+Fraction 5
+Machine M5, Day 21, Window 0
+Fraction 8
+Machine M5, Day 23, Window 0
+Fraction 10
+Machine M6, Day 13, Window 0
+Fraction 0
+Machine M6, Day 16, Window 0
+Fraction 3
+Machine M6, Day 19, Window 0
+Fraction 6
+Machine M6, Day 20, Window 0
+Fraction 7
+Machine M6, Day 22, Window 0
+Fraction 9
+Machine M6, Day 24, Window 0
+Fraction 11
+Machine M6, Day 25, Window 0
+Fraction 12
+Patient 153
+Machine M3, Day 13, Window 1
+Fraction 0
+Machine M3, Day 15, Window 1
+Fraction 2
+Machine M3, Day 16, Window 1
+Fraction 3
+Machine M3, Day 17, Window 1
+Fraction 4
+Machine M3, Day 18, Window 1
+Fraction 5
+Machine M3, Day 20, Window 1
+Fraction 7
+Machine M3, Day 24, Window 1
+Fraction 11
+Machine M3, Day 25, Window 1
+Fraction 12
+Machine M3, Day 26, Window 1
+Fraction 13
+Machine M3, Day 27, Window 1
+Fraction 14
+Machine M3, Day 28, Window 1
+Fraction 15
+Machine M3, Day 29, Window 1
+Fraction 16
+Machine M3, Day 30, Window 1
+Fraction 17
+Machine M3, Day 31, Window 1
+Fraction 18
+Machine M3, Day 32, Window 1
+Fraction 19
+Machine M3, Day 33, Window 1
+Fraction 20
+Machine M3, Day 35, Window 1
+Fraction 22
+Machine M9, Day 14, Window 1
+Fraction 1
+Machine M9, Day 19, Window 1
+Fraction 6
+Machine M9, Day 21, Window 1
+Fraction 8
+Machine M9, Day 22, Window 1
+Fraction 9
+Machine M9, Day 23, Window 1
+Fraction 10
+Machine M9, Day 34, Window 1
+Fraction 21
+Machine M9, Day 36, Window 1
+Fraction 23
+Patient 154
+Machine M10, Day 13, Window 0
+Fraction 0
+Patient 155
+Machine M4, Day 12, Window 1
+Fraction 0
+Machine M4, Day 13, Window 1
+Fraction 1
+Machine M4, Day 14, Window 1
+Fraction 2
+Patient 156
+Machine M3, Day 20, Window 0
+Fraction 7
+Machine M3, Day 21, Window 0
+Fraction 8
+Machine M3, Day 22, Window 0
+Fraction 9
+Machine M3, Day 23, Window 0
+Fraction 10
+Machine M3, Day 24, Window 0
+Fraction 11
+Machine M9, Day 13, Window 0
+Fraction 0
+Machine M9, Day 14, Window 0
+Fraction 1
+Machine M9, Day 15, Window 0
+Fraction 2
+Machine M9, Day 16, Window 0
+Fraction 3
+Machine M9, Day 17, Window 0
+Fraction 4
+Machine M9, Day 18, Window 0
+Fraction 5
+Machine M9, Day 19, Window 0
+Fraction 6
+Machine M9, Day 25, Window 0
+Fraction 12
+Machine M9, Day 26, Window 0
+Fraction 13
+Machine M9, Day 27, Window 0
+Fraction 14
+Machine M9, Day 28, Window 0
+Fraction 15
+Machine M9, Day 29, Window 0
+Fraction 16
+Machine M9, Day 30, Window 0
+Fraction 17
+Machine M9, Day 31, Window 0
+Fraction 18
+Machine M9, Day 32, Window 0
+Fraction 19
+Machine M9, Day 33, Window 0
+Fraction 20
+Machine M9, Day 34, Window 0
+Fraction 21
+Patient 157
+Machine M3, Day 14, Window 1
+Fraction 1
+Machine M3, Day 15, Window 1
+Fraction 2
+Machine M3, Day 16, Window 1
+Fraction 3
+Machine M3, Day 17, Window 1
+Fraction 4
+Machine M3, Day 18, Window 1
+Fraction 5
+Machine M3, Day 20, Window 1
+Fraction 7
+Machine M3, Day 21, Window 1
+Fraction 8
+Machine M3, Day 24, Window 1
+Fraction 11
+Machine M3, Day 25, Window 1
+Fraction 12
+Machine M3, Day 26, Window 1
+Fraction 13
+Machine M3, Day 27, Window 1
+Fraction 14
+Machine M3, Day 28, Window 1
+Fraction 15
+Machine M3, Day 32, Window 1
+Fraction 19
+Machine M3, Day 33, Window 1
+Fraction 20
+Machine M3, Day 34, Window 1
+Fraction 21
+Machine M3, Day 35, Window 1
+Fraction 22
+Machine M3, Day 36, Window 1
+Fraction 23
+Machine M3, Day 37, Window 1
+Fraction 24
+Machine M9, Day 13, Window 1
+Fraction 0
+Machine M9, Day 19, Window 1
+Fraction 6
+Machine M9, Day 22, Window 1
+Fraction 9
+Machine M9, Day 23, Window 1
+Fraction 10
+Machine M9, Day 29, Window 1
+Fraction 16
+Machine M9, Day 30, Window 1
+Fraction 17
+Machine M9, Day 31, Window 1
+Fraction 18
+Machine M9, Day 38, Window 1
+Fraction 25
+Patient 158
+Machine M7, Day 13, Window 0
+Fraction 0
+Machine M7, Day 14, Window 0
+Fraction 1
+Machine M7, Day 15, Window 0
+Fraction 2
+Machine M7, Day 16, Window 0
+Fraction 3
+Machine M7, Day 17, Window 0
+Fraction 4
+Machine M7, Day 18, Window 0
+Fraction 5
+Machine M7, Day 19, Window 0
+Fraction 6
+Machine M7, Day 20, Window 0
+Fraction 7
+Machine M7, Day 21, Window 0
+Fraction 8
+Machine M7, Day 22, Window 0
+Fraction 9
+Machine M7, Day 23, Window 0
+Fraction 10
+Machine M7, Day 24, Window 0
+Fraction 11
+Machine M7, Day 25, Window 0
+Fraction 12
+Machine M7, Day 26, Window 0
+Fraction 13
+Machine M7, Day 27, Window 0
+Fraction 14
+Machine M7, Day 28, Window 0
+Fraction 15
+Machine M7, Day 29, Window 0
+Fraction 16
+Machine M7, Day 30, Window 0
+Fraction 17
+Machine M7, Day 31, Window 0
+Fraction 18
+Machine M7, Day 32, Window 0
+Fraction 19
+Machine M7, Day 33, Window 0
+Fraction 20
+Machine M7, Day 34, Window 0
+Fraction 21
+Machine M7, Day 35, Window 0
+Fraction 22
+Machine M7, Day 36, Window 0
+Fraction 23
+Patient 159
+Machine M10, Day 13, Window 1
+Fraction 0
+Machine M10, Day 14, Window 1
+Fraction 1
+Machine M10, Day 15, Window 1
+Fraction 2
+Machine M10, Day 16, Window 1
+Fraction 3
+Patient 160
+Machine M4, Day 12, Window 0
+Fraction 0
+Machine M4, Day 13, Window 0
+Fraction 1
+Machine M4, Day 14, Window 0
+Fraction 2
+Patient 161
+Machine M8, Day 13, Window 1
+Fraction 0
+Machine M8, Day 14, Window 1
+Fraction 1
+Machine M8, Day 15, Window 1
+Fraction 2
+Patient 162
+Machine M3, Day 13, Window 1
+Fraction 0
+Machine M3, Day 14, Window 1
+Fraction 1
+Machine M3, Day 15, Window 1
+Fraction 2
+Machine M3, Day 16, Window 1
+Fraction 3
+Machine M3, Day 17, Window 1
+Fraction 4
+Machine M3, Day 18, Window 1
+Fraction 5
+Machine M3, Day 19, Window 1
+Fraction 6
+Machine M3, Day 21, Window 1
+Fraction 8
+Machine M3, Day 28, Window 1
+Fraction 15
+Machine M3, Day 32, Window 1
+Fraction 19
+Machine M3, Day 33, Window 1
+Fraction 20
+Machine M9, Day 20, Window 1
+Fraction 7
+Machine M9, Day 22, Window 1
+Fraction 9
+Machine M9, Day 23, Window 1
+Fraction 10
+Machine M9, Day 24, Window 1
+Fraction 11
+Machine M9, Day 25, Window 1
+Fraction 12
+Machine M9, Day 26, Window 1
+Fraction 13
+Machine M9, Day 27, Window 1
+Fraction 14
+Machine M9, Day 29, Window 1
+Fraction 16
+Machine M9, Day 30, Window 1
+Fraction 17
+Machine M9, Day 31, Window 1
+Fraction 18
+Patient 163
+Machine M4, Day 13, Window 1
+Fraction 0
+Machine M4, Day 14, Window 1
+Fraction 1
+Machine M4, Day 15, Window 1
+Fraction 2
+Patient 164
+Machine M8, Day 13, Window 0
+Fraction 0
+Machine M8, Day 14, Window 0
+Fraction 1
+Machine M8, Day 15, Window 0
+Fraction 2
+Patient 165
+Machine M10, Day 13, Window 1
+Fraction 0
+Machine M10, Day 14, Window 1
+Fraction 1
+Patient 166
+Machine M5, Day 13, Window 1
+Fraction 0
+Machine M5, Day 14, Window 1
+Fraction 1
+Machine M5, Day 16, Window 1
+Fraction 3
+Machine M5, Day 17, Window 1
+Fraction 4
+Machine M5, Day 18, Window 1
+Fraction 5
+Machine M5, Day 20, Window 1
+Fraction 7
+Machine M5, Day 21, Window 1
+Fraction 8
+Machine M5, Day 22, Window 1
+Fraction 9
+Machine M5, Day 23, Window 1
+Fraction 10
+Machine M5, Day 25, Window 1
+Fraction 12
+Machine M5, Day 26, Window 1
+Fraction 13
+Machine M5, Day 28, Window 1
+Fraction 15
+Machine M5, Day 29, Window 1
+Fraction 16
+Machine M5, Day 30, Window 1
+Fraction 17
+Machine M5, Day 31, Window 1
+Fraction 18
+Machine M5, Day 32, Window 1
+Fraction 19
+Machine M5, Day 34, Window 1
+Fraction 21
+Machine M5, Day 35, Window 1
+Fraction 22
+Machine M5, Day 36, Window 1
+Fraction 23
+Machine M6, Day 15, Window 1
+Fraction 2
+Machine M6, Day 19, Window 1
+Fraction 6
+Machine M6, Day 24, Window 1
+Fraction 11
+Machine M6, Day 27, Window 1
+Fraction 14
+Machine M6, Day 33, Window 1
+Fraction 20
+Machine M6, Day 37, Window 1
+Fraction 24
+Machine M6, Day 38, Window 1
+Fraction 25
+Patient 167
+Machine M5, Day 17, Window 0
+Fraction 4
+Machine M5, Day 19, Window 0
+Fraction 6
+Machine M5, Day 21, Window 0
+Fraction 8
+Machine M5, Day 26, Window 0
+Fraction 13
+Machine M5, Day 29, Window 0
+Fraction 16
+Machine M5, Day 31, Window 0
+Fraction 18
+Machine M5, Day 33, Window 0
+Fraction 20
+Machine M5, Day 35, Window 0
+Fraction 22
+Machine M5, Day 36, Window 0
+Fraction 23
+Machine M5, Day 37, Window 0
+Fraction 24
+Machine M5, Day 38, Window 0
+Fraction 25
+Machine M6, Day 13, Window 0
+Fraction 0
+Machine M6, Day 14, Window 0
+Fraction 1
+Machine M6, Day 15, Window 0
+Fraction 2
+Machine M6, Day 16, Window 0
+Fraction 3
+Machine M6, Day 18, Window 0
+Fraction 5
+Machine M6, Day 20, Window 0
+Fraction 7
+Machine M6, Day 22, Window 0
+Fraction 9
+Machine M6, Day 23, Window 0
+Fraction 10
+Machine M6, Day 24, Window 0
+Fraction 11
+Machine M6, Day 25, Window 0
+Fraction 12
+Machine M6, Day 27, Window 0
+Fraction 14
+Machine M6, Day 28, Window 0
+Fraction 15
+Machine M6, Day 30, Window 0
+Fraction 17
+Machine M6, Day 32, Window 0
+Fraction 19
+Machine M6, Day 34, Window 0
+Fraction 21
+Patient 168
+Machine M4, Day 13, Window 1
+Fraction 0
+Machine M4, Day 14, Window 1
+Fraction 1
+Machine M4, Day 15, Window 1
+Fraction 2
+Patient 169
+Machine M8, Day 13, Window 0
+Fraction 0
+Machine M8, Day 14, Window 0
+Fraction 1
+Machine M8, Day 15, Window 0
+Fraction 2
+Patient 170
+Machine M4, Day 13, Window 1
+Fraction 0
+Machine M4, Day 14, Window 1
+Fraction 1
+Machine M4, Day 15, Window 1
+Fraction 2
+Patient 171
+Machine M3, Day 13, Window 0
+Fraction 0
+Machine M3, Day 14, Window 0
+Fraction 1
+Machine M3, Day 18, Window 0
+Fraction 5
+Machine M3, Day 20, Window 0
+Fraction 7
+Machine M3, Day 22, Window 0
+Fraction 9
+Machine M3, Day 23, Window 0
+Fraction 10
+Machine M3, Day 24, Window 0
+Fraction 11
+Machine M3, Day 28, Window 0
+Fraction 15
+Machine M3, Day 33, Window 0
+Fraction 20
+Machine M3, Day 37, Window 0
+Fraction 24
+Machine M9, Day 15, Window 0
+Fraction 2
+Machine M9, Day 16, Window 0
+Fraction 3
+Machine M9, Day 17, Window 0
+Fraction 4
+Machine M9, Day 19, Window 0
+Fraction 6
+Machine M9, Day 21, Window 0
+Fraction 8
+Machine M9, Day 25, Window 0
+Fraction 12
+Machine M9, Day 26, Window 0
+Fraction 13
+Machine M9, Day 27, Window 0
+Fraction 14
+Machine M9, Day 29, Window 0
+Fraction 16
+Machine M9, Day 30, Window 0
+Fraction 17
+Machine M9, Day 31, Window 0
+Fraction 18
+Machine M9, Day 32, Window 0
+Fraction 19
+Machine M9, Day 34, Window 0
+Fraction 21
+Machine M9, Day 35, Window 0
+Fraction 22
+Machine M9, Day 36, Window 0
+Fraction 23
+Machine M9, Day 38, Window 0
+Fraction 25
+Patient 172
+Machine M4, Day 14, Window 1
+Fraction 0
+Machine M4, Day 15, Window 1
+Fraction 1
+Machine M4, Day 16, Window 1
+Fraction 2
+Patient 173
+Machine M4, Day 14, Window 1
+Fraction 0
+Machine M4, Day 15, Window 1
+Fraction 1
+Machine M4, Day 16, Window 1
+Fraction 2
+Patient 174
+Machine M3, Day 14, Window 1
+Fraction 0
+Machine M3, Day 15, Window 1
+Fraction 1
+Machine M3, Day 16, Window 1
+Fraction 2
+Patient 175
+Machine M5, Day 14, Window 1
+Fraction 0
+Machine M6, Day 15, Window 1
+Fraction 1
+Machine M6, Day 16, Window 1
+Fraction 2
+Patient 176
+Machine M10, Day 14, Window 0
+Fraction 0
+Machine M10, Day 15, Window 0
+Fraction 1
+Machine M10, Day 16, Window 0
+Fraction 2
+Machine M10, Day 17, Window 0
+Fraction 3
+Machine M10, Day 18, Window 0
+Fraction 4
+Patient 177
+Machine M2, Day 14, Window 0
+Fraction 0
+Machine M2, Day 15, Window 0
+Fraction 1
+Machine M2, Day 16, Window 0
+Fraction 2
+Machine M2, Day 17, Window 0
+Fraction 3
+Machine M2, Day 18, Window 0
+Fraction 4
+Machine M2, Day 19, Window 0
+Fraction 5
+Machine M2, Day 20, Window 0
+Fraction 6
+Machine M2, Day 21, Window 0
+Fraction 7
+Machine M2, Day 22, Window 0
+Fraction 8
+Machine M2, Day 23, Window 0
+Fraction 9
+Machine M2, Day 24, Window 0
+Fraction 10
+Machine M2, Day 25, Window 0
+Fraction 11
+Machine M2, Day 26, Window 0
+Fraction 12
+Machine M2, Day 27, Window 0
+Fraction 13
+Machine M2, Day 28, Window 0
+Fraction 14
+Machine M2, Day 29, Window 0
+Fraction 15
+Machine M2, Day 30, Window 0
+Fraction 16
+Machine M2, Day 31, Window 0
+Fraction 17
+Machine M2, Day 32, Window 0
+Fraction 18
+Machine M2, Day 33, Window 0
+Fraction 19
+Machine M2, Day 34, Window 0
+Fraction 20
+Machine M2, Day 35, Window 0
+Fraction 21
+Machine M2, Day 36, Window 0
+Fraction 22
+Machine M2, Day 37, Window 0
+Fraction 23
+Machine M2, Day 38, Window 0
+Fraction 24
+Patient 178
+Machine M4, Day 14, Window 1
+Fraction 0
+Machine M4, Day 15, Window 1
+Fraction 1
+Machine M4, Day 16, Window 1
+Fraction 2
+Patient 179
+Machine M4, Day 14, Window 1
+Fraction 0
+Machine M4, Day 15, Window 1
+Fraction 1
+Machine M4, Day 16, Window 1
+Fraction 2
+Patient 180
+Machine M5, Day 15, Window 1
+Fraction 1
+Machine M6, Day 14, Window 1
+Fraction 0
+Machine M6, Day 16, Window 1
+Fraction 2
+Patient 181
+Machine M3, Day 16, Window 1
+Fraction 1
+Machine M3, Day 17, Window 1
+Fraction 2
+Machine M3, Day 18, Window 1
+Fraction 3
+Machine M3, Day 19, Window 1
+Fraction 4
+Machine M3, Day 20, Window 1
+Fraction 5
+Machine M3, Day 23, Window 1
+Fraction 8
+Machine M3, Day 24, Window 1
+Fraction 9
+Machine M3, Day 25, Window 1
+Fraction 10
+Machine M3, Day 28, Window 1
+Fraction 13
+Machine M3, Day 30, Window 1
+Fraction 15
+Machine M3, Day 33, Window 1
+Fraction 18
+Machine M3, Day 34, Window 1
+Fraction 19
+Machine M3, Day 36, Window 1
+Fraction 21
+Machine M3, Day 38, Window 1
+Fraction 23
+Machine M3, Day 40, Window 1
+Fraction 25
+Machine M9, Day 15, Window 1
+Fraction 0
+Machine M9, Day 21, Window 1
+Fraction 6
+Machine M9, Day 22, Window 1
+Fraction 7
+Machine M9, Day 26, Window 1
+Fraction 11
+Machine M9, Day 27, Window 1
+Fraction 12
+Machine M9, Day 29, Window 1
+Fraction 14
+Machine M9, Day 31, Window 1
+Fraction 16
+Machine M9, Day 32, Window 1
+Fraction 17
+Machine M9, Day 35, Window 1
+Fraction 20
+Machine M9, Day 37, Window 1
+Fraction 22
+Machine M9, Day 39, Window 1
+Fraction 24
+Patient 182
+Machine M3, Day 15, Window 1
+Fraction 0
+Machine M3, Day 16, Window 1
+Fraction 1
+Machine M3, Day 17, Window 1
+Fraction 2
+Machine M3, Day 18, Window 1
+Fraction 3
+Machine M3, Day 20, Window 1
+Fraction 5
+Machine M3, Day 23, Window 1
+Fraction 8
+Machine M3, Day 25, Window 1
+Fraction 10
+Machine M3, Day 28, Window 1
+Fraction 13
+Machine M3, Day 30, Window 1
+Fraction 15
+Machine M3, Day 31, Window 1
+Fraction 16
+Machine M3, Day 33, Window 1
+Fraction 18
+Machine M3, Day 34, Window 1
+Fraction 19
+Machine M3, Day 36, Window 1
+Fraction 21
+Machine M3, Day 38, Window 1
+Fraction 23
+Machine M9, Day 19, Window 1
+Fraction 4
+Machine M9, Day 21, Window 1
+Fraction 6
+Machine M9, Day 22, Window 1
+Fraction 7
+Machine M9, Day 24, Window 1
+Fraction 9
+Machine M9, Day 26, Window 1
+Fraction 11
+Machine M9, Day 27, Window 1
+Fraction 12
+Machine M9, Day 29, Window 1
+Fraction 14
+Machine M9, Day 32, Window 1
+Fraction 17
+Machine M9, Day 35, Window 1
+Fraction 20
+Machine M9, Day 37, Window 1
+Fraction 22
+Machine M9, Day 39, Window 1
+Fraction 24
+Machine M9, Day 40, Window 1
+Fraction 25
+Patient 183
+Machine M3, Day 34, Window 0
+Fraction 19
+Machine M3, Day 40, Window 0
+Fraction 25
+Machine M9, Day 15, Window 0
+Fraction 0
+Machine M9, Day 16, Window 0
+Fraction 1
+Machine M9, Day 17, Window 0
+Fraction 2
+Machine M9, Day 18, Window 0
+Fraction 3
+Machine M9, Day 19, Window 0
+Fraction 4
+Machine M9, Day 20, Window 0
+Fraction 5
+Machine M9, Day 21, Window 0
+Fraction 6
+Machine M9, Day 22, Window 0
+Fraction 7
+Machine M9, Day 23, Window 0
+Fraction 8
+Machine M9, Day 24, Window 0
+Fraction 9
+Machine M9, Day 25, Window 0
+Fraction 10
+Machine M9, Day 26, Window 0
+Fraction 11
+Machine M9, Day 27, Window 0
+Fraction 12
+Machine M9, Day 28, Window 0
+Fraction 13
+Machine M9, Day 29, Window 0
+Fraction 14
+Machine M9, Day 30, Window 0
+Fraction 15
+Machine M9, Day 31, Window 0
+Fraction 16
+Machine M9, Day 32, Window 0
+Fraction 17
+Machine M9, Day 33, Window 0
+Fraction 18
+Machine M9, Day 35, Window 0
+Fraction 20
+Machine M9, Day 36, Window 0
+Fraction 21
+Machine M9, Day 37, Window 0
+Fraction 22
+Machine M9, Day 38, Window 0
+Fraction 23
+Machine M9, Day 39, Window 0
+Fraction 24
+Patient 184
+Machine M4, Day 15, Window 1
+Fraction 0
+Machine M4, Day 16, Window 1
+Fraction 1
+Machine M4, Day 17, Window 1
+Fraction 2
+Patient 185
+Machine M5, Day 15, Window 0
+Fraction 0
+Machine M5, Day 20, Window 0
+Fraction 5
+Machine M5, Day 22, Window 0
+Fraction 7
+Machine M5, Day 26, Window 0
+Fraction 11
+Machine M5, Day 27, Window 0
+Fraction 12
+Machine M5, Day 29, Window 0
+Fraction 14
+Machine M5, Day 31, Window 0
+Fraction 16
+Machine M5, Day 33, Window 0
+Fraction 18
+Machine M5, Day 34, Window 0
+Fraction 19
+Machine M5, Day 35, Window 0
+Fraction 20
+Machine M6, Day 16, Window 0
+Fraction 1
+Machine M6, Day 17, Window 0
+Fraction 2
+Machine M6, Day 18, Window 0
+Fraction 3
+Machine M6, Day 19, Window 0
+Fraction 4
+Machine M6, Day 21, Window 0
+Fraction 6
+Machine M6, Day 23, Window 0
+Fraction 8
+Machine M6, Day 24, Window 0
+Fraction 9
+Machine M6, Day 25, Window 0
+Fraction 10
+Machine M6, Day 28, Window 0
+Fraction 13
+Machine M6, Day 30, Window 0
+Fraction 15
+Machine M6, Day 32, Window 0
+Fraction 17
+Machine M6, Day 36, Window 0
+Fraction 21
+Machine M6, Day 37, Window 0
+Fraction 22
+Machine M6, Day 38, Window 0
+Fraction 23
+Patient 186
+Machine M5, Day 15, Window 1
+Fraction 0
+Machine M5, Day 17, Window 1
+Fraction 2
+Machine M5, Day 24, Window 1
+Fraction 9
+Machine M5, Day 25, Window 1
+Fraction 10
+Machine M5, Day 27, Window 1
+Fraction 12
+Machine M5, Day 31, Window 1
+Fraction 16
+Machine M5, Day 33, Window 1
+Fraction 18
+Machine M5, Day 35, Window 1
+Fraction 20
+Machine M5, Day 36, Window 1
+Fraction 21
+Machine M5, Day 37, Window 1
+Fraction 22
+Machine M5, Day 38, Window 1
+Fraction 23
+Machine M5, Day 39, Window 1
+Fraction 24
+Machine M6, Day 16, Window 1
+Fraction 1
+Machine M6, Day 18, Window 1
+Fraction 3
+Machine M6, Day 19, Window 1
+Fraction 4
+Machine M6, Day 20, Window 1
+Fraction 5
+Machine M6, Day 21, Window 1
+Fraction 6
+Machine M6, Day 22, Window 1
+Fraction 7
+Machine M6, Day 23, Window 1
+Fraction 8
+Machine M6, Day 26, Window 1
+Fraction 11
+Machine M6, Day 28, Window 1
+Fraction 13
+Machine M6, Day 29, Window 1
+Fraction 14
+Machine M6, Day 30, Window 1
+Fraction 15
+Machine M6, Day 32, Window 1
+Fraction 17
+Machine M6, Day 34, Window 1
+Fraction 19
+Machine M6, Day 40, Window 1
+Fraction 25
+Patient 187
+Machine M5, Day 16, Window 1
+Fraction 0
+Machine M5, Day 19, Window 1
+Fraction 3
+Machine M5, Day 20, Window 1
+Fraction 4
+Machine M5, Day 22, Window 1
+Fraction 6
+Machine M5, Day 23, Window 1
+Fraction 7
+Machine M5, Day 24, Window 1
+Fraction 8
+Machine M5, Day 26, Window 1
+Fraction 10
+Machine M5, Day 27, Window 1
+Fraction 11
+Machine M5, Day 28, Window 1
+Fraction 12
+Machine M5, Day 30, Window 1
+Fraction 14
+Machine M5, Day 31, Window 1
+Fraction 15
+Machine M5, Day 32, Window 1
+Fraction 16
+Machine M5, Day 33, Window 1
+Fraction 17
+Machine M5, Day 34, Window 1
+Fraction 18
+Machine M5, Day 35, Window 1
+Fraction 19
+Machine M5, Day 37, Window 1
+Fraction 21
+Machine M5, Day 38, Window 1
+Fraction 22
+Machine M6, Day 17, Window 1
+Fraction 1
+Machine M6, Day 18, Window 1
+Fraction 2
+Machine M6, Day 21, Window 1
+Fraction 5
+Machine M6, Day 25, Window 1
+Fraction 9
+Machine M6, Day 29, Window 1
+Fraction 13
+Machine M6, Day 36, Window 1
+Fraction 20
+Machine M6, Day 39, Window 1
+Fraction 23
+Patient 188
+Machine M4, Day 16, Window 1
+Fraction 0
+Machine M4, Day 17, Window 1
+Fraction 1
+Machine M4, Day 18, Window 1
+Fraction 2
+Patient 189
+Machine M6, Day 16, Window 1
+Fraction 0
+Machine M6, Day 17, Window 1
+Fraction 1
+Machine M6, Day 18, Window 1
+Fraction 2
+Patient 190
+Machine M4, Day 16, Window 1
+Fraction 0
+Machine M4, Day 17, Window 1
+Fraction 1
+Machine M4, Day 18, Window 1
+Fraction 2
+Patient 191
+Machine M4, Day 16, Window 1
+Fraction 0
+Machine M4, Day 17, Window 1
+Fraction 1
+Machine M4, Day 18, Window 1
+Fraction 2
+Patient 192
+Machine M10, Day 16, Window 0
+Fraction 0
+Machine M10, Day 17, Window 0
+Fraction 1
+Machine M10, Day 18, Window 0
+Fraction 2
+Patient 193
+Machine M5, Day 20, Window 0
+Fraction 2
+Machine M5, Day 23, Window 0
+Fraction 5
+Machine M5, Day 25, Window 0
+Fraction 7
+Machine M5, Day 26, Window 0
+Fraction 8
+Machine M5, Day 27, Window 0
+Fraction 9
+Machine M6, Day 18, Window 0
+Fraction 0
+Machine M6, Day 19, Window 0
+Fraction 1
+Machine M6, Day 21, Window 0
+Fraction 3
+Machine M6, Day 22, Window 0
+Fraction 4
+Machine M6, Day 24, Window 0
+Fraction 6
+Machine M6, Day 28, Window 0
+Fraction 10
+Machine M6, Day 29, Window 0
+Fraction 11
+Machine M6, Day 30, Window 0
+Fraction 12
+Patient 194
+Machine M1, Day 18, Window 0
+Fraction 0
+Machine M1, Day 19, Window 0
+Fraction 1
+Machine M1, Day 20, Window 0
+Fraction 2
+Machine M1, Day 21, Window 0
+Fraction 3
+Machine M1, Day 22, Window 0
+Fraction 4
+Machine M1, Day 23, Window 0
+Fraction 5
+Machine M1, Day 24, Window 0
+Fraction 6
+Machine M1, Day 25, Window 0
+Fraction 7
+Machine M1, Day 26, Window 0
+Fraction 8
+Machine M1, Day 27, Window 0
+Fraction 9
+Machine M1, Day 28, Window 0
+Fraction 10
+Machine M1, Day 29, Window 0
+Fraction 11
+Machine M1, Day 30, Window 0
+Fraction 12
+Machine M1, Day 31, Window 0
+Fraction 13
+Machine M1, Day 32, Window 0
+Fraction 14
+Machine M1, Day 33, Window 0
+Fraction 15
+Machine M1, Day 34, Window 0
+Fraction 16
+Machine M1, Day 35, Window 0
+Fraction 17
+Machine M1, Day 36, Window 0
+Fraction 18
+Machine M1, Day 37, Window 0
+Fraction 19
+Machine M1, Day 38, Window 0
+Fraction 20
+Machine M1, Day 39, Window 0
+Fraction 21
+Machine M1, Day 40, Window 0
+Fraction 22
+Machine M1, Day 41, Window 0
+Fraction 23
+Patient 195
+Machine M10, Day 18, Window 0
+Fraction 0
+Patient 196
+Machine M8, Day 17, Window 0
+Fraction 0
+Machine M8, Day 18, Window 0
+Fraction 1
+Machine M8, Day 19, Window 0
+Fraction 2
+Patient 197
+Machine M3, Day 18, Window 0
+Fraction 0
+Machine M3, Day 22, Window 0
+Fraction 4
+Machine M3, Day 24, Window 0
+Fraction 6
+Machine M3, Day 25, Window 0
+Fraction 7
+Machine M3, Day 26, Window 0
+Fraction 8
+Machine M3, Day 28, Window 0
+Fraction 10
+Machine M3, Day 33, Window 0
+Fraction 15
+Machine M3, Day 39, Window 0
+Fraction 21
+Machine M3, Day 40, Window 0
+Fraction 22
+Machine M3, Day 41, Window 0
+Fraction 23
+Machine M3, Day 42, Window 0
+Fraction 24
+Machine M9, Day 19, Window 0
+Fraction 1
+Machine M9, Day 20, Window 0
+Fraction 2
+Machine M9, Day 21, Window 0
+Fraction 3
+Machine M9, Day 23, Window 0
+Fraction 5
+Machine M9, Day 27, Window 0
+Fraction 9
+Machine M9, Day 29, Window 0
+Fraction 11
+Machine M9, Day 30, Window 0
+Fraction 12
+Machine M9, Day 31, Window 0
+Fraction 13
+Machine M9, Day 32, Window 0
+Fraction 14
+Machine M9, Day 34, Window 0
+Fraction 16
+Machine M9, Day 35, Window 0
+Fraction 17
+Machine M9, Day 36, Window 0
+Fraction 18
+Machine M9, Day 37, Window 0
+Fraction 19
+Machine M9, Day 38, Window 0
+Fraction 20
+Machine M9, Day 43, Window 0
+Fraction 25
+Patient 198
+Machine M2, Day 18, Window 1
+Fraction 0
+Machine M2, Day 19, Window 1
+Fraction 1
+Machine M2, Day 20, Window 1
+Fraction 2
+Machine M2, Day 21, Window 1
+Fraction 3
+Machine M2, Day 22, Window 1
+Fraction 4
+Machine M2, Day 23, Window 1
+Fraction 5
+Machine M2, Day 24, Window 1
+Fraction 6
+Machine M2, Day 25, Window 1
+Fraction 7
+Machine M2, Day 26, Window 1
+Fraction 8
+Machine M2, Day 27, Window 1
+Fraction 9
+Machine M2, Day 28, Window 1
+Fraction 10
+Machine M2, Day 29, Window 1
+Fraction 11
+Machine M2, Day 30, Window 1
+Fraction 12
+Machine M2, Day 31, Window 1
+Fraction 13
+Machine M2, Day 32, Window 1
+Fraction 14
+Machine M2, Day 33, Window 1
+Fraction 15
+Machine M2, Day 34, Window 1
+Fraction 16
+Machine M2, Day 35, Window 1
+Fraction 17
+Machine M2, Day 36, Window 1
+Fraction 18
+Machine M2, Day 37, Window 1
+Fraction 19
+Machine M2, Day 38, Window 1
+Fraction 20
+Machine M2, Day 39, Window 1
+Fraction 21
+Machine M2, Day 40, Window 1
+Fraction 22
+Machine M2, Day 41, Window 1
+Fraction 23
+Patient 199
+Machine M4, Day 17, Window 0
+Fraction 0
+Machine M4, Day 18, Window 0
+Fraction 1
+Machine M4, Day 19, Window 0
+Fraction 2
+Patient 200
+Machine M8, Day 18, Window 0
+Fraction 0
+Machine M8, Day 19, Window 0
+Fraction 1
+Machine M8, Day 20, Window 0
+Fraction 2
+Patient 201
+Machine M4, Day 18, Window 1
+Fraction 0
+Machine M4, Day 19, Window 1
+Fraction 1
+Machine M4, Day 20, Window 1
+Fraction 2
+Patient 202
+Machine M4, Day 18, Window 1
+Fraction 0
+Machine M4, Day 19, Window 1
+Fraction 1
+Machine M4, Day 20, Window 1
+Fraction 2
+Patient 203
+Machine M3, Day 19, Window 1
+Fraction 1
+Machine M3, Day 20, Window 1
+Fraction 2
+Machine M3, Day 21, Window 1
+Fraction 3
+Machine M3, Day 25, Window 1
+Fraction 7
+Machine M3, Day 27, Window 1
+Fraction 9
+Machine M3, Day 30, Window 1
+Fraction 12
+Machine M3, Day 31, Window 1
+Fraction 13
+Machine M3, Day 36, Window 1
+Fraction 18
+Machine M3, Day 39, Window 1
+Fraction 21
+Machine M3, Day 40, Window 1
+Fraction 22
+Machine M9, Day 18, Window 1
+Fraction 0
+Machine M9, Day 22, Window 1
+Fraction 4
+Machine M9, Day 23, Window 1
+Fraction 5
+Machine M9, Day 24, Window 1
+Fraction 6
+Machine M9, Day 26, Window 1
+Fraction 8
+Machine M9, Day 28, Window 1
+Fraction 10
+Machine M9, Day 29, Window 1
+Fraction 11
+Machine M9, Day 32, Window 1
+Fraction 14
+Machine M9, Day 33, Window 1
+Fraction 15
+Machine M9, Day 34, Window 1
+Fraction 16
+Machine M9, Day 35, Window 1
+Fraction 17
+Machine M9, Day 37, Window 1
+Fraction 19
+Machine M9, Day 38, Window 1
+Fraction 20
+Machine M9, Day 41, Window 1
+Fraction 23
+Machine M9, Day 42, Window 1
+Fraction 24
+Machine M9, Day 43, Window 1
+Fraction 25
+Patient 204
+Machine M3, Day 20, Window 1
+Fraction 2
+Machine M3, Day 21, Window 1
+Fraction 3
+Machine M3, Day 25, Window 1
+Fraction 7
+Machine M3, Day 29, Window 1
+Fraction 11
+Machine M3, Day 30, Window 1
+Fraction 12
+Machine M3, Day 31, Window 1
+Fraction 13
+Machine M3, Day 33, Window 1
+Fraction 15
+Machine M3, Day 34, Window 1
+Fraction 16
+Machine M3, Day 36, Window 1
+Fraction 18
+Machine M3, Day 38, Window 1
+Fraction 20
+Machine M3, Day 40, Window 1
+Fraction 22
+Machine M3, Day 41, Window 1
+Fraction 23
+Machine M9, Day 18, Window 1
+Fraction 0
+Machine M9, Day 19, Window 1
+Fraction 1
+Machine M9, Day 22, Window 1
+Fraction 4
+Machine M9, Day 23, Window 1
+Fraction 5
+Machine M9, Day 24, Window 1
+Fraction 6
+Machine M9, Day 26, Window 1
+Fraction 8
+Machine M9, Day 27, Window 1
+Fraction 9
+Machine M9, Day 28, Window 1
+Fraction 10
+Machine M9, Day 32, Window 1
+Fraction 14
+Machine M9, Day 35, Window 1
+Fraction 17
+Machine M9, Day 37, Window 1
+Fraction 19
+Machine M9, Day 39, Window 1
+Fraction 21
+Machine M9, Day 42, Window 1
+Fraction 24
+Machine M9, Day 43, Window 1
+Fraction 25
+Patient 205
+Machine M8, Day 18, Window 0
+Fraction 0
+Machine M8, Day 19, Window 0
+Fraction 1
+Machine M8, Day 20, Window 0
+Fraction 2
+Patient 206
+Machine M4, Day 18, Window 0
+Fraction 0
+Machine M4, Day 19, Window 0
+Fraction 1
+Machine M4, Day 20, Window 0
+Fraction 2
+Patient 207
+Machine M4, Day 18, Window 1
+Fraction 0
+Machine M4, Day 19, Window 1
+Fraction 1
+Machine M4, Day 20, Window 1
+Fraction 2
+Patient 208
+Machine M3, Day 21, Window 1
+Fraction 3
+Machine M3, Day 27, Window 1
+Fraction 9
+Machine M3, Day 31, Window 1
+Fraction 13
+Machine M3, Day 32, Window 1
+Fraction 14
+Machine M3, Day 36, Window 1
+Fraction 18
+Machine M3, Day 39, Window 1
+Fraction 21
+Machine M3, Day 40, Window 1
+Fraction 22
+Machine M3, Day 41, Window 1
+Fraction 23
+Machine M3, Day 42, Window 1
+Fraction 24
+Machine M3, Day 43, Window 1
+Fraction 25
+Machine M9, Day 18, Window 1
+Fraction 0
+Machine M9, Day 19, Window 1
+Fraction 1
+Machine M9, Day 20, Window 1
+Fraction 2
+Machine M9, Day 22, Window 1
+Fraction 4
+Machine M9, Day 23, Window 1
+Fraction 5
+Machine M9, Day 24, Window 1
+Fraction 6
+Machine M9, Day 25, Window 1
+Fraction 7
+Machine M9, Day 26, Window 1
+Fraction 8
+Machine M9, Day 28, Window 1
+Fraction 10
+Machine M9, Day 29, Window 1
+Fraction 11
+Machine M9, Day 30, Window 1
+Fraction 12
+Machine M9, Day 33, Window 1
+Fraction 15
+Machine M9, Day 34, Window 1
+Fraction 16
+Machine M9, Day 35, Window 1
+Fraction 17
+Machine M9, Day 37, Window 1
+Fraction 19
+Machine M9, Day 38, Window 1
+Fraction 20
+Patient 209
+Machine M5, Day 20, Window 0
+Fraction 1
+Machine M5, Day 21, Window 0
+Fraction 2
+Machine M6, Day 19, Window 0
+Fraction 0
+Patient 210
+Machine M4, Day 19, Window 1
+Fraction 0
+Machine M4, Day 20, Window 1
+Fraction 1
+Machine M4, Day 21, Window 1
+Fraction 2
+Patient 211
+Machine M4, Day 19, Window 1
+Fraction 0
+Machine M4, Day 20, Window 1
+Fraction 1
+Machine M4, Day 21, Window 1
+Fraction 2
+Patient 212
+Machine M4, Day 19, Window 0
+Fraction 0
+Machine M4, Day 20, Window 0
+Fraction 1
+Machine M4, Day 21, Window 0
+Fraction 2
+Patient 213
+Machine M10, Day 19, Window 0
+Fraction 0
+Machine M10, Day 20, Window 0
+Fraction 1
+Machine M10, Day 21, Window 0
+Fraction 2
+Machine M10, Day 22, Window 0
+Fraction 3
+Machine M10, Day 23, Window 0
+Fraction 4
+Patient 214
+Machine M3, Day 19, Window 1
+Fraction 0
+Machine M3, Day 20, Window 1
+Fraction 1
+Machine M3, Day 21, Window 1
+Fraction 2
+Machine M3, Day 25, Window 1
+Fraction 6
+Machine M3, Day 28, Window 1
+Fraction 9
+Machine M3, Day 30, Window 1
+Fraction 11
+Machine M3, Day 32, Window 1
+Fraction 13
+Machine M3, Day 39, Window 1
+Fraction 20
+Machine M3, Day 40, Window 1
+Fraction 21
+Machine M3, Day 41, Window 1
+Fraction 22
+Machine M9, Day 22, Window 1
+Fraction 3
+Machine M9, Day 23, Window 1
+Fraction 4
+Machine M9, Day 24, Window 1
+Fraction 5
+Machine M9, Day 26, Window 1
+Fraction 7
+Machine M9, Day 27, Window 1
+Fraction 8
+Machine M9, Day 29, Window 1
+Fraction 10
+Machine M9, Day 31, Window 1
+Fraction 12
+Machine M9, Day 33, Window 1
+Fraction 14
+Machine M9, Day 34, Window 1
+Fraction 15
+Machine M9, Day 35, Window 1
+Fraction 16
+Machine M9, Day 36, Window 1
+Fraction 17
+Machine M9, Day 37, Window 1
+Fraction 18
+Machine M9, Day 38, Window 1
+Fraction 19
+Machine M9, Day 42, Window 1
+Fraction 23
+Machine M9, Day 43, Window 1
+Fraction 24
+Patient 215
+Machine M4, Day 19, Window 0
+Fraction 0
+Machine M4, Day 20, Window 0
+Fraction 1
+Machine M4, Day 21, Window 0
+Fraction 2
+Patient 216
+Machine M4, Day 19, Window 1
+Fraction 0
+Machine M4, Day 20, Window 1
+Fraction 1
+Machine M4, Day 21, Window 1
+Fraction 2
+Patient 217
+Machine M4, Day 19, Window 0
+Fraction 0
+Machine M4, Day 20, Window 0
+Fraction 1
+Machine M4, Day 21, Window 0
+Fraction 2
+Patient 218
+Machine M5, Day 24, Window 0
+Fraction 4
+Machine M5, Day 26, Window 0
+Fraction 6
+Machine M5, Day 27, Window 0
+Fraction 7
+Machine M5, Day 28, Window 0
+Fraction 8
+Machine M5, Day 29, Window 0
+Fraction 9
+Machine M5, Day 32, Window 0
+Fraction 12
+Machine M5, Day 34, Window 0
+Fraction 14
+Machine M5, Day 35, Window 0
+Fraction 15
+Machine M5, Day 37, Window 0
+Fraction 17
+Machine M5, Day 39, Window 0
+Fraction 19
+Machine M5, Day 40, Window 0
+Fraction 20
+Machine M6, Day 20, Window 0
+Fraction 0
+Machine M6, Day 21, Window 0
+Fraction 1
+Machine M6, Day 22, Window 0
+Fraction 2
+Machine M6, Day 23, Window 0
+Fraction 3
+Machine M6, Day 25, Window 0
+Fraction 5
+Machine M6, Day 30, Window 0
+Fraction 10
+Machine M6, Day 31, Window 0
+Fraction 11
+Machine M6, Day 33, Window 0
+Fraction 13
+Machine M6, Day 36, Window 0
+Fraction 16
+Machine M6, Day 38, Window 0
+Fraction 18
+Machine M6, Day 41, Window 0
+Fraction 21
+Machine M6, Day 42, Window 0
+Fraction 22
+Machine M6, Day 43, Window 0
+Fraction 23
+Machine M6, Day 44, Window 0
+Fraction 24
+Machine M6, Day 45, Window 0
+Fraction 25
+Patient 219
+Machine M3, Day 26, Window 1
+Fraction 6
+Machine M3, Day 28, Window 1
+Fraction 8
+Machine M3, Day 30, Window 1
+Fraction 10
+Machine M3, Day 33, Window 1
+Fraction 13
+Machine M3, Day 34, Window 1
+Fraction 14
+Machine M3, Day 36, Window 1
+Fraction 16
+Machine M3, Day 38, Window 1
+Fraction 18
+Machine M3, Day 40, Window 1
+Fraction 20
+Machine M3, Day 41, Window 1
+Fraction 21
+Machine M3, Day 45, Window 1
+Fraction 25
+Machine M9, Day 20, Window 1
+Fraction 0
+Machine M9, Day 21, Window 1
+Fraction 1
+Machine M9, Day 22, Window 1
+Fraction 2
+Machine M9, Day 23, Window 1
+Fraction 3
+Machine M9, Day 24, Window 1
+Fraction 4
+Machine M9, Day 25, Window 1
+Fraction 5
+Machine M9, Day 27, Window 1
+Fraction 7
+Machine M9, Day 29, Window 1
+Fraction 9
+Machine M9, Day 31, Window 1
+Fraction 11
+Machine M9, Day 32, Window 1
+Fraction 12
+Machine M9, Day 35, Window 1
+Fraction 15
+Machine M9, Day 37, Window 1
+Fraction 17
+Machine M9, Day 39, Window 1
+Fraction 19
+Machine M9, Day 42, Window 1
+Fraction 22
+Machine M9, Day 43, Window 1
+Fraction 23
+Machine M9, Day 44, Window 1
+Fraction 24
+Patient 220
+Machine M3, Day 27, Window 1
+Fraction 7
+Machine M3, Day 28, Window 1
+Fraction 8
+Machine M3, Day 33, Window 1
+Fraction 13
+Machine M3, Day 34, Window 1
+Fraction 14
+Machine M3, Day 36, Window 1
+Fraction 16
+Machine M3, Day 37, Window 1
+Fraction 17
+Machine M3, Day 38, Window 1
+Fraction 18
+Machine M3, Day 39, Window 1
+Fraction 19
+Machine M3, Day 40, Window 1
+Fraction 20
+Machine M3, Day 41, Window 1
+Fraction 21
+Machine M3, Day 43, Window 1
+Fraction 23
+Machine M9, Day 20, Window 1
+Fraction 0
+Machine M9, Day 21, Window 1
+Fraction 1
+Machine M9, Day 22, Window 1
+Fraction 2
+Machine M9, Day 23, Window 1
+Fraction 3
+Machine M9, Day 24, Window 1
+Fraction 4
+Machine M9, Day 25, Window 1
+Fraction 5
+Machine M9, Day 26, Window 1
+Fraction 6
+Machine M9, Day 29, Window 1
+Fraction 9
+Machine M9, Day 30, Window 1
+Fraction 10
+Machine M9, Day 31, Window 1
+Fraction 11
+Machine M9, Day 32, Window 1
+Fraction 12
+Machine M9, Day 35, Window 1
+Fraction 15
+Machine M9, Day 42, Window 1
+Fraction 22
+Machine M9, Day 44, Window 1
+Fraction 24
+Machine M9, Day 45, Window 1
+Fraction 25
+Patient 221
+Machine M4, Day 20, Window 1
+Fraction 0
+Machine M4, Day 21, Window 1
+Fraction 1
+Machine M4, Day 22, Window 1
+Fraction 2
+Patient 222
+Machine M5, Day 20, Window 1
+Fraction 0
+Machine M5, Day 21, Window 1
+Fraction 1
+Machine M5, Day 22, Window 1
+Fraction 2
+Machine M5, Day 23, Window 1
+Fraction 3
+Machine M5, Day 24, Window 1
+Fraction 4
+Machine M5, Day 26, Window 1
+Fraction 6
+Machine M5, Day 27, Window 1
+Fraction 7
+Machine M5, Day 28, Window 1
+Fraction 8
+Machine M5, Day 29, Window 1
+Fraction 9
+Machine M5, Day 31, Window 1
+Fraction 11
+Machine M5, Day 33, Window 1
+Fraction 13
+Machine M5, Day 34, Window 1
+Fraction 14
+Machine M5, Day 35, Window 1
+Fraction 15
+Machine M5, Day 36, Window 1
+Fraction 16
+Machine M5, Day 41, Window 1
+Fraction 21
+Machine M5, Day 42, Window 1
+Fraction 22
+Machine M5, Day 43, Window 1
+Fraction 23
+Machine M6, Day 25, Window 1
+Fraction 5
+Machine M6, Day 30, Window 1
+Fraction 10
+Machine M6, Day 32, Window 1
+Fraction 12
+Machine M6, Day 37, Window 1
+Fraction 17
+Machine M6, Day 38, Window 1
+Fraction 18
+Machine M6, Day 39, Window 1
+Fraction 19
+Machine M6, Day 40, Window 1
+Fraction 20
+Patient 223
+Machine M5, Day 21, Window 1
+Fraction 1
+Machine M5, Day 23, Window 1
+Fraction 3
+Machine M5, Day 26, Window 1
+Fraction 6
+Machine M5, Day 28, Window 1
+Fraction 8
+Machine M5, Day 29, Window 1
+Fraction 9
+Machine M5, Day 30, Window 1
+Fraction 10
+Machine M5, Day 33, Window 1
+Fraction 13
+Machine M5, Day 38, Window 1
+Fraction 18
+Machine M5, Day 39, Window 1
+Fraction 19
+Machine M5, Day 42, Window 1
+Fraction 22
+Machine M5, Day 45, Window 1
+Fraction 25
+Machine M6, Day 20, Window 1
+Fraction 0
+Machine M6, Day 22, Window 1
+Fraction 2
+Machine M6, Day 24, Window 1
+Fraction 4
+Machine M6, Day 25, Window 1
+Fraction 5
+Machine M6, Day 27, Window 1
+Fraction 7
+Machine M6, Day 31, Window 1
+Fraction 11
+Machine M6, Day 32, Window 1
+Fraction 12
+Machine M6, Day 34, Window 1
+Fraction 14
+Machine M6, Day 35, Window 1
+Fraction 15
+Machine M6, Day 36, Window 1
+Fraction 16
+Machine M6, Day 37, Window 1
+Fraction 17
+Machine M6, Day 40, Window 1
+Fraction 20
+Machine M6, Day 41, Window 1
+Fraction 21
+Machine M6, Day 43, Window 1
+Fraction 23
+Machine M6, Day 44, Window 1
+Fraction 24
+Patient 224
+Machine M5, Day 22, Window 0
+Fraction 1
+Machine M5, Day 23, Window 0
+Fraction 2
+Machine M5, Day 28, Window 0
+Fraction 7
+Machine M5, Day 29, Window 0
+Fraction 8
+Machine M5, Day 30, Window 0
+Fraction 9
+Machine M5, Day 31, Window 0
+Fraction 10
+Machine M5, Day 35, Window 0
+Fraction 14
+Machine M5, Day 36, Window 0
+Fraction 15
+Machine M5, Day 38, Window 0
+Fraction 17
+Machine M5, Day 39, Window 0
+Fraction 18
+Machine M5, Day 40, Window 0
+Fraction 19
+Machine M5, Day 41, Window 0
+Fraction 20
+Machine M5, Day 42, Window 0
+Fraction 21
+Machine M5, Day 43, Window 0
+Fraction 22
+Machine M5, Day 44, Window 0
+Fraction 23
+Machine M6, Day 21, Window 0
+Fraction 0
+Machine M6, Day 24, Window 0
+Fraction 3
+Machine M6, Day 25, Window 0
+Fraction 4
+Machine M6, Day 26, Window 0
+Fraction 5
+Machine M6, Day 27, Window 0
+Fraction 6
+Machine M6, Day 32, Window 0
+Fraction 11
+Machine M6, Day 33, Window 0
+Fraction 12
+Machine M6, Day 34, Window 0
+Fraction 13
+Machine M6, Day 37, Window 0
+Fraction 16
+Patient 225
+Machine M8, Day 21, Window 0
+Fraction 0
+Machine M8, Day 22, Window 0
+Fraction 1
+Machine M8, Day 23, Window 0
+Fraction 2
+Patient 226
+Machine M8, Day 21, Window 0
+Fraction 0
+Machine M8, Day 22, Window 0
+Fraction 1
+Machine M8, Day 23, Window 0
+Fraction 2
+Patient 227
+Machine M5, Day 23, Window 1
+Fraction 2
+Machine M6, Day 21, Window 1
+Fraction 0
+Machine M6, Day 22, Window 1
+Fraction 1
+Patient 228
+Machine M5, Day 23, Window 1
+Fraction 2
+Machine M6, Day 21, Window 1
+Fraction 0
+Machine M6, Day 22, Window 1
+Fraction 1
+Patient 229
+Machine M10, Day 21, Window 0
+Fraction 0
+Machine M10, Day 22, Window 0
+Fraction 1
+Machine M10, Day 23, Window 0
+Fraction 2
+Patient 230
+Machine M8, Day 23, Window 1
+Fraction 0
+Machine M8, Day 24, Window 1
+Fraction 1
+Machine M8, Day 25, Window 1
+Fraction 2
+Machine M8, Day 26, Window 1
+Fraction 3
+Machine M8, Day 27, Window 1
+Fraction 4
+Machine M8, Day 28, Window 1
+Fraction 5
+Machine M8, Day 29, Window 1
+Fraction 6
+Machine M8, Day 30, Window 1
+Fraction 7
+Machine M8, Day 31, Window 1
+Fraction 8
+Machine M8, Day 32, Window 1
+Fraction 9
+Machine M8, Day 33, Window 1
+Fraction 10
+Machine M8, Day 34, Window 1
+Fraction 11
+Machine M8, Day 35, Window 1
+Fraction 12
+Patient 231
+Machine M3, Day 23, Window 1
+Fraction 0
+Machine M3, Day 24, Window 1
+Fraction 1
+Machine M3, Day 25, Window 1
+Fraction 2
+Machine M3, Day 26, Window 1
+Fraction 3
+Machine M3, Day 27, Window 1
+Fraction 4
+Machine M3, Day 28, Window 1
+Fraction 5
+Machine M3, Day 29, Window 1
+Fraction 6
+Machine M3, Day 30, Window 1
+Fraction 7
+Machine M3, Day 31, Window 1
+Fraction 8
+Machine M3, Day 32, Window 1
+Fraction 9
+Machine M3, Day 33, Window 1
+Fraction 10
+Machine M3, Day 35, Window 1
+Fraction 12
+Machine M3, Day 36, Window 1
+Fraction 13
+Machine M3, Day 37, Window 1
+Fraction 14
+Machine M3, Day 40, Window 1
+Fraction 17
+Machine M3, Day 41, Window 1
+Fraction 18
+Machine M3, Day 44, Window 1
+Fraction 21
+Machine M3, Day 45, Window 1
+Fraction 22
+Machine M3, Day 46, Window 1
+Fraction 23
+Machine M9, Day 34, Window 1
+Fraction 11
+Machine M9, Day 38, Window 1
+Fraction 15
+Machine M9, Day 39, Window 1
+Fraction 16
+Machine M9, Day 42, Window 1
+Fraction 19
+Machine M9, Day 43, Window 1
+Fraction 20
+Patient 232
+Machine M10, Day 23, Window 0
+Fraction 0
+Patient 233
+Machine M8, Day 22, Window 0
+Fraction 0
+Machine M8, Day 23, Window 0
+Fraction 1
+Machine M8, Day 24, Window 0
+Fraction 2
+Patient 234
+Machine M3, Day 26, Window 0
+Fraction 3
+Machine M3, Day 27, Window 0
+Fraction 4
+Machine M3, Day 28, Window 0
+Fraction 5
+Machine M3, Day 31, Window 0
+Fraction 8
+Machine M3, Day 33, Window 0
+Fraction 10
+Machine M3, Day 37, Window 0
+Fraction 14
+Machine M3, Day 45, Window 0
+Fraction 22
+Machine M3, Day 46, Window 0
+Fraction 23
+Machine M3, Day 47, Window 0
+Fraction 24
+Machine M3, Day 48, Window 0
+Fraction 25
+Machine M9, Day 23, Window 0
+Fraction 0
+Machine M9, Day 24, Window 0
+Fraction 1
+Machine M9, Day 25, Window 0
+Fraction 2
+Machine M9, Day 29, Window 0
+Fraction 6
+Machine M9, Day 30, Window 0
+Fraction 7
+Machine M9, Day 32, Window 0
+Fraction 9
+Machine M9, Day 34, Window 0
+Fraction 11
+Machine M9, Day 35, Window 0
+Fraction 12
+Machine M9, Day 36, Window 0
+Fraction 13
+Machine M9, Day 38, Window 0
+Fraction 15
+Machine M9, Day 39, Window 0
+Fraction 16
+Machine M9, Day 40, Window 0
+Fraction 17
+Machine M9, Day 41, Window 0
+Fraction 18
+Machine M9, Day 42, Window 0
+Fraction 19
+Machine M9, Day 43, Window 0
+Fraction 20
+Machine M9, Day 44, Window 0
+Fraction 21
+Patient 235
+Machine M3, Day 23, Window 0
+Fraction 0
+Machine M3, Day 25, Window 0
+Fraction 2
+Machine M3, Day 26, Window 0
+Fraction 3
+Machine M3, Day 27, Window 0
+Fraction 4
+Machine M3, Day 28, Window 0
+Fraction 5
+Machine M3, Day 29, Window 0
+Fraction 6
+Machine M3, Day 30, Window 0
+Fraction 7
+Machine M3, Day 31, Window 0
+Fraction 8
+Machine M3, Day 32, Window 0
+Fraction 9
+Machine M3, Day 33, Window 0
+Fraction 10
+Machine M3, Day 35, Window 0
+Fraction 12
+Machine M3, Day 36, Window 0
+Fraction 13
+Machine M3, Day 37, Window 0
+Fraction 14
+Machine M3, Day 40, Window 0
+Fraction 17
+Machine M3, Day 41, Window 0
+Fraction 18
+Machine M3, Day 44, Window 0
+Fraction 21
+Machine M3, Day 45, Window 0
+Fraction 22
+Machine M3, Day 46, Window 0
+Fraction 23
+Machine M9, Day 24, Window 0
+Fraction 1
+Machine M9, Day 34, Window 0
+Fraction 11
+Machine M9, Day 38, Window 0
+Fraction 15
+Machine M9, Day 39, Window 0
+Fraction 16
+Machine M9, Day 42, Window 0
+Fraction 19
+Machine M9, Day 43, Window 0
+Fraction 20
+Patient 236
+Machine M4, Day 22, Window 0
+Fraction 0
+Machine M4, Day 23, Window 0
+Fraction 1
+Machine M4, Day 24, Window 0
+Fraction 2
+Patient 237
+Machine M4, Day 23, Window 0
+Fraction 0
+Machine M4, Day 24, Window 0
+Fraction 1
+Machine M4, Day 25, Window 0
+Fraction 2
+Patient 238
+Machine M4, Day 23, Window 1
+Fraction 0
+Machine M4, Day 24, Window 1
+Fraction 1
+Machine M4, Day 25, Window 1
+Fraction 2
+Patient 239
+Machine M4, Day 23, Window 1
+Fraction 0
+Machine M4, Day 24, Window 1
+Fraction 1
+Machine M4, Day 25, Window 1
+Fraction 2
+Patient 240
+Machine M3, Day 28, Window 1
+Fraction 5
+Machine M3, Day 29, Window 1
+Fraction 6
+Machine M3, Day 33, Window 1
+Fraction 10
+Machine M3, Day 38, Window 1
+Fraction 15
+Machine M3, Day 39, Window 1
+Fraction 16
+Machine M3, Day 40, Window 1
+Fraction 17
+Machine M3, Day 44, Window 1
+Fraction 21
+Machine M3, Day 46, Window 1
+Fraction 23
+Machine M3, Day 48, Window 1
+Fraction 25
+Machine M9, Day 23, Window 1
+Fraction 0
+Machine M9, Day 24, Window 1
+Fraction 1
+Machine M9, Day 25, Window 1
+Fraction 2
+Machine M9, Day 26, Window 1
+Fraction 3
+Machine M9, Day 27, Window 1
+Fraction 4
+Machine M9, Day 30, Window 1
+Fraction 7
+Machine M9, Day 31, Window 1
+Fraction 8
+Machine M9, Day 32, Window 1
+Fraction 9
+Machine M9, Day 34, Window 1
+Fraction 11
+Machine M9, Day 35, Window 1
+Fraction 12
+Machine M9, Day 36, Window 1
+Fraction 13
+Machine M9, Day 37, Window 1
+Fraction 14
+Machine M9, Day 41, Window 1
+Fraction 18
+Machine M9, Day 42, Window 1
+Fraction 19
+Machine M9, Day 43, Window 1
+Fraction 20
+Machine M9, Day 45, Window 1
+Fraction 22
+Machine M9, Day 47, Window 1
+Fraction 24
+Patient 241
+Machine M3, Day 23, Window 1
+Fraction 0
+Machine M3, Day 26, Window 1
+Fraction 3
+Machine M3, Day 28, Window 1
+Fraction 5
+Machine M3, Day 29, Window 1
+Fraction 6
+Machine M3, Day 32, Window 1
+Fraction 9
+Machine M3, Day 33, Window 1
+Fraction 10
+Machine M3, Day 34, Window 1
+Fraction 11
+Machine M3, Day 38, Window 1
+Fraction 15
+Machine M3, Day 40, Window 1
+Fraction 17
+Machine M3, Day 44, Window 1
+Fraction 21
+Machine M3, Day 46, Window 1
+Fraction 23
+Machine M3, Day 48, Window 1
+Fraction 25
+Machine M9, Day 24, Window 1
+Fraction 1
+Machine M9, Day 25, Window 1
+Fraction 2
+Machine M9, Day 27, Window 1
+Fraction 4
+Machine M9, Day 30, Window 1
+Fraction 7
+Machine M9, Day 31, Window 1
+Fraction 8
+Machine M9, Day 35, Window 1
+Fraction 12
+Machine M9, Day 36, Window 1
+Fraction 13
+Machine M9, Day 37, Window 1
+Fraction 14
+Machine M9, Day 39, Window 1
+Fraction 16
+Machine M9, Day 41, Window 1
+Fraction 18
+Machine M9, Day 42, Window 1
+Fraction 19
+Machine M9, Day 43, Window 1
+Fraction 20
+Machine M9, Day 45, Window 1
+Fraction 22
+Machine M9, Day 47, Window 1
+Fraction 24
+Patient 242
+Machine M4, Day 23, Window 0
+Fraction 0
+Machine M4, Day 24, Window 0
+Fraction 1
+Machine M4, Day 25, Window 0
+Fraction 2
+Patient 243
+Machine M4, Day 23, Window 0
+Fraction 0
+Machine M4, Day 24, Window 0
+Fraction 1
+Machine M4, Day 25, Window 0
+Fraction 2
+Patient 244
+Machine M4, Day 23, Window 1
+Fraction 0
+Machine M4, Day 24, Window 1
+Fraction 1
+Machine M4, Day 25, Window 1
+Fraction 2
+Patient 245
+Machine M3, Day 23, Window 1
+Fraction 0
+Machine M3, Day 26, Window 1
+Fraction 3
+Machine M3, Day 28, Window 1
+Fraction 5
+Machine M3, Day 29, Window 1
+Fraction 6
+Machine M3, Day 33, Window 1
+Fraction 10
+Machine M3, Day 34, Window 1
+Fraction 11
+Machine M3, Day 35, Window 1
+Fraction 12
+Machine M3, Day 39, Window 1
+Fraction 16
+Machine M3, Day 40, Window 1
+Fraction 17
+Machine M3, Day 41, Window 1
+Fraction 18
+Machine M3, Day 43, Window 1
+Fraction 20
+Machine M3, Day 46, Window 1
+Fraction 23
+Machine M3, Day 47, Window 1
+Fraction 24
+Machine M9, Day 24, Window 1
+Fraction 1
+Machine M9, Day 25, Window 1
+Fraction 2
+Machine M9, Day 27, Window 1
+Fraction 4
+Machine M9, Day 30, Window 1
+Fraction 7
+Machine M9, Day 31, Window 1
+Fraction 8
+Machine M9, Day 32, Window 1
+Fraction 9
+Machine M9, Day 36, Window 1
+Fraction 13
+Machine M9, Day 37, Window 1
+Fraction 14
+Machine M9, Day 38, Window 1
+Fraction 15
+Machine M9, Day 42, Window 1
+Fraction 19
+Machine M9, Day 44, Window 1
+Fraction 21
+Machine M9, Day 45, Window 1
+Fraction 22
+Machine M9, Day 48, Window 1
+Fraction 25
+Patient 246
+Machine M7, Day 24, Window 0
+Fraction 0
+Machine M7, Day 25, Window 0
+Fraction 1
+Machine M7, Day 26, Window 0
+Fraction 2
+Patient 247
+Machine M7, Day 24, Window 1
+Fraction 0
+Machine M7, Day 25, Window 1
+Fraction 1
+Machine M7, Day 26, Window 1
+Fraction 2
+Patient 248
+Machine M7, Day 24, Window 1
+Fraction 0
+Machine M7, Day 25, Window 1
+Fraction 1
+Machine M7, Day 26, Window 1
+Fraction 2
+Patient 249
+Machine M7, Day 24, Window 0
+Fraction 0
+Machine M7, Day 25, Window 0
+Fraction 1
+Machine M7, Day 26, Window 0
+Fraction 2
+Patient 250
+Machine M10, Day 24, Window 0
+Fraction 0
+Machine M10, Day 25, Window 0
+Fraction 1
+Machine M10, Day 26, Window 0
+Fraction 2
+Machine M10, Day 27, Window 0
+Fraction 3
+Machine M10, Day 28, Window 0
+Fraction 4
+Patient 251
+Machine M3, Day 24, Window 1
+Fraction 0
+Machine M3, Day 25, Window 1
+Fraction 1
+Machine M3, Day 27, Window 1
+Fraction 3
+Machine M3, Day 28, Window 1
+Fraction 4
+Machine M3, Day 33, Window 1
+Fraction 9
+Machine M3, Day 37, Window 1
+Fraction 13
+Machine M3, Day 38, Window 1
+Fraction 14
+Machine M3, Day 40, Window 1
+Fraction 16
+Machine M3, Day 41, Window 1
+Fraction 17
+Machine M3, Day 44, Window 1
+Fraction 20
+Machine M3, Day 45, Window 1
+Fraction 21
+Machine M3, Day 46, Window 1
+Fraction 22
+Machine M3, Day 48, Window 1
+Fraction 24
+Machine M9, Day 26, Window 1
+Fraction 2
+Machine M9, Day 29, Window 1
+Fraction 5
+Machine M9, Day 30, Window 1
+Fraction 6
+Machine M9, Day 31, Window 1
+Fraction 7
+Machine M9, Day 32, Window 1
+Fraction 8
+Machine M9, Day 34, Window 1
+Fraction 10
+Machine M9, Day 35, Window 1
+Fraction 11
+Machine M9, Day 36, Window 1
+Fraction 12
+Machine M9, Day 39, Window 1
+Fraction 15
+Machine M9, Day 42, Window 1
+Fraction 18
+Machine M9, Day 43, Window 1
+Fraction 19
+Machine M9, Day 47, Window 1
+Fraction 23
+Patient 252
+Machine M8, Day 24, Window 1
+Fraction 0
+Machine M8, Day 25, Window 1
+Fraction 1
+Machine M8, Day 26, Window 1
+Fraction 2
+Patient 253
+Machine M7, Day 24, Window 1
+Fraction 0
+Machine M7, Day 25, Window 1
+Fraction 1
+Machine M7, Day 26, Window 1
+Fraction 2
+Patient 254
+Machine M7, Day 24, Window 0
+Fraction 0
+Machine M7, Day 25, Window 0
+Fraction 1
+Machine M7, Day 26, Window 0
+Fraction 2

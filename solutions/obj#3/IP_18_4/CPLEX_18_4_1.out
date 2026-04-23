@@ -1,0 +1,68 @@
+Version identifier: 12.10.0.0 | 2019-11-26 | 843d4de
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Aggregator has done 10213 substitutions...
+Tried aggregator 3 times.
+MIP Presolve eliminated 1930779 rows and 1973706 columns.
+MIP Presolve modified 199538 coefficients.
+Aggregator did 12485 substitutions.
+Reduced MIP has 1288458 rows, 2530349 columns, and 10276245 nonzeros.
+Reduced MIP has 2514088 binaries, 16261 generals, 0 SOSs, and 0 indicators.
+Presolve time = 22.38 sec. (17851.95 ticks)
+Elapsed time = 34.58 sec. (10000.77 ticks) for 14% of probing (1446 vars fixed)
+Probing fixed 2346 vars, tightened 0 bounds.
+Probing time = 77.22 sec. (19452.72 ticks)
+Presolve has eliminated 6959 rows and 7659 columns...
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 6959 rows and 7659 columns.
+MIP Presolve modified 21 coefficients.
+Aggregator did 652 substitutions.
+Reduced MIP has 1280847 rows, 2521956 columns, and 10246666 nonzeros.
+Reduced MIP has 2505777 binaries, 16179 generals, 0 SOSs, and 0 indicators.
+Presolve time = 26.43 sec. (17383.53 ticks)
+Probing fixed 13 vars, tightened 0 bounds.
+Probing time = 6.11 sec. (1040.34 ticks)
+Clique table members: 5590037.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 173.22 sec. (54491.42 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0    16801.0000  4649                  16801.0000   245620         
+*     0+    0                        16871.0000    16801.0000             0.41%
+      0     0    16801.0000  4649    16871.0000      Cuts: 25   256523    0.41%
+      0     0    16801.0000  4649    16871.0000      Cuts: 57   265174    0.41%
+*     0+    0                        16801.0000    16801.0000             0.00%
+      0     0        cutoff          16801.0000    16801.0000   265174    0.00%
+Elapsed time = 502.73 sec. (211034.63 ticks, tree = 0.01 MB, solutions = 2)
+
+GUB cover cuts applied:  13
+Clique cuts applied:  8
+Cover cuts applied:  3
+Flow cuts applied:  1
+Zero-half cuts applied:  27
+Gomory fractional cuts applied:  4
+
+Root node processing (before b&c):
+  Real time             =  503.23 sec. (211243.73 ticks)
+Parallel b&c, 32 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  503.23 sec. (211243.73 ticks)
+Solver time: 504.0918 seconds
+Solution status: 101 (integer optimal solution)
+Optimal solution:
+f_1 = 168.0
+f_2 = 0.0
+f_3 = 0.0
+f_4 = 3670.0
+f_5 = 0.0
+f_6 = 2808.0
+Optimal objective value: 16801.0
+New rows appended successfully to solutions/python_CPLEX.csv!

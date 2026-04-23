@@ -1,0 +1,28 @@
+name: p310-ortools-cplex
+channels:
+  - defaults
+dependencies:
+  - bzip2=1.0.8
+  - ca-certificates=2025.2.25
+  - libffi=3.4.4
+  - ncurses=6.4
+  - openssl=3.0.16
+  - pip=25.0
+  - python=3.10.16
+  - readline=8.2
+  - setuptools=75.8.0
+  - sqlite=3.45.3
+  - tk=8.6.14
+  - wheel=0.45.1
+  - xz=5.4.6
+  - zlib=1.2.13
+  - pip:
+      - cplex==22.1.1.0
+      - docplex==2.29.241
+      - holidays==0.68
+      - numpy==2.2.3
+      - pandas==2.2.3
+      - python-dateutil==2.9.0.post0
+      - pytz==2025.1
+      - six==1.17.0
+      - tzdata==2025.1

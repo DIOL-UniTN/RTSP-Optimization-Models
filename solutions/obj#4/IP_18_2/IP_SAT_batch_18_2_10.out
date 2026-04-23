@@ -1,0 +1,16 @@
+42 out of 268 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 3625306
+feasible
+f_1 sum: 18.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+Objective:  1801.0
+Time: 3625403
+---------------------
+Time limit reached
+New rows appended successfully to solutions/batch_ortools_CPLEX.csv!

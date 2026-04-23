@@ -1,0 +1,2676 @@
+25 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1426 rows and 1110 columns.
+Reduced LP has 234 rows, 765 columns, and 6671 nonzeros.
+Presolve time = 0.00 sec. (3.18 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =             1.000000
+Solver time: 0.0055 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  4.472122430801392
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0308 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 72.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+35 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1540 rows and 438 columns.
+Reduced LP has 96 rows, 312 columns, and 1747 nonzeros.
+Presolve time = 0.00 sec. (1.46 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =             1.000000
+Solver time: 0.0027 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.7956109046936035
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0180 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 54
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+45 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1558 rows and 531 columns.
+Reduced LP has 73 rows, 219 columns, and 882 nonzeros.
+Presolve time = 0.00 sec. (1.29 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0021 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.5121476650238037
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0105 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 81
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+55 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1569 rows and 526 columns.
+Reduced LP has 63 rows, 224 columns, and 894 nonzeros.
+Presolve time = 0.00 sec. (1.31 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0022 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.5366685390472412
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0107 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 49
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 35
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+65 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1553 rows and 472 columns.
+Reduced LP has 82 rows, 278 columns, and 1437 nonzeros.
+Presolve time = 0.00 sec. (1.22 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0020 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.7345435619354248
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0162 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 27.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+75 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1569 rows and 526 columns.
+Aggregator did 1 substitutions.
+Reduced LP has 63 rows, 223 columns, and 918 nonzeros.
+Presolve time = 0.00 sec. (1.53 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0023 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.5710139274597168
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0115 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 54
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+85 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1553 rows and 440 columns.
+Reduced LP has 83 rows, 310 columns, and 1626 nonzeros.
+Presolve time = 0.00 sec. (1.45 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0021 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.7278423309326172
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0132 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 41.0
+f_5 sum: 0.0
+f_6 sum: 0.0
+---------------------
+95 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1583 rows and 535 columns.
+Reduced LP has 48 rows, 215 columns, and 667 nonzeros.
+Presolve time = 0.00 sec. (1.24 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0019 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.447768211364746
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0104 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 81
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+105 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1601 rows and 632 columns.
+Reduced LP has 31 rows, 118 columns, and 403 nonzeros.
+Presolve time = 0.00 sec. (1.44 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0019 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.4908177852630615
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0107 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 49
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 14
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+115 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1560 rows and 466 columns.
+Reduced LP has 75 rows, 284 columns, and 1408 nonzeros.
+Presolve time = 0.00 sec. (1.23 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0020 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.631948709487915
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0118 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 36
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+125 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1603 rows and 591 columns.
+Aggregator did 1 substitutions.
+Reduced LP has 29 rows, 158 columns, and 433 nonzeros.
+Presolve time = 0.00 sec. (1.78 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0023 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.577923059463501
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0123 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 80
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+135 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1559 rows and 454 columns.
+Reduced LP has 77 rows, 296 columns, and 1515 nonzeros.
+Presolve time = 0.00 sec. (1.43 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0021 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.688629150390625
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0144 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 57
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+145 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1608 rows and 656 columns.
+Reduced LP has 23 rows, 94 columns, and 263 nonzeros.
+Presolve time = 0.00 sec. (1.36 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0019 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.4293954372406006
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0099 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 31
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+155 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1588 rows and 525 columns.
+Reduced LP has 44 rows, 225 columns, and 729 nonzeros.
+Presolve time = 0.00 sec. (1.28 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0020 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.486992359161377
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0105 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 49
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 55
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+163 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1590 rows and 382 columns.
+Reduced LP has 43 rows, 218 columns, and 911 nonzeros.
+Presolve time = 0.00 sec. (0.94 ticks)
+Initializing dual steep norms . . .
+Solver time: 0.0017 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  1.3468949794769287
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.0104 seconds
+Solution status: 101 (integer optimal solution)
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 38
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+167 out of 229 patients
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+Tried aggregator 1 time.
+LP Presolve eliminated 1623 rows and 298 columns.
+Aggregator did 2 substitutions.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.67 ticks)
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  0.6400377750396729
+iteration: 75
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3440
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 76
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3436
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 77
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3431
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 78
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3427
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 79
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3423
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 80
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3419
+Solver time: 0.0005 seconds
+Solution status: 1 (optimal)
+iteration: 81
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3414
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 82
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3410
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 83
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3406
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 84
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3402
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 85
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3398
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 86
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3394
+Solver time: 0.0005 seconds
+Solution status: 1 (optimal)
+iteration: 87
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3389
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 88
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3385
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 89
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3380
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 90
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3376
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 91
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3372
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 92
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3368
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 93
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3364
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 94
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3359
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 95
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3355
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 96
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3351
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 97
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3347
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 98
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3343
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 99
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3339
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 100
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3335
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 101
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3330
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 102
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3326
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 103
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3322
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 104
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3318
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 105
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3314
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 106
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3309
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 107
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3305
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 108
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3300
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 109
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3295
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 110
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3290
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 111
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3284
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 112
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3280
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 113
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3275
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 114
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3270
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 115
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3266
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 116
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3260
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 117
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3255
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 118
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3251
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 119
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3246
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 120
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3241
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 121
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3236
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 122
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3231
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 123
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3225
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 124
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3221
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 125
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3215
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 126
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3210
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 127
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3206
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 128
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3202
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 129
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3198
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 130
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3194
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 131
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3190
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 132
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3184
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 133
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3180
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 134
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3176
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 135
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3172
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 136
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3168
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 137
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3164
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 138
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3159
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 139
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3155
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 140
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3151
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 141
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3147
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 142
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3143
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 143
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3139
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 144
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3134
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 145
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3130
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 146
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3126
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 147
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3122
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 148
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3118
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 149
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3114
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 150
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3110
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 151
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3105
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 152
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3101
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 153
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3097
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 154
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3093
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 155
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3089
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 156
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3085
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 157
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3081
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 158
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3077
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 159
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3073
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 160
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3068
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 161
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3064
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 162
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3060
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 163
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3056
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 164
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3051
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 165
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3047
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 166
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3043
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 167
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3039
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 168
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3034
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 169
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3030
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 170
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3026
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 171
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3022
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 172
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3018
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 173
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3014
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 174
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3009
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 175
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3005
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 176
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3001
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 177
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2997
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 178
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2993
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 179
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2988
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 180
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2984
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 181
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2980
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 182
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2976
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 183
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2972
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 184
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2968
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 185
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2964
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 186
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2959
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 187
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2955
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 188
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2951
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 189
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2947
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 190
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2943
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 191
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2939
+Solver time: 0.0006 seconds
+Solution status: 1 (optimal)
+iteration: 192
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2935
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 193
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2931
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 194
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2927
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 195
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2922
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 196
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2918
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 197
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2914
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 198
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2910
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 199
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2906
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 200
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2902
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 201
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2898
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 202
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2894
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 203
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2889
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 204
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2885
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 205
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2881
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 206
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2877
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 207
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2873
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 208
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2869
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 209
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2865
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 210
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2860
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 211
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2856
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 212
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2852
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 213
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2848
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 214
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2844
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 215
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2840
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 216
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2836
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 217
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2831
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 218
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2827
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 219
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2823
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 220
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2819
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 221
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2815
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 222
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2811
+Solver time: 0.0007 seconds
+Solution status: 1 (optimal)
+iteration: 223
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2807
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 224
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2803
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 225
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2798
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 226
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2794
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 227
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2790
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 228
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2786
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 229
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2782
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 230
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2778
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 231
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2774
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 232
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2769
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 233
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2765
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 234
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2761
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 235
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2757
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 236
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2753
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 237
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2749
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 238
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2744
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 239
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2740
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 240
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2736
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 241
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2732
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 242
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2728
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 243
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2724
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 244
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2720
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 245
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2716
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 246
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2712
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 247
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2707
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 248
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2703
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 249
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2699
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 250
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2695
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 251
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2690
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 252
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2686
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 253
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2682
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 254
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2677
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 255
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2673
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 256
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2669
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 257
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2665
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 258
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2661
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 259
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2656
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 260
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2652
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 261
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2648
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 262
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2644
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 263
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2640
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 264
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2635
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 265
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2631
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 266
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2627
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 267
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2623
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 268
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2619
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 269
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2615
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 270
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2610
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 271
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2606
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 272
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2602
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 273
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2598
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 274
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2594
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 275
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2590
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 276
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2585
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 277
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2581
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 278
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2577
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 279
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2573
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 280
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2569
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 281
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2565
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 282
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2561
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 283
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2556
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 284
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2552
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 285
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2548
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 286
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2544
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 287
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2540
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 288
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2536
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 289
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2532
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 290
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2527
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 291
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2523
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 292
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2519
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 293
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2515
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 294
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2511
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 295
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2507
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 296
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2503
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 297
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2498
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 298
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2494
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 299
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2490
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 300
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2486
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 301
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2482
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 302
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2478
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 303
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2474
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 304
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2469
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 305
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2465
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 306
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2461
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 307
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2457
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 308
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2453
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 309
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2448
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 310
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2444
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 311
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2440
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 312
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2436
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 313
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2431
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 314
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2427
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 315
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2423
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 316
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2419
+Solver time: 0.0008 seconds
+Solution status: 1 (optimal)
+iteration: 317
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2415
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 318
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2411
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 319
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2406
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 320
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2402
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 321
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2398
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 322
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2394
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 323
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2390
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 324
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2386
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 325
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2381
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 326
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2377
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 327
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2373
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 328
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2369
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 329
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2364
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 330
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2360
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 331
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2356
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 332
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2352
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 333
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2348
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 334
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2344
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 335
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2340
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 336
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2335
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 337
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2331
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 338
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2327
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 339
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2323
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 340
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2319
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 341
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2314
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 342
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2310
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 343
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2306
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 344
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2302
+Solver time: 0.0013 seconds
+Solution status: 1 (optimal)
+iteration: 345
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2297
+Solver time: 0.0014 seconds
+Solution status: 1 (optimal)
+iteration: 346
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2293
+Solver time: 0.0014 seconds
+Solution status: 1 (optimal)
+iteration: 347
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2289
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 348
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2285
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 349
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2280
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 350
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2276
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 351
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2272
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 352
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2268
+Solver time: 0.0013 seconds
+Solution status: 1 (optimal)
+iteration: 353
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2263
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 354
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2259
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 355
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2255
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 356
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2251
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 357
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2247
+Solver time: 0.0013 seconds
+Solution status: 1 (optimal)
+iteration: 358
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2242
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 359
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2238
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 360
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2234
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 361
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2230
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 362
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2225
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 363
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2221
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 364
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2217
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 365
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2213
+Solver time: 0.0009 seconds
+Solution status: 1 (optimal)
+iteration: 366
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2208
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 367
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2204
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 368
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2200
+Solver time: 0.0013 seconds
+Solution status: 1 (optimal)
+iteration: 369
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2195
+Solver time: 0.0013 seconds
+Solution status: 1 (optimal)
+iteration: 370
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2191
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 371
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2187
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 372
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2183
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 373
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2178
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 374
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2174
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 375
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2170
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 376
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2166
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 377
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2162
+Solver time: 0.0013 seconds
+Solution status: 1 (optimal)
+iteration: 378
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2157
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 379
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2153
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 380
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2149
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 381
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2145
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 382
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2141
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 383
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2137
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 384
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2132
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 385
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2128
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 386
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2124
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 387
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2120
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 388
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2116
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 389
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2112
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 390
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2107
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 391
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2103
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 392
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2099
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 393
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2095
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 394
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2091
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 395
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2087
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 396
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2082
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 397
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2078
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 398
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2074
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 399
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2070
+Solver time: 0.0011 seconds
+Solution status: 1 (optimal)
+iteration: 400
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2066
+Solver time: 0.0010 seconds
+Solution status: 1 (optimal)
+iteration: 401
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2062
+Solver time: 0.0013 seconds
+Solution status: 1 (optimal)
+iteration: 402
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2057
+Solver time: 0.0022 seconds
+Solution status: 1 (optimal)
+iteration: 403
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2053
+Solver time: 0.0013 seconds
+Solution status: 1 (optimal)
+iteration: 404
+165 -15000.0
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               2049
+Solver time: 0.0012 seconds
+Solution status: 1 (optimal)
+iteration: 405

@@ -1,0 +1,57 @@
+30 out of 256 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 3483549
+solved
+f_1 sum: 28.0
+f_2 sum: 0.0
+f_3 sum: 6.0
+f_4 sum: 7.0
+f_5 sum: 136.0
+f_6 sum: 432.0
+---------------------
+Objective:  1414.0
+Time: 3483652
+---------------------
+41 out of 256 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 40062
+solved
+f_1 sum: 35.0
+f_2 sum: 0.0
+f_3 sum: 6.0
+f_4 sum: 10.0
+f_5 sum: 71.0
+f_6 sum: 135.0
+---------------------
+Objective:  1767.0
+Time: 40099
+---------------------
+52 out of 256 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 37738
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 7.0
+f_4 sum: 10.0
+f_5 sum: 16.0
+f_6 sum: 132.0
+---------------------
+Objective:  18.0
+Time: 37776
+---------------------
+63 out of 256 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 42164
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 5.0
+f_4 sum: 5.0
+f_5 sum: 75.0
+f_6 sum: 108.0
+---------------------
+Objective:  11.0
+Time: 42198
+---------------------
+New rows appended successfully to solutions/batch_ortools_CPLEX.csv!

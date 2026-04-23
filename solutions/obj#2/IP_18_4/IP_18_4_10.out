@@ -1,0 +1,17 @@
+alpha1 50
+alpha2 100
+alpha3 1
+alpha4 1
+alpha5 0
+alpha6 0
+Solving with CPLEX library version 22.01.01.00
+Feasible
+f_1 sum: 117.0
+f_2 sum: 0.0
+f_3 sum: 12.0
+f_4 sum: 52.0
+f_5 sum: 615.0
+f_6 sum: 2814.0
+5915.0
+3722149
+New rows appended successfully to solutions/ortools_CPLEX.csv!

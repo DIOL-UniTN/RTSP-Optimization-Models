@@ -1,0 +1,2 @@
+PatientID;CourseID;CreationDate;RTTreatment;NoFractions;SessionTimeFirst;SessionTimeSecond;HasSequentialTreatment;FollowsCourseID;SitePref
+400002;12388;2020-01-02 00:00:00;Protocol12;1;80;0;0;;S2

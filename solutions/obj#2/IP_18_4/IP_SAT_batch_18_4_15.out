@@ -1,0 +1,1261 @@
+29 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 100868
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 2.0
+f_4 sum: 5.0
+f_5 sum: 139.0
+f_6 sum: 412.0
+---------------------
+Objective:  8.0
+Time: 100974
+---------------------
+40 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 48003
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 69.0
+f_6 sum: 135.0
+---------------------
+Objective:  1.0
+Time: 48042
+---------------------
+51 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 40346
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 1.0
+f_4 sum: 1.0
+f_5 sum: 52.0
+f_6 sum: 132.0
+---------------------
+Objective:  3.0
+Time: 40394
+---------------------
+62 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 31957
+solved
+f_1 sum: 36.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 22.0
+f_6 sum: 108.0
+---------------------
+Objective:  1801.0
+Time: 31997
+---------------------
+73 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 27745
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 1.0
+f_4 sum: 1.0
+f_5 sum: 29.0
+f_6 sum: 49.0
+---------------------
+Objective:  3.0
+Time: 27777
+---------------------
+84 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 42271
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 1.0
+f_4 sum: 1.0
+f_5 sum: 113.0
+f_6 sum: 200.0
+---------------------
+Objective:  3.0
+Time: 42314
+---------------------
+95 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 45000
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 44.0
+f_6 sum: 135.0
+---------------------
+Objective:  1.0
+Time: 45039
+---------------------
+106 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 32675
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 1.0
+f_5 sum: 55.0
+f_6 sum: 132.0
+---------------------
+Objective:  2.0
+Time: 32713
+---------------------
+117 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 31369
+solved
+f_1 sum: 36.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 73.0
+f_6 sum: 108.0
+---------------------
+Objective:  1801.0
+Time: 31419
+---------------------
+128 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 31186
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 3.0
+f_6 sum: 49.0
+---------------------
+Objective:  1.0
+Time: 31225
+---------------------
+139 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 50201
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 2.0
+f_4 sum: 2.0
+f_5 sum: 69.0
+f_6 sum: 200.0
+---------------------
+Objective:  5.0
+Time: 50245
+---------------------
+150 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 46440
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 1.0
+f_4 sum: 1.0
+f_5 sum: 22.0
+f_6 sum: 135.0
+---------------------
+Objective:  3.0
+Time: 46491
+---------------------
+161 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 35395
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 28.0
+f_6 sum: 132.0
+---------------------
+Objective:  1.0
+Time: 35441
+---------------------
+172 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 29462
+solved
+f_1 sum: 36.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 75.0
+f_6 sum: 108.0
+---------------------
+Objective:  1801.0
+Time: 29502
+---------------------
+181 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 20442
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 0.0
+f_6 sum: 42.0
+---------------------
+Objective:  1.0
+Time: 20469
+---------------------
+187 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 26241
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 76.0
+f_6 sum: 125.0
+---------------------
+Objective:  1.0
+Time: 26266
+---------------------
+193 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 12497
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 27.0
+f_6 sum: 33.0
+---------------------
+Objective:  1.0
+Time: 12514
+---------------------
+200 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 30762
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 43.0
+f_6 sum: 87.0
+---------------------
+Objective:  1.0
+Time: 30787
+---------------------
+209 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 21616
+solved
+f_1 sum: 30.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 53.0
+f_6 sum: 87.0
+---------------------
+Objective:  1501.0
+Time: 21644
+---------------------
+218 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 21690
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 1.0
+f_6 sum: 42.0
+---------------------
+Objective:  1.0
+Time: 21717
+---------------------
+224 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 23717
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 50.0
+f_6 sum: 125.0
+---------------------
+Objective:  1.0
+Time: 23742
+---------------------
+230 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 13259
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 5.0
+f_6 sum: 33.0
+---------------------
+Objective:  1.0
+Time: 13276
+---------------------
+237 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 19339
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 35.0
+f_6 sum: 87.0
+---------------------
+Objective:  1.0
+Time: 19365
+---------------------
+246 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 23233
+solved
+f_1 sum: 30.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 27.0
+f_6 sum: 87.0
+---------------------
+Objective:  1501.0
+Time: 23264
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 18746
+solved
+f_1 sum: 0.0
+f_2 sum: 0.0
+f_3 sum: 0.0
+f_4 sum: 0.0
+f_5 sum: 26.0
+f_6 sum: 42.0
+---------------------
+Objective:  1.0
+Time: 18773
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 49
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 49
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 66
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 66
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 16
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 16
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 18
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 18
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 40
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 40
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 20
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 20
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 16
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 16
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 16
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 16
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 19
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 27
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 21
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 21
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 25
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 25
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 16
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 17
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 24
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 25
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 18
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 18
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 19
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 19
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 16
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 14
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 14
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 31
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 31
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 25
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 26
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 25
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 25
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 14
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 14
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 14
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 14
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 16
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 17
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 24
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 24
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 14
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 14
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 20
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 20
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 24
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 25
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 14
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 14
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 25
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 25
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 24
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 24
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 24
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 24
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 19
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 19
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 26
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 26
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 23
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 23
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 17
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 17
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 25
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 25
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 14
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 14
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 16
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 16
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 23
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 23
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 14
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 14
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 19
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 19
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 17
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 17
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 28
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 28
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 24
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 24
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 25
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 25
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 16
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 16
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 16
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 16
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 26
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 26
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+255 out of 255 patients
+Solving with CP-SAT solver v9.12.4550
+Time in milliseconds: 15
+solved
+f_1 sum: 0
+f_2 sum: 0
+f_3 sum: 0
+f_4 sum: 0
+f_5 sum: 0
+f_6 sum: 0
+---------------------
+Objective:  1.0
+Time: 15
+---------------------
+New rows appended successfully to solutions/batch_ortools_CPLEX.csv!

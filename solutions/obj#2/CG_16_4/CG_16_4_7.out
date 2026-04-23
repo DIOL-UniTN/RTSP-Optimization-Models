@@ -1,0 +1,94 @@
+Solving with CPLEX library version 22.01.01.00
+Optimal
+328746
+Objective value: 5608.708333333333
+iteration: 75
+22 -2.0
+43 -3.0
+84 -1.0
+134 -1.75
+157 -26.0
+Solving with CPLEX library version 22.01.01.00
+Optimal
+605096
+Objective value: 5607.466402116402
+iteration: 76
+34 -1.0
+72 -0.15873015873015905
+122 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+876973
+Objective value: 5607.299999999999
+iteration: 77
+72 -0.6666666666666674
+121 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1152207
+Objective value: 5607.3
+iteration: 78
+71 -0.6666666666666667
+121 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1428165
+Objective value: 5607.3
+iteration: 79
+71 -0.666666666666667
+121 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1704271
+Objective value: 5607.3
+iteration: 80
+71 -0.666666666666667
+121 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1982285
+Objective value: 5607.3
+iteration: 81
+71 -0.666666666666667
+121 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2253766
+Objective value: 5607.3
+iteration: 82
+71 -0.666666666666667
+121 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2525225
+Objective value: 5607.3
+iteration: 83
+71 -0.666666666666667
+121 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2798149
+Objective value: 5607.3
+iteration: 84
+71 -0.666666666666667
+121 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+3069183
+Objective value: 5607.3
+iteration: 85
+71 -0.666666666666667
+121 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+3340169
+Objective value: 5607.3
+iteration: 86
+71 -0.666666666666667
+121 -0.666666666666667
+Solving with MIP
+Solving with CPLEX library version 22.01.01.00
+Optimal
+389766
+Objective value: 5613.0
+New rows appended successfully to solutions/ortools_CG.csv!

@@ -1,0 +1,125 @@
+Version identifier: 12.10.0.0 | 2019-11-26 | 843d4de
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Aggregator has done 9760 substitutions...
+Tried aggregator 3 times.
+MIP Presolve eliminated 1857572 rows and 1894176 columns.
+MIP Presolve modified 184050 coefficients.
+Aggregator did 12052 substitutions.
+Reduced MIP has 1205683 rows, 2356312 columns, and 9558291 nonzeros.
+Reduced MIP has 2340479 binaries, 15833 generals, 0 SOSs, and 0 indicators.
+Presolve time = 25.29 sec. (20701.07 ticks)
+Elapsed time = 37.37 sec. (10000.36 ticks) for 16% of probing (1468 vars fixed)
+Probing fixed 2491 vars, tightened 0 bounds.
+Probing time = 85.26 sec. (18779.18 ticks)
+Aggregator has done 655 substitutions...
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 6699 rows and 7624 columns.
+MIP Presolve modified 9 coefficients.
+Aggregator did 655 substitutions.
+Reduced MIP has 1198329 rows, 2348033 columns, and 9529159 nonzeros.
+Reduced MIP has 2332200 binaries, 15833 generals, 0 SOSs, and 0 indicators.
+Presolve time = 26.31 sec. (18856.27 ticks)
+Probing fixed 500 vars, tightened 0 bounds.
+Probing time = 14.32 sec. (3992.42 ticks)
+Clique table members: 5241350.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 344.50 sec. (132061.38 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0     8694.1806  4990                   8694.1806   347757         
+      0     0     8897.2500  4990                   Cuts: 505   382480         
+      0     0     8897.5000  4990                   Cuts: 316   407775         
+      0     0     8897.5000  4990                   Cuts: 175   427807         
+      0     0     8897.5000  4990                   Cuts: 141   446551         
+      0     0     8897.5000  4990                   Cuts: 142   458532         
+Detecting symmetries...
+      0     0     8897.5000  4990                   Cuts: 126   470250         
+      0     0     8897.5000  4990                    Cuts: 49   473902         
+      0     0     8897.5000  4990                    Cuts: 39   483540         
+      0     0     8897.5000  4990                    Cuts: 68   500712         
+      0     0     8897.5000  4990                   Cuts: 100   510508         
+      0     0     8897.5000  4990                    Cuts: 41   516496         
+      0     0     8897.5000  4990                    Cuts: 57   521035         
+Heuristic still looking.
+*     0+    0                         9976.0000     8897.5000            10.81%
+Starting limited solution polishing.
+*     0+    0                         8920.0000     8897.5000             0.25%
+*     0+    0                         8910.0000     8897.5000             0.14%
+*     0+    0                         8909.0000     8897.5000             0.13%
+*     0+    0                         8906.0000     8897.5000             0.10%
+*     0+    0                         8902.0000     8897.5000             0.05%
+      0     0  -1.00000e+75     0     8902.0000     8897.5000   521035    0.05%
+Detecting symmetries...
+
+Repeating presolve.
+Tried aggregator 3 times.
+MIP Presolve eliminated 889044 rows and 1834658 columns.
+MIP Presolve modified 2113 coefficients.
+Aggregator did 1916 substitutions.
+Reduced MIP has 307342 rows, 511459 columns, and 2200343 nonzeros.
+Reduced MIP has 507630 binaries, 3829 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.49 sec. (6731.43 ticks)
+Probing fixed 278278 vars, tightened 1147 bounds.
+Probing changed sense of 16168 constraints.
+Probing time = 8.82 sec. (3089.49 ticks)
+Aggregator has done 1255 substitutions...
+Tried aggregator 25 times.
+MIP Presolve eliminated 78886 rows and 286003 columns.
+MIP Presolve modified 424 coefficients.
+Aggregator did 1312 substitutions.
+Reduced MIP has 227144 rows, 224144 columns, and 1032475 nonzeros.
+Reduced MIP has 221419 binaries, 2725 generals, 0 SOSs, and 0 indicators.
+Presolve time = 17.27 sec. (15457.11 ticks)
+Probing time = 0.31 sec. (63.55 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 227144 rows, 224144 columns, and 1032475 nonzeros.
+Reduced MIP has 221419 binaries, 2725 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.43 sec. (1184.62 ticks)
+Represolve time = 45.42 sec. (37550.11 ticks)
+Probing time = 0.29 sec. (64.20 ticks)
+Clique table members: 933758.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 16.85 sec. (10512.69 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         8902.0000     8897.5000             0.05%
+      0     0     8897.5000 19791     8902.0000     8897.5000   521054    0.05%
+
+GUB cover cuts applied:  142
+Clique cuts applied:  4
+Cover cuts applied:  40
+Flow cuts applied:  9
+Mixed integer rounding cuts applied:  111
+Zero-half cuts applied:  424
+Gomory fractional cuts applied:  7
+
+Root node processing (before b&c):
+  Real time             = 3600.51 sec. (1135864.91 ticks)
+Parallel b&c, 32 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 3600.51 sec. (1135864.91 ticks)
+Solver time: 3601.5912 seconds
+Solution status: 107 (time limit exceeded)
+Optimal solution:
+f_1 = 177.0
+f_2 = 0.0
+f_3 = 10.0
+f_4 = 41.0
+f_5 = 369.0
+f_6 = 2808.0
+Optimal objective value: 8902.0
+New rows appended successfully to solutions/python_CPLEX.csv!

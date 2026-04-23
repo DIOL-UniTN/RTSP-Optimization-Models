@@ -1,0 +1,125 @@
+Schedule Generated
+Solving with CPLEX library version 22.01.01.00
+Optimal
+183204
+Objective value: 25016.625
+Master problem initialized, elapsed time:  180.2776322364807
+iteration: 75
+2 -6.5
+4 -6.5
+16 -0.25
+22 -9.0
+34 -12.75
+38 -3.375
+Solving with CPLEX library version 22.01.01.00
+Optimal
+412594
+Objective value: 25012.5
+iteration: 76
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+641350
+Objective value: 25012.5
+iteration: 77
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+867777
+Objective value: 25012.5
+iteration: 78
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1097331
+Objective value: 25012.5
+iteration: 79
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1322910
+Objective value: 25012.5
+iteration: 80
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1547324
+Objective value: 25012.5
+iteration: 81
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1773146
+Objective value: 25012.5
+iteration: 82
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1998223
+Objective value: 25012.5
+iteration: 83
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2222381
+Objective value: 25012.5
+iteration: 84
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2447403
+Objective value: 25012.5
+iteration: 85
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2672832
+Objective value: 25012.5
+iteration: 86
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2896943
+Objective value: 25012.5
+iteration: 87
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+3122311
+Objective value: 25012.5
+iteration: 88
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+3349984
+Objective value: 25012.5
+iteration: 89
+21 -2.500000000000001
+22 -1.5
+Solving with CPLEX library version 22.01.01.00
+Optimal
+3573988
+Objective value: 25012.5
+iteration: 90
+21 -2.500000000000001
+22 -1.5
+During sub problem, the time limit has been reached
+Solving with MIP cause time limit exceeded
+Solving with CPLEX library version 22.01.01.00
+Optimal
+220192
+Objective value: 25012.0
+New rows appended successfully to solutions/ortools_CG.csv!

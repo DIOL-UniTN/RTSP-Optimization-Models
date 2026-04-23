@@ -1,0 +1,78 @@
+Version identifier: 12.10.0.0 | 2019-11-26 | 843d4de
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Aggregator has done 29229 substitutions...
+Tried aggregator 4 times.
+MIP Presolve eliminated 1494214 rows and 1395405 columns.
+MIP Presolve modified 223644 coefficients.
+Aggregator did 30391 substitutions.
+Reduced MIP has 748066 rows, 1616238 columns, and 8558175 nonzeros.
+Reduced MIP has 1616238 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 16.08 sec. (12837.80 ticks)
+Elapsed time = 29.72 sec. (10000.64 ticks) for 22% of probing (1028 vars fixed)
+Elapsed time = 63.12 sec. (20027.45 ticks) for 34% of probing (61318 vars fixed)
+Elapsed time = 82.69 sec. (30027.82 ticks) for 55% of probing (62800 vars fixed)
+Elapsed time = 103.64 sec. (40028.11 ticks) for 67% of probing (64609 vars fixed)
+Elapsed time = 124.37 sec. (50029.17 ticks) for 78% of probing (66162 vars fixed)
+Probing fixed 234369 vars, tightened 0 bounds.
+Probing changed sense of 3878 constraints.
+Probing time = 138.39 sec. (54557.16 ticks)
+Aggregator has done 1401 substitutions...
+Tried aggregator 3 times.
+MIP Presolve eliminated 67072 rows and 237989 columns.
+MIP Presolve modified 42 coefficients.
+Aggregator did 1407 substitutions.
+Reduced MIP has 679587 rows, 1375732 columns, and 7176176 nonzeros.
+Reduced MIP has 1375732 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 17.04 sec. (15943.38 ticks)
+Probing time = 5.26 sec. (2238.25 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 320 rows and 210 columns.
+MIP Presolve modified 176 coefficients.
+Reduced MIP has 679267 rows, 1375522 columns, and 7175312 nonzeros.
+Reduced MIP has 1375522 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 9.10 sec. (7056.80 ticks)
+Probing time = 1.47 sec. (401.79 ticks)
+Clique table members: 4931457.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 217.96 sec. (93099.15 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       112409.0000    11351.0000            89.90%
+*     0+    0                       107396.0000    11351.0000            89.43%
+*     0+    0                        99382.0000    11351.0000            88.58%
+*     0+    0                        97866.0000    11351.0000            88.40%
+*     0+    0                        94435.0000    11351.0000            87.98%
+*     0+    0                        76977.0000    11351.0000            85.25%
+*     0+    0                        75982.0000    11351.0000            85.06%
+*     0+    0                        75032.0000    11351.0000            84.87%
+*     0+    0                        74018.0000    11351.0000            84.66%
+      0     0    11351.0000 18333    74018.0000    11351.0000       60   84.66%
+*     0+    0                        11351.0000    11351.0000             0.00%
+      0     0        cutoff          11351.0000    11351.0000       60    0.00%
+Elapsed time = 592.51 sec. (308290.90 ticks, tree = 0.01 MB, solutions = 10)
+
+Root node processing (before b&c):
+  Real time             =  593.11 sec. (308591.13 ticks)
+Parallel b&c, 32 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  593.11 sec. (308591.13 ticks)
+Solver time: 594.0608 seconds
+Solution status: 101 (integer optimal solution)
+Optimal solution:
+f_1 = 227.0
+f_2 = 0.0
+f_3 = 0.0
+f_4 = 1327.0
+f_5 = 0.0
+f_6 = 0.0
+Optimal objective value: 11351.0
+New rows appended successfully to solutions/python_CPLEX.csv!

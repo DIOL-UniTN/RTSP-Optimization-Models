@@ -1,0 +1,13 @@
+Schedule Generated
+Solving with CPLEX library version 22.01.01.00
+Optimal
+166012
+Objective value: 22701.0
+Master problem initialized, elapsed time:  163.27460384368896
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solving with CPLEX library version 22.01.01.00
+Optimal
+153298
+Objective value: 22701.0
+New rows appended successfully to solutions/ortools_CG.csv!

@@ -1,0 +1,126 @@
+Version identifier: 12.10.0.0 | 2019-11-26 | 843d4de
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+Aggregator has done 9834 substitutions...
+MIP Presolve eliminated 1647574 rows and 1702646 columns.
+MIP Presolve modified 183477 coefficients.
+Aggregator did 9834 substitutions.
+Reduced MIP has 1079925 rows, 2074271 columns, and 10401106 nonzeros.
+Reduced MIP has 2060704 binaries, 13567 generals, 0 SOSs, and 0 indicators.
+Presolve time = 15.68 sec. (12484.93 ticks)
+Elapsed time = 36.31 sec. (10000.72 ticks) for 15% of probing (1429 vars fixed)
+Probing fixed 4898 vars, tightened 136 bounds.
+Probing time = 75.73 sec. (17275.04 ticks)
+Tried aggregator 2 times.
+Aggregator has done 591 substitutions...
+Detecting symmetries...
+MIP Presolve eliminated 7619 rows and 9718 columns.
+MIP Presolve modified 3 coefficients.
+Aggregator did 591 substitutions.
+Reduced MIP has 1071715 rows, 2063786 columns, and 10362617 nonzeros.
+Reduced MIP has 2050463 binaries, 13323 generals, 0 SOSs, and 0 indicators.
+Presolve time = 20.36 sec. (13354.99 ticks)
+Probing fixed 1831 vars, tightened 9 bounds.
+Probing time = 27.00 sec. (7947.57 ticks)
+Clique table members: 5640551.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 1129.65 sec. (439236.81 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0    12501.0000 53176                  12501.0000      134         
+*     0+    0                        12853.0000    12501.0000             2.74%
+      0     0    12501.0000 53176    12853.0000      Cuts: 27      351    2.74%
+      0     0    12501.0000 53176    12853.0000     Cuts: 106    17799    2.74%
+*     0+    0                        12509.0000    12501.0000             0.06%
+*     0+    0                        12507.0000    12501.0000             0.05%
+*     0+    0                        12505.0000    12501.0000             0.03%
+*     0+    0                        12503.0000    12501.0000             0.02%
+      0     0  -1.00000e+75     0    12503.0000    12501.0000    17799    0.02%
+
+Repeating presolve.
+Tried aggregator 3 times.
+MIP Presolve eliminated 856900 rows and 1876802 columns.
+MIP Presolve modified 20153 coefficients.
+Aggregator did 345 substitutions.
+Reduced MIP has 213765 rows, 186481 columns, and 888796 nonzeros.
+Reduced MIP has 184268 binaries, 2213 generals, 0 SOSs, and 0 indicators.
+Presolve time = 4.34 sec. (3972.54 ticks)
+Probing fixed 14536 vars, tightened 113 bounds.
+Probing changed sense of 17722 constraints.
+Probing time = 0.75 sec. (277.02 ticks)
+Aggregator has done 788 substitutions...
+Tried aggregator 25 times.
+MIP Presolve eliminated 16247 rows and 23576 columns.
+MIP Presolve modified 65 coefficients.
+Aggregator did 835 substitutions.
+Reduced MIP has 196683 rows, 162070 columns, and 780848 nonzeros.
+Reduced MIP has 159966 binaries, 2104 generals, 0 SOSs, and 0 indicators.
+Presolve time = 12.13 sec. (10984.91 ticks)
+Probing changed sense of 945 constraints.
+Probing time = 0.38 sec. (118.30 ticks)
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 1361 rows and 945 columns.
+Aggregator did 99 substitutions.
+Reduced MIP has 195223 rows, 161026 columns, and 775670 nonzeros.
+Reduced MIP has 158922 binaries, 2104 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.45 sec. (1300.70 ticks)
+Represolve time = 24.39 sec. (21656.66 ticks)
+Probing time = 0.25 sec. (51.16 ticks)
+Clique table members: 606149.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 7.22 sec. (5566.40 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                        12503.0000    12501.0000             0.02%
+      0     0    12501.0000 64968    12503.0000    12501.0000    17810    0.02%
+      0     0    12501.0000 64968    12503.0000     Cuts: 906    23662    0.02%
+      0     0    12501.0000 64968    12503.0000    Cuts: 1172    30641    0.02%
+      0     0    12501.0000 64968    12503.0000    Cuts: 1053    40939    0.02%
+      0     0    12501.0000 64968    12503.0000     Cuts: 757    51875    0.02%
+      0     0    12501.0000 64968    12503.0000     Cuts: 774    63235    0.02%
+      0     0    12501.0000 64968    12503.0000     Cuts: 788    75258    0.02%
+      0     0    12501.0000 64968    12503.0000     Cuts: 719    85175    0.02%
+      0     0    12501.0000 64968    12503.0000     Cuts: 803    97734    0.02%
+      0     0    12501.0000 64968    12503.0000     Cuts: 108    98291    0.02%
+      0     0    12501.0000 64968    12503.0000    Cuts: 1096   102203    0.02%
+*     0+    0                        12501.0000    12501.0000             0.00%
+      0     0        cutoff          12501.0000    12501.0000   102203    0.00%
+Elapsed time = 2603.41 sec. (1153876.39 ticks, tree = 0.01 MB, solutions = 6)
+
+GUB cover cuts applied:  1
+Cover cuts applied:  15
+Implied bound cuts applied:  20
+Mixed integer rounding cuts applied:  5
+Zero-half cuts applied:  2020
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             = 2603.78 sec. (1154108.85 ticks)
+Parallel b&c, 32 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 2603.78 sec. (1154108.85 ticks)
+Solver time: 2604.3602 seconds
+Solution status: 101 (integer optimal solution)
+Optimal solution:
+f_1 = 250.0
+f_2 = 0.0
+f_3 = 0.0
+f_4 = 3588.0
+f_5 = 0.0
+f_6 = 0.0
+Optimal objective value: 12501.0
+New rows appended successfully to solutions/python_CPLEX.csv!

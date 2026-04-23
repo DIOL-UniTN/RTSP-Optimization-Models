@@ -1,0 +1,113 @@
+Solving with CPLEX library version 22.01.01.00
+Optimal
+326316
+Objective value: 10466.24074074074
+iteration: 75
+0 -1.0
+5 -1.0
+6 -1.0
+8 -1.0
+9 -0.6666666666666665
+12 -1.0
+14 -1.0
+17 -1.0
+20 -1.0
+21 -1.0
+25 -2.0
+37 -4.0
+87 -1.1111111111111112
+137 -2.0
+Solving with CPLEX library version 22.01.01.00
+Optimal
+612639
+Objective value: 10461.116402116402
+iteration: 76
+37 -1.0
+75 -0.1587301587301586
+125 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+906509
+Objective value: 10461.116402116404
+iteration: 77
+75 -0.1587301587301586
+124 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1191362
+Objective value: 10461.116402116402
+iteration: 78
+75 -0.1587301587301586
+84 -7000.0
+106 -9000.000000000004
+124 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1475144
+Objective value: 10461.116402116404
+iteration: 79
+75 -0.1587301587301586
+124 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+1761081
+Objective value: 10461.1164021164
+iteration: 80
+28 -2000.0
+56 -4000.0000000000014
+75 -0.1587301587301586
+77 -6000.0
+124 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2052942
+Objective value: 10461.116402116404
+iteration: 81
+75 -0.1587301587301586
+124 -0.6666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2328146
+Objective value: 10461.116402116404
+iteration: 82
+35 -600.0
+56 -4000.0
+75 -0.1587301587301586
+77 -6000.0
+124 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2601333
+Objective value: 10461.116402116404
+iteration: 83
+75 -0.1587301587301586
+124 -0.666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+2872783
+Objective value: 10461.116402116404
+iteration: 84
+75 -0.1587301587301586
+124 -0.6666666666666667
+Solving with CPLEX library version 22.01.01.00
+Optimal
+3147335
+Objective value: 10461.116402116404
+iteration: 85
+26 -1000.0
+75 -0.1587301587301586
+124 -0.666666666666667
+135 -3599.999999999997
+Solving with CPLEX library version 22.01.01.00
+Optimal
+3422617
+Objective value: 10461.116402116404
+iteration: 86
+75 -0.1587301587301586
+124 -0.666666666666667
+Solving with MIP
+Solving with CPLEX library version 22.01.01.00
+Optimal
+366570
+Objective value: 10471.0
+New rows appended successfully to solutions/ortools_CG.csv!

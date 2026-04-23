@@ -1,0 +1,85 @@
+Version identifier: 12.10.0.0 | 2019-11-26 | 843d4de
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Aggregator has done 32004 substitutions...
+Tried aggregator 4 times.
+MIP Presolve eliminated 1646352 rows and 1537158 columns.
+MIP Presolve modified 188234 coefficients.
+Aggregator did 33335 substitutions.
+Reduced MIP has 840675 rows, 1823261 columns, and 9673025 nonzeros.
+Reduced MIP has 1823261 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 17.03 sec. (14147.82 ticks)
+Elapsed time = 28.93 sec. (10003.51 ticks) for 16% of probing (1095 vars fixed)
+Elapsed time = 50.04 sec. (20004.06 ticks) for 32% of probing (2748 vars fixed)
+Elapsed time = 73.71 sec. (30004.52 ticks) for 50% of probing (77177 vars fixed)
+Elapsed time = 95.30 sec. (40006.20 ticks) for 61% of probing (79039 vars fixed)
+Elapsed time = 116.94 sec. (50007.67 ticks) for 72% of probing (80848 vars fixed)
+Elapsed time = 139.27 sec. (60007.72 ticks) for 83% of probing (82661 vars fixed)
+Probing fixed 265972 vars, tightened 0 bounds.
+Probing changed sense of 4422 constraints.
+Probing time = 154.55 sec. (63732.97 ticks)
+Aggregator has done 1748 substitutions...
+Tried aggregator 3 times.
+MIP Presolve eliminated 75886 rows and 270013 columns.
+MIP Presolve modified 73 coefficients.
+Aggregator did 1748 substitutions.
+Reduced MIP has 763041 rows, 1550279 columns, and 8099847 nonzeros.
+Reduced MIP has 1550279 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 15.25 sec. (13961.54 ticks)
+Probing time = 2.19 sec. (451.69 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 763041 rows, 1550279 columns, and 8099847 nonzeros.
+Reduced MIP has 1550279 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.29 sec. (5392.29 ticks)
+Probing time = 2.05 sec. (451.86 ticks)
+Clique table members: 5578509.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 219.37 sec. (89618.65 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       213106.0000    14301.0000            93.29%
+*     0+    0                       184357.0000    14301.0000            92.24%
+*     0+    0                       180358.0000    14301.0000            92.07%
+*     0+    0                       177860.0000    14301.0000            91.96%
+*     0+    0                       171282.0000    14301.0000            91.65%
+*     0+    0                       168205.0000    14301.0000            91.50%
+      0     0    14301.0000 26350   168205.0000    14301.0000       49   91.50%
+*     0+    0                        14668.0000    14301.0000             2.50%
+      0     0    14301.0000 26350    14668.0000      Cuts: 13      115    2.50%
+      0     0    14301.0000 26350    14668.0000      Cuts: 49     8080    2.50%
+*     0+    0                        14565.0000    14301.0000             1.81%
+*     0+    0                        14310.0000    14301.0000             0.06%
+*     0+    0                        14306.0000    14301.0000             0.03%
+*     0+    0                        14302.0000    14301.0000             0.01%
+      0     0  -1.00000e+75     0    14302.0000    14301.0000     8080    0.01%
+
+GUB cover cuts applied:  4
+Cover cuts applied:  5
+Mixed integer rounding cuts applied:  2
+Zero-half cuts applied:  44
+Gomory fractional cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             =  799.10 sec. (406916.65 ticks)
+Parallel b&c, 32 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  799.10 sec. (406916.65 ticks)
+Solver time: 799.9535 seconds
+Solution status: 102 (integer optimal, tolerance)
+Optimal solution:
+f_1 = 286.0
+f_2 = 0.0
+f_3 = 1.0
+f_4 = 1554.0
+f_5 = 0.0
+f_6 = 0.0
+Optimal objective value: 14302.0
+New rows appended successfully to solutions/python_CPLEX.csv!

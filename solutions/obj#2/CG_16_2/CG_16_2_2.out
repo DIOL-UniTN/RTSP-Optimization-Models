@@ -1,0 +1,27 @@
+Solving with CPLEX library version 22.01.01.00
+Optimal
+158125
+Objective value: 10962.00925925926
+iteration: 75
+7 -2.800000000000068
+23 -2.0
+35 -2.0000000000000284
+Solving with CPLEX library version 22.01.01.00
+Optimal
+349444
+Objective value: 10960.691358024691
+iteration: 76
+7 -1.3333333333333712
+23 -0.2222222222221717
+35 -0.22222222222222854
+Solving with CPLEX library version 22.01.01.00
+Optimal
+541214
+Objective value: 10960.62962962963
+iteration: 77
+Solving with MIP
+Solving with CPLEX library version 22.01.01.00
+Optimal
+155229
+Objective value: 11353.0
+New rows appended successfully to solutions/ortools_CG.csv!

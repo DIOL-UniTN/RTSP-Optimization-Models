@@ -1,0 +1,28 @@
+Schedule Generated
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Parallel mode: deterministic, using up to 32 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 30 threads...
+ * Starting primal Simplex on 1 thread...
+Tried aggregator 1 time.
+LP Presolve eliminated 843 rows and 11898 columns.
+Aggregator did 3 substitutions.
+Reduced LP has 1325 rows, 7449 columns, and 119315 nonzeros.
+Presolve time = 0.04 sec. (36.95 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =          8401.000000
+
+Dual simplex solved model.
+
+Solver time: 0.2076 seconds
+Solution status: 1 (optimal)
+Master problem initialized, elapsed time:  64.70860004425049
+iteration: 75
+Solving with MIP cause time limit exceeded
+Solver time: 0.4136 seconds
+Solution status: 101 (integer optimal solution)
+New rows appended successfully to solutions/python_CPLEX_CG.csv!

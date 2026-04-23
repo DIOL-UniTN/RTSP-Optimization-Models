@@ -1,0 +1,80 @@
+Version identifier: 12.10.0.0 | 2019-11-26 | 843d4de
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               3600
+Aggregator has done 32146 substitutions...
+Tried aggregator 4 times.
+MIP Presolve eliminated 1659273 rows and 1553435 columns.
+MIP Presolve modified 260488 coefficients.
+Aggregator did 33477 substitutions.
+Reduced MIP has 850444 rows, 1825395 columns, and 9652714 nonzeros.
+Reduced MIP has 1825395 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 17.33 sec. (14161.29 ticks)
+Elapsed time = 29.68 sec. (10001.46 ticks) for 15% of probing (1106 vars fixed)
+Elapsed time = 51.28 sec. (20001.87 ticks) for 32% of probing (2768 vars fixed)
+Elapsed time = 73.93 sec. (30002.30 ticks) for 49% of probing (73508 vars fixed)
+Elapsed time = 97.76 sec. (40002.80 ticks) for 59% of probing (74995 vars fixed)
+Elapsed time = 120.54 sec. (50003.78 ticks) for 69% of probing (76553 vars fixed)
+Elapsed time = 145.88 sec. (60003.96 ticks) for 81% of probing (248333 vars fixed)
+Probing fixed 258540 vars, tightened 0 bounds.
+Probing changed sense of 4128 constraints.
+Probing time = 155.74 sec. (63535.59 ticks)
+Aggregator has done 1298 substitutions...
+Tried aggregator 3 times.
+MIP Presolve eliminated 74561 rows and 262622 columns.
+MIP Presolve modified 17 coefficients.
+Aggregator did 1298 substitutions.
+Reduced MIP has 774585 rows, 1560254 columns, and 8127925 nonzeros.
+Reduced MIP has 1560254 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 15.44 sec. (14030.97 ticks)
+Probing time = 10.42 sec. (3747.16 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 578 rows and 383 columns.
+MIP Presolve modified 181 coefficients.
+Reduced MIP has 774007 rows, 1559871 columns, and 8126283 nonzeros.
+Reduced MIP has 1559871 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 10.28 sec. (8048.34 ticks)
+Probing time = 1.76 sec. (455.56 ticks)
+Clique table members: 5568395.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 309.00 sec. (136236.49 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       252484.0000    28591.0000            88.68%
+*     0+    0                       249579.0000    28591.0000            88.54%
+*     0+    0                       230121.0000    28591.0000            87.58%
+*     0+    0                       227597.0000    28591.0000            87.44%
+*     0+    0                       217685.0000    28591.0000            86.87%
+*     0+    0                       215383.0000    28591.0000            86.73%
+*     0+    0                       210836.0000    28591.0000            86.44%
+*     0+    0                       200538.0000    28591.0000            85.74%
+*     0+    0                       196659.0000    28591.0000            85.46%
+      0     0    28601.0000  3968   196659.0000    28601.0000       85   85.46%
+*     0+    0                        28994.0000    28601.0000             1.36%
+*     0+    0                        28637.0000    28601.0000             0.13%
+*     0     0      integral     0    28601.0000    28601.0000       85    0.00%
+Elapsed time = 640.95 sec. (324516.72 ticks, tree = 0.01 MB, solutions = 12)
+
+Root node processing (before b&c):
+  Real time             =  641.51 sec. (324899.52 ticks)
+Parallel b&c, 32 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  641.51 sec. (324899.52 ticks)
+Solver time: 642.3509 seconds
+Solution status: 101 (integer optimal solution)
+Optimal solution:
+f_1 = 286.0
+f_2 = 0.0
+f_3 = 0.0
+f_4 = 0.0
+f_5 = 0.0
+f_6 = 0.0
+Optimal objective value: 28601.0
+New rows appended successfully to solutions/python_CPLEX.csv!
