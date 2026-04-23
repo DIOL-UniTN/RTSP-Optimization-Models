@@ -5,10 +5,21 @@ import numpy as np
 import copy
 from math import exp
 
+MAX_ITER = 50
+
 class SimulatedAnnealing():
-    def __init__(self, inputFile: str, solutionFile: str, weights, neighbourSizes):
-        self.input = Input(inputFile)
-        self.solution = Solution(solutionFile, self.input)
+    def __init__(self, inputFile: str, solutionFile: str, weights, neighbourSizes, inputData=None, data=None, calculateCapacity=True):
+        if inputData == None:
+            self.input = Input(inputFile)
+        else:
+            self.input = inputData
+
+        self.solution = Solution(self.input, solutionFile, data, calculateCapacity)
+
+        # self.input.machinesCapacity = self.input.machinesCapacity[:self.solution.maxDays]
+        # for info in self.input.patientInfo:
+        #     info['allowedDays'] = info['allowedDays'][:self.solution.maxDays]
+    
         self.fitness = Fitness(self.solution, self.input, weights)
         self.neighbourSizes = neighbourSizes #twDays, twShift, machineDays, machineShift
         self.all_residual_cap_moves = []
@@ -27,7 +38,9 @@ class SimulatedAnnealing():
         start_day_moves = []
         old_obj_values = []
 
-        patient = np.random.randint(self.input.patientsQty)
+        #patient = np.random.randint(self.input.patientsQty)
+        patient = np.random.choice(self.input.patientsIdList)
+
         if min(self.input.patientInfo[patient]['numFractions'], self.neighbourSizes['twDays']) == 1:
             days_size = 1
         else:
@@ -114,9 +127,13 @@ class SimulatedAnnealing():
             current_machine = 1
             new_machine = 1
             day = None
+            iterations = 0
             while new_machine == current_machine:
+                iterations += 1
                 if machineDaysInd == 0:
-                    patient = np.random.randint(self.input.patientsQty)
+                    #patient = np.random.randint(self.input.patientsQty)
+                    patient = np.random.choice(self.input.patientsIdList)
+                    
                 day = np.random.randint(
                     self.solution.startDays[patient], 
                     self.solution.startDays[patient]+self.input.patientInfo[patient]['numFractions']
@@ -128,6 +145,8 @@ class SimulatedAnnealing():
                 new_machine = (current_machine + machineShift) % self.input.machinesQty
                 while self.input.machineEligibility[patient][new_machine] == 0:
                     new_machine = (new_machine + 1) % self.input.machinesQty
+                if iterations > MAX_ITER:
+                    return residual_cap_moves, patient_appoint_moves, start_day_moves, old_obj_values
 
             if day in alreadyChosenDays:
                 continue
@@ -187,15 +206,21 @@ class SimulatedAnnealing():
         w1 = None
         w2 = None
         day = None
+        iterations = 0
         while w1 == w2:
+            iterations += 1
             while len(patientsList) <= 1:
                 day = np.random.randint(len(self.solution.patientAppointments))
-                patientsList = [patientId for patientId in range(len(self.solution.patientAppointments[day])) if self.solution.patientAppointments[day][patientId][0] is not None]
+                patientsList = [patientId for patientId in range(len(self.solution.patientAppointments[day])) 
+                                if self.solution.patientAppointments[day][patientId][0] is not None and patientId in self.input.patientsIdList]
             #patients = np.random.choice(patientsList, 2, False)
             random_indexes = np.random.randint(0, len(patientsList), size=2)
             patients = [patientsList.pop(random_indexes[0]), patientsList.pop(random_indexes[1] - 1)]
             w1 = self.solution.patientAppointments[day][patients[0]][0] % self.input.timeWindowsQty
             w2 = self.solution.patientAppointments[day][patients[1]][0] % self.input.timeWindowsQty
+
+            if iterations > MAX_ITER:
+                return residual_cap_moves, patient_appoint_moves, start_day_moves, old_obj_values
 
         newInd1 = self.solution.patientAppointments[day][patients[0]][0] - w1 + w2
         newInd2 = self.solution.patientAppointments[day][patients[1]][0] - w2 + w1
@@ -271,16 +296,23 @@ class SimulatedAnnealing():
         m2 = None
         day = None
         # warning, potential infinite loop
+        iterations = 0
         while True:
             while m1 == m2:
+                iterations += 1
                 while len(patientsList) <= 1:
                     day = np.random.randint(len(self.solution.patientAppointments))
-                    patientsList = [patientId for patientId in range(len(self.solution.patientAppointments[day])) if self.solution.patientAppointments[day][patientId][0] is not None]
+                    patientsList = [patientId for patientId in range(len(self.solution.patientAppointments[day])) 
+                                    if self.solution.patientAppointments[day][patientId][0] is not None and patientId in self.input.patientsIdList]
                 #patients = np.random.choice(patients, 2)
                 random_indexes = np.random.randint(0, len(patientsList), size=2)
                 patients = [patientsList.pop(random_indexes[0]), patientsList.pop(random_indexes[1] - 1)]
                 m1 = self.solution.patientAppointments[day][patients[0]][0] // self.input.timeWindowsQty
                 m2 = self.solution.patientAppointments[day][patients[1]][0] // self.input.timeWindowsQty
+
+                if iterations > MAX_ITER:
+                    return residual_cap_moves, patient_appoint_moves, start_day_moves, old_obj_values
+                
             if self.input.machineEligibility[patients[0]][m2] != 0 and self.input.machineEligibility[patients[1]][m1] != 0:
                 break
             else:
@@ -357,16 +389,21 @@ class SimulatedAnnealing():
 
         patient = None
         shift = None
+        iterations = 0
         while patient == None:
+            iterations += 1
             shift = 0
-            patient = np.random.randint(self.input.patientsQty)
+            # patient = np.random.randint(self.input.patientsQty)
+            patient = np.random.choice(self.input.patientsIdList)
             minDayProtocol = 0
             maxDayProtocol = len(self.solution.patientAppointments) - self.input.patientInfo[patient]['numFractions']
-            for patientsGrouped in self.input.patientsGroupedByProtocol:
+            for patientsGrouped in self.input.patientsGroupedByProtocol.values():
                 if patient in patientsGrouped:
                     indPat = patientsGrouped.index(patient)
-                    minDayProtocol = max(self.solution.startDays[p] for p in patientsGrouped[:indPat]) if patientsGrouped[:indPat] != [] else minDayProtocol
-                    maxDayProtocol = min(self.solution.startDays[p] for p in patientsGrouped[indPat+1:]) if patientsGrouped[indPat+1:] != [] else maxDayProtocol
+                    tempMin = [self.solution.startDays[p] for p in patientsGrouped[:indPat] if self.solution.startDays[p] != None]
+                    minDayProtocol = max(tempMin) if tempMin != [] else minDayProtocol
+                    tempMax = [self.solution.startDays[p] for p in patientsGrouped[indPat+1:] if self.solution.startDays[p] != None]
+                    maxDayProtocol = min(tempMax) if tempMax != [] else maxDayProtocol
                     break
                 
             while shift == 0 or self.input.patientInfo[patient]['allowedDays'][self.solution.startDays[patient]+shift] == 0 or self.solution.startDays[patient]+shift < minDayProtocol or self.solution.startDays[patient]+shift > maxDayProtocol:
@@ -384,6 +421,9 @@ class SimulatedAnnealing():
                     # print('shifted too much backward, picking new random patient')
                     patient = None
                     break
+            
+            if iterations > MAX_ITER:
+                return residual_cap_moves, patient_appoint_moves, start_day_moves, old_obj_values
 
         # TODO check if swap between first and last is a possible choice instead of shifting all the assignments
         old_start_day = self.solution.startDays[patient]
@@ -511,7 +551,10 @@ class SimulatedAnnealing():
 
         return bestSolution, bestFitness
 
-    def main(self, startT, kMax, alpha, neighbourProb, seed):
+    def main(self, startT, kMax, alpha, neighbourProb, seed, max_iter = 50):
+        global MAX_ITER
+        MAX_ITER = max_iter
+
         np.random.seed(seed)
         T = startT
         historyAccepted = []
@@ -547,10 +590,13 @@ class SimulatedAnnealing():
     
             historyBest.append(bestFitness.objective)
 
-        print("Temperature", T)
+        # print("Temperature", T)
         return bestSolution, bestFitness, historyAccepted, historyBest
     
-    def main_reheating(self, startT, kMax, alpha, reheating_iter, neighbourProb, seed):
+    def main_reheating(self, startT, kMax, alpha, reheating_iter, neighbourProb, seed, max_iter = 50):
+        global MAX_ITER
+        MAX_ITER = max_iter
+
         np.random.seed(seed)
         historyAccepted = []
         historyBest = []

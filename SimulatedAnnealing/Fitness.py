@@ -97,20 +97,22 @@ class Fitness:
         penaltyCapacity = 100
         penaltyProtocol = 100
         self.objective -= self.penalty
-        self.penalty = sum(cap * -penaltyCapacity for daysCapacity in solution.residualCapacity for cap in daysCapacity if cap < 0)
-        #self.penalty += sum(int(solution.startDays[patientsGrouped[pgInd]] > solution.startDays[patientsGrouped[pgInd+1]]) * penaltyProtocol for patientsGrouped in input.patientsGroupedByProtocol for pgInd in range(len(patientsGrouped)-1))
+        
+        self.penalty = -penaltyCapacity * solution.residualCapacity[solution.residualCapacity < 0].sum()
+        #self.penalty = sum(cap * -penaltyCapacity for daysCapacity in solution.residualCapacity for cap in daysCapacity if cap < 0)
+        #self.penalty += sum(int(solution.startDays[patientsGrouped[pgInd]] > solution.startDays[patientsGrouped[pgInd+1]]) * penaltyProtocol for patientsGrouped in input.patientsGroupedByProtocol.values() for pgInd in range(len(patientsGrouped)-1))
         self.objective += self.penalty
 
 
     def buildObjectiveMatrix(self, solution: Solution, input: Input):
-        objMatrix = []
-        for patientId in range(len(solution.patientAppointments[0])):
-            objMatrix.append([
+        objMatrix = np.zeros((input.patientsQty, 6))
+        for patientId in input.patientsIdList:
+            objMatrix[patientId] = [
                 self.calculateF1(input, solution, patientId),
                 self.calculateF2(input, solution, patientId),
                 self.calculateF3(input, solution, patientId),
                 self.calculateF4(input, solution, patientId),
                 self.calculateF5(input, solution, patientId),
                 self.calculateF6(input, solution, patientId)
-            ])
+            ]
         return np.matrix(objMatrix)

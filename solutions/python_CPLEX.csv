@@ -1,4 +1,4 @@
-obj,code,instance,time to optimum,time to feasible,objective,solver status,f1,f2,f3,f4,f5,f6,memory used,seed
+obj,code,instance,time to optimum,time to feasible,objective,solver status,f1,f2,f3,f4,f5,f6,memory used,seed,fileName
 1,16_2,0,1605.0022609233856,0,11351.0,101 - integer optimal solution,227.0,0.0,0.0,1196.0,0.0,0.0,21.139610290527344,198743
 1,16_2,1,2262.609946012497,0,11351.0,101 - integer optimal solution,227.0,0.0,0.0,1116.0,0.0,0.0,23.530181884765625,198743
 1,16_2,2,1049.0244948863983,0,11351.0,101 - integer optimal solution,227.0,0.0,0.0,895.0,0.0,0.0,21.502113342285156,198743

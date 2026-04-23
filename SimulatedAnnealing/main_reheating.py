@@ -98,8 +98,8 @@ if __name__ == '__main__':
 # main.py -i "16_2_0" --seed 42 -o 1 -he "FirstFit" --temp 50 -a 0.99 -tdm 1 -tsm 1 -mdm 1 -msm 1 -sht 0.2 -shm 0.2 -swt 0.2 -swm 0.2 -shd 0.2
 
 def benchmarkSA(arguments, alphas):
-    inputFile = f'SimulatedAnnealing/data/{arguments.gen}/{arguments.gen}_{arguments.instance}.pickle'
-    solutionFile = f'SimulatedAnnealing/solutions/{arguments.heuristic}/{arguments.gen}_{arguments.instance}_obj_{arguments.obj}.pickle'
+    inputFile = f'pickle_data/{arguments.period}/{arguments.dataset_folder}/{arguments.gen}/{arguments.instance}.pk'
+    solutionFile = f'SimulatedAnnealing/solutions/{arguments.heuristic}/{arguments.period}/{arguments.dataset_folder}/{arguments.gen}/{arguments.instance}.pk'
     objWeights = [w for w in alphas[arguments.obj].values()]
     neighbourSizes = {
         'twDays': arguments.twDays, 

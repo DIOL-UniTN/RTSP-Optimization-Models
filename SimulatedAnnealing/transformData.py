@@ -5,13 +5,9 @@ def main(lambdaValue, windowNum, instance):#, heuristicSolution):
     filePath = f'data/avg{lambdaValue}_{windowNum}windows/problem_instance_v2_{instance}.csv'
     dataFromFile = readFile(filePath)
     data = buildInput(dataFromFile)
-    #solution = buildSolutionFromHeuristic(heuristicSolution)
-    fileName = f"{lambdaValue}_{windowNum}_{instance}"
-
-    with open(f'SimulatedAnnealing/data/{fileName}.pickle', 'wb') as handle:
+    
+    with open(f'pickle_data/monthly/frimodig_instances/{lambdaValue}_{windowNum}/{instance}.pickle', 'wb') as handle:
         pk.dump(data, handle, protocol=pk.HIGHEST_PROTOCOL)
-    # with open(f'SimulatedAnnealing/solutions/{fileName}.pickle', 'wb') as handle:
-    #     pk.dump(solution, handle, protocol=pk.HIGHEST_PROTOCOL)
 
 
 def buildInput(dataFromFile):
@@ -24,6 +20,7 @@ def buildInput(dataFromFile):
         'patientsQty': None,
         'machinesQty': None,
         'patientsGroupedByProtocol': None,
+        'daysQty': None
     }
     weights = [10, 3, 1]
     days_num = dataFromFile['number_weekdays']
@@ -31,7 +28,11 @@ def buildInput(dataFromFile):
     windows_num = dataFromFile['number_windows']
     data['machineEligibility'] = np.zeros((dataFromFile['number_patients'], machines_num))
     data['machineBeamMatching'] = np.zeros((machines_num, machines_num))
-    data['patientsGroupedByProtocol'] = [[] for i in range(dataFromFile['number_protocols'])]
+
+    orderedProtocol = list(range(dataFromFile['number_protocols']))
+    orderedProtocol.sort(key=lambda protocolId: dataFromFile['protocol_priority'][protocolId])
+    data['patientsGroupedByProtocol'] = {i: [] for i in orderedProtocol}
+
     data['patientInfo'] = [None for i in range(dataFromFile['number_patients'])]
 
     for patientId in range(dataFromFile['number_patients']):
@@ -60,7 +61,8 @@ def buildInput(dataFromFile):
             'twPref': dataFromFile['window_preference_patient'][patientId]-1 if dataFromFile['window_preference_patient'][patientId] != 'None' else None,
             'numFractions': dataFromFile['number_fractions_protocol'][protocolId],
             'allowedDays': [int(day+1 in dataFromFile['allowed_start_weekdays_protocol'][protocolId]) for day in range(days_num)],
-            'priority': dataFromFile['protocol_priority'][protocolId]
+            'priority': dataFromFile['protocol_priority'][protocolId],
+            'fractionsDuration': [dataFromFile['durations_first_fraction_protocol'][protocolId]] + [dataFromFile['durations_remaining_fractions_protocol'][protocolId] for _ in range(dataFromFile['number_fractions_protocol'][protocolId] - 1)]
         }
 
     data['machinesCapacity'] = np.zeros((days_num, machines_num*windows_num))
@@ -72,8 +74,9 @@ def buildInput(dataFromFile):
     data['timeWindowsQty'] = dataFromFile['number_windows']
     data['patientsQty'] = dataFromFile['number_patients']
     data['machinesQty'] = dataFromFile['number_machines']
+    data['daysQty'] = dataFromFile['number_weekdays']
 
-    for protocolId in range(dataFromFile['number_protocols']):
+    for protocolId in orderedProtocol:
         data['patientsGroupedByProtocol'][protocolId].sort(key=lambda patientId: data['patientInfo'][patientId]['dTarget'])
     
     return data

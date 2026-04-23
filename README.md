@@ -1,7 +1,7 @@
 # First Fit and Best Fit Heuristics for Radiotherapy Scheduling
 
 ## Abstract
-The Radiotherapy Scheduling Problem (RTSP) involves determining an optimal schedule for patients undergoing radiation treatments, a task with significant impact on clinical outcomes given the central role of radiotherapy in cancer care. The literature has shown that the daily batch approach--which consists of scheduling all the newly arrived patients together at the end of each day--is one of the most effective methods for the RTSP. However, all these formulations require substantial computational resources in terms of time and memory. Therefore, we address these limitations by considering the online version of the RTSP--which consists of scheduling one patient at a time--and reformulating it as a modified version of the One-Dimensional Bin Packing Problem and applying adaptations of classical heuristics, specifically First Fit and Best Fit. The proposed methods are evaluated against an ILP baseline from the literature--developed both with CPLEX and SAT solvers--and tested on a public dataset. Evaluation metrics include four scheduling objectives (capturing patient waiting times, preference satisfaction, and changes in linear accelerator assignment), solving time, and memory consumption. The results show that the heuristics achieve solutions close to those of exact methods, while dramatically reducing runtime and memory usage.
+The Radiotherapy Scheduling Problem (RTSP) involves determining an optimal schedule for patients undergoing radiation treatments, a task that has a massive impact on clinical outcomes given the central role of radiotherapy in cancer care. The daily batch approach--which consists of scheduling all the newly arrived patients together at the end of each day--modelled with Integer Linear Programming, is currently one of the most effective methods for the RTSP. However, this kind of formulation requires substantial computational resources in terms of time and memory. Here, we address these limitations by developing two novel greedy heuristics (named RTSP First Fit and RTSP Best Fit) and use them as constructive heuristics for a Simulated Annealing (SA) approach to optimize the scheduling. The proposed methods--the heuristics alone and their combination with SA--are evaluated on a publicly available dataset against an integer linear program formulation solved with two different state-of-the-art exact solvers. Evaluation metrics include six scheduling objectives capturing patient waiting times, preference satisfaction, and changes in linear accelerator assignment (aggregated in four different weight configurations), solving time, and memory consumption. The results show that the novel heuristics achieve solutions close to those of exact methods, while dramatically reducing runtime and memory usage; furthermore, when combined with SA, they further improve the solution quality while maintaining low runtime and memory usage.
 
 ## Installation CPLEX Python API
 To install the conda environment for CPLEX Python API, first download CPLEX 22.1.1, then run:
@@ -151,3 +151,8 @@ RTSP_optimization/
 ├── environment.yaml
 └── README.md           
 ```
+
+## Contacts
+- Chiara C. Rambaldi Migliore - cc.rambaldimigliore@unitn.it
+- Marco Roveri - marco.roveri@unitn.it
+- Giovanni Iacca - giovanni.iacca@unitn.it

@@ -4,13 +4,14 @@ import cplex
 from readGeneratedData import readFile, readData, getWindowsSet
 import time
 
-def solveBatch(patientsDaily, alphas, data, windowsSet, costFunctions, sol_to_store, time_limit):
+def solveBatch(patientsDaily, alphas, data, windowsSet, costFunctions, sol_to_store, time_limit, seed):
     # Create a CPLEX model instance
     problem = cplex.Cplex()
     problem.set_log_stream(None)
     problem.set_error_stream(None)
     problem.set_warning_stream(None)
     problem.set_results_stream(None)
+    problem.parameters.randomseed = seed
 
     # Set optimization sense (minimization)
     # problem.set_problem_type(cplex.Cplex.problem_type.MIQCP)
@@ -581,7 +582,7 @@ def solve(args, alphas):
         print('time batch', time_limit)
         count += len(patientsDaily)
         print(f"{count} out of {len(patientsList)} patients")
-        data, costFunctions, sol_to_store, status = solveBatch(patientsDaily, alphas[args.obj], data, getWindowsSet(dataFromFile), costFunctions, sol_to_store, time_limit)
+        data, costFunctions, sol_to_store, status = solveBatch(patientsDaily, alphas[args.obj], data, getWindowsSet(dataFromFile), costFunctions, sol_to_store, time_limit, args.seed)
         if status not in [1, 101, 102, 105, 107, 109, 111, 113, 116]:
             feasibility = False
             break

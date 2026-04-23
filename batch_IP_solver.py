@@ -4,9 +4,10 @@ from ortools.linear_solver import pywraplp
 from readGeneratedData import readFile, readData, getWindowsSet
 import time
 
-def solveBatch(solverId, patientsDaily, alphas, data, windowsSet, costFunctions, sol_to_store):
+def solveBatch(solverId, patientsDaily, alphas, data, windowsSet, costFunctions, sol_to_store, time_limit):
     solver = pywraplp.Solver.CreateSolver(solverId)
-    solver.SetTimeLimit(3600000)
+    solver.SetTimeLimit(int(1000*time_limit))
+    solver.SetNumThreads = 16 
     if not solver:
         return
 
@@ -224,8 +225,14 @@ def solveBatch(solverId, patientsDaily, alphas, data, windowsSet, costFunctions,
         print('feasible')
     elif status == pywraplp.Solver.INFEASIBLE:
         print('infeasible')
+    elif status == pywraplp.Solver.UNBOUNDED:
+        print('unbounded')
+    elif status == pywraplp.Solver.ABNORMAL:
+        print('abnormal')
+    elif status == pywraplp.Solver.NOT_SOLVED:
+        print('not solved')
     else:
-        print(status)
+        print('Status', status)
 
 
     if status == pywraplp.Solver.OPTIMAL or status == pywraplp.Solver.FEASIBLE:
@@ -258,6 +265,8 @@ def solveBatch(solverId, patientsDaily, alphas, data, windowsSet, costFunctions,
         print('---------------------')
 
         return data, costFunctions, sol_to_store, status
+    
+    return None, None, None, status
 
 def solve(solverId, args, alphas):
     costFunctions = {
@@ -274,13 +283,21 @@ def solve(solverId, args, alphas):
     daysList = list(data.days.values())
     patientsList = list(data.patients.values())
     patientsBatch = [[patient for patient in patientsList if patient.minimumDay == day.id] for day in daysList]
+    patientsBatch = list(filter(None, patientsBatch))
     count = 0
     feasibility = True
+    time_pieces = (args.time_limit * 3 / 4) / (len(patientsList) - len(patientsBatch[0]))
     start_time = time.time()
-    for patientsDaily in patientsBatch:
+
+    for ind_pd, patientsDaily in enumerate(patientsBatch):
+        if ind_pd == 0:
+            time_limit = args.time_limit / 4
+        else:
+            time_limit = time_pieces * len(patientsDaily)
+        print('time batch', time_limit)
         count += len(patientsDaily)
         print(f"{count} out of {len(patientsList)} patients")
-        data, costFunctions, sol_to_store, status = solveBatch(solverId, patientsDaily, alphas[args.obj], data, getWindowsSet(dataFromFile), costFunctions, sol_to_store)
+        data, costFunctions, sol_to_store, status = solveBatch(solverId, patientsDaily, alphas[args.obj], data, getWindowsSet(dataFromFile), costFunctions, sol_to_store, time_limit)
         if status != pywraplp.Solver.OPTIMAL and status != pywraplp.Solver.FEASIBLE:
             feasibility = False
             break

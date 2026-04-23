@@ -1,4 +1,5 @@
 import pickle as pk
+import numpy as np
 
 class Input:
     def __init__(self, fileName, patientsIdList = None):
@@ -8,7 +9,7 @@ class Input:
         self.machineEligibility = data['machineEligibility']
         self.machineBeamMatching = data['machineBeamMatching']
         self.patientInfo = data['patientInfo']
-        self.machinesCapacity = data['machinesCapacity']
+        self.machinesCapacity = np.array(data['machinesCapacity'])
         self.timeWindowsQty = data['timeWindowsQty']
         self.patientsQty = data['patientsQty']
         self.machinesQty = data['machinesQty']

@@ -12,6 +12,12 @@ parser.add_argument('-g', dest='gen', action='store',
                     help='data generation code', type=str, default='16_2')
 parser.add_argument('-i', dest='instance', action='store',
                     help='instance number', type=int, default=0)
+
+parser.add_argument('-p', dest='period', action='store',
+                    help='weekly/monthly', type=str, default='monthly')
+parser.add_argument('-d', dest='dataset_folder', action='store',
+                    help='dataset folder', type=str, default='frimodig_instances')
+
 parser.add_argument('--all', dest='all_instances', action=argparse.BooleanOptionalAction,
                     help='run all instances at once', type=bool, default=False)
 parser.add_argument('-o', dest='obj', action='store',
@@ -22,6 +28,8 @@ parser.add_argument('-s', dest='seed', action='store',
                     help='Seed', type=int, default=198743)
 parser.add_argument('-f', dest='func', action='store', 
                     help='Function to launch', type=str, default='ortools_CPLEX')
+parser.add_argument('-filename', dest='instance_file', action='store',
+                    help='instance filename', type=str, default='')
 
 parser.add_argument('-he', dest='heuristic', action='store',
                         help='Start heuristic for SA', type=str, default="FirstFit")
@@ -129,6 +137,8 @@ def save_csv(obj_to_append, csv_filename = 'output.csv'):
         fieldnames = next(reader)  # Prima riga con i nomi delle colonne
 
     # Open in append mode ('a')
+    obj_to_append['fileName'] = args.instance_file
+    
     with open(csv_filename, 'a', newline='') as csvfile:
         writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
 
@@ -147,7 +157,7 @@ def savePickle(res, fileName, args):
         except EOFError:
             results = {}
 
-    results[(args.obj, args.gen, args.instance, args.seed)] = res
+    results[(args.instance_file, args.seed)] = res
     #print(results)
 
     with open(fileName, 'wb') as handle:
@@ -164,6 +174,9 @@ if __name__ == '__main__':
     elif args.func == 'python_CPLEX':
         import IP_solver_CPLEX
         func = IP_solver_CPLEX.solve
+    elif args.func == 'python_CPLEX_newDS':
+        import IP_solver_CPLEX_newDS
+        func = IP_solver_CPLEX_newDS.solve
     elif args.func == 'MIP_GRB':
         import IP_solver_MIP
         func = IP_solver_MIP.solve
@@ -182,16 +195,19 @@ if __name__ == '__main__':
     elif args.func == 'batch_python_CPLEX':
         import batch_IP_solver_CPLEX
         func = batch_IP_solver_CPLEX.solve
+    elif args.func == 'batch_python_CPLEX_newDS':
+        import batch_IP_solver_CPLEX_newDS
+        func = batch_IP_solver_CPLEX_newDS.solve
     elif args.func == 'batch_CG_CPLEX':
         import batch_CG_CPLEX
         func = batch_CG_CPLEX.solve
     elif args.func == 'heuristic_FF':
-        import Heuristic
-        func = Heuristic.FirstFit
+        import Heuristic_new_dataStructure
+        func = Heuristic_new_dataStructure.heuristic
     elif args.func == 'heuristic_BF':
-        import Heuristic
-        func = Heuristic.BestFit
-    elif args.func == 'simulatedAnnealing' or args.func == 'simulatedAnnealingAblation':
+        import Heuristic_new_dataStructure
+        func = Heuristic_new_dataStructure.heuristic
+    elif args.func in ['simulatedAnnealing','simulatedAnnealingAblation', 'simulatedAnnealingWeekly', 'simulatedAnnealingReal']:
         import SimulatedAnnealing.main as SA
         func = SA.benchmarkSA
     elif args.func == 'simulatedAnnealingDaily':
@@ -210,8 +226,10 @@ if __name__ == '__main__':
     if (args.all_instances):
         for inst in range(20):
             setattr(args, 'instance', inst)
-            setattr(args, "instance_file", f'data/avg{args.gen}windows/problem_instance_v2_{args.instance}.csv')
+            setattr(args, "instance_file", f'pickle_data/{args.period}/{args.dataset_folder}/{args.gen}/{args.instance}.pk')
             runFunc(func, args, alphas)
     else:
-        setattr(args, "instance_file", f'data/avg{args.gen}windows/problem_instance_v2_{args.instance}.csv')
+        if args.instance_file == '':
+            setattr(args, "instance_file", f'pickle_data/{args.period}/{args.dataset_folder}/{args.gen}/{args.instance}.pk')
+        
         runFunc(func, args, alphas)

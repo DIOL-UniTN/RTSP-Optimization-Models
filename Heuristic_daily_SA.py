@@ -2,8 +2,8 @@
 from readGeneratedData import readFile, readData, getWindowsSet
 import copy
 import time
-from BatchSimulatedAnnealing.Input import Input
-from BatchSimulatedAnnealing.BatchSimulatedAnnealing import BatchSimulatedAnnealing
+from SimulatedAnnealing.Input import Input
+from SimulatedAnnealing.SimulatedAnnealing import SimulatedAnnealing
 import argparse
 import os 
 
@@ -127,9 +127,9 @@ def heuristicFirstFit(inputData: Input, weights, neighbourSize, startT, kMax, al
         assignment, startDays = algorithmFirstFit(inputData, patientsDaily, windowSet, beamMatchedMachines, assignment, startDays)
         if assignment is None:
             return 100000, None, None, 'first_fit', None
-        sa = BatchSimulatedAnnealing(None, None, weights, neighbourSize, inputData, {'patientAppointments': assignment, 'startDays': startDays}, False)
+        sa = SimulatedAnnealing(None, None, weights, neighbourSize, inputData, {'patientAppointments': assignment, 'startDays': startDays}, False)
         tempObj = sa.fitness.objective
-        sa.main(startT, kMax, alpha, neighbourProb, seed)
+        sa.main(startT, kMax, alpha, neighbourProb, seed, 10)
         for ind in range(5):
             acceptedMovesCounter[ind] += sa.acceptedMovesCounter[ind]
             improvingMovesCounter[ind] += sa.improvingMovesCounter[ind]
@@ -144,7 +144,7 @@ def heuristicFirstFit(inputData: Input, weights, neighbourSize, startT, kMax, al
     elapsed_time = time.time() - start_time
     # print('cumulative obj:', cumulativeObj+1)
     inputData.patientsIdList = [el for el in range(inputData.patientsQty)]
-    sa = BatchSimulatedAnnealing(None, None, weights, neighbourSize, inputData, {'patientAppointments': assignment, 'startDays': startDays}, False)
+    sa = SimulatedAnnealing(None, None, weights, neighbourSize, inputData, {'patientAppointments': assignment, 'startDays': startDays}, False)
     
     sa.acceptedMovesCounter = acceptedMovesCounter
     sa.improvingMovesCounter = improvingMovesCounter
@@ -269,9 +269,9 @@ def heuristicBestFit(inputData: Input, weights, neighbourSize, startT, kMax, alp
         assignment, startDays = algorithmBestFit(inputData, patientsDaily, windowSet, beamMatchedMachines, assignment, startDays)
         if assignment is None:
             return 100000, None, None, 'best_fit', None
-        sa = BatchSimulatedAnnealing(None, None, weights, neighbourSize, inputData, {'patientAppointments': assignment, 'startDays': startDays}, False)
+        sa = SimulatedAnnealing(None, None, weights, neighbourSize, inputData, {'patientAppointments': assignment, 'startDays': startDays}, False)
         tempObj = sa.fitness.objective
-        sa.main(startT, kMax, alpha, neighbourProb, seed)
+        sa.main(startT, kMax, alpha, neighbourProb, seed, 10)
         for ind in range(5):
             acceptedMovesCounter[ind] += sa.acceptedMovesCounter[ind]
             improvingMovesCounter[ind] += sa.improvingMovesCounter[ind]
@@ -286,7 +286,7 @@ def heuristicBestFit(inputData: Input, weights, neighbourSize, startT, kMax, alp
     elapsed_time = time.time() - start_time
     # print('cumulative obj:', cumulativeObj+1)
     inputData.patientsIdList = [el for el in range(inputData.patientsQty)]
-    sa = BatchSimulatedAnnealing(None, None, weights, neighbourSize, inputData, {'patientAppointments': assignment, 'startDays': startDays}, False)
+    sa = SimulatedAnnealing(None, None, weights, neighbourSize, inputData, {'patientAppointments': assignment, 'startDays': startDays}, False)
     
     sa.acceptedMovesCounter = acceptedMovesCounter
     sa.improvingMovesCounter = improvingMovesCounter
@@ -302,11 +302,8 @@ def benchmark_daily_SA(arguments, weightsAlpha):
     objWeights = [w for w in weightsAlpha[arguments.obj].values()]
 
     # Input
-    inputFile = f'BatchSimulatedAnnealing/data/{arguments.gen}/{arguments.gen}_{arguments.instance}.pickle'
-    #solutionFile = f'./solutions/{arguments.heuristic}/{arguments.instance}_obj_{arguments.obj}.pickle'
+    inputFile = f'pickle_data/{arguments.period}/{arguments.dataset_folder}/{arguments.gen}/{arguments.instance}.pk'
 
-    # instanceCode = os.path.splitext(os.path.basename(arguments.instance))[0]
-    # solutionFile = f'BatchSimulatedAnnealing/solutions/{arguments.heuristic}/{instanceCode}_obj_{arguments.objective}.pickle'
     # Parameters
     neighbourProb = [
         arguments.shiftTwProb,
@@ -319,7 +316,7 @@ def benchmark_daily_SA(arguments, weightsAlpha):
     neighbourProb = [el/normFactor for el in neighbourProb]
 
     startTemperature = arguments.temperature
-    kMax = 6000
+    kMax = arguments.kMax
     alpha = arguments.alpha
     neighbourSizes = {
         'twDays': arguments.twDays, 
@@ -385,18 +382,22 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Solve different instances of RTSP')
     #-i $INSTANCE --seed ${SEED} ${CONFIG_PARAMS}
     parser.add_argument('-i', dest='instance', action='store',
-                        help='instance number', type=str, default='BatchSimulatedAnnealing/data/16_2/16_2_0.pickle')
+                        help='instance number', type=str, default='0')
     parser.add_argument('--seed', dest='seed', action='store',
                         help='Seed', type=int, default=42)
-    parser.add_argument('-o', dest='objective', action='store',
+    parser.add_argument('-o', dest='obj', action='store',
                         help='Objective number', type=int, default=1)
     parser.add_argument('-he', dest='heuristic', action='store',
                         help='Heuristic', type=str, default="FirstFit")
+    parser.add_argument('-filename', dest='instance_file', action='store',
+                        help='instance filename', type=str, default='data/apss_instances/instance_0_2_tw.pk')
 
     parser.add_argument('-temp', dest='temperature', action='store',
                         help='start temperature', type=int, default=50)
     parser.add_argument('-a', dest='alpha', action='store',
                         help='alpha', type=float, default=0.99)
+    parser.add_argument('-k', dest='kMax', action='store',
+                        help='kMax SA', type=int, default=0)
 
     parser.add_argument('-tdm', dest='twDays', action='store',
                         help='twDays', type=int, default=1)
@@ -419,56 +420,41 @@ if __name__ == '__main__':
                         help='shiftDaysProb', type=float, default=1/5)
 
     args = parser.parse_args()
+    alphas = {
+        1: {
+            'alpha_1': 50,
+            'alpha_2': 100,
+            'alpha_3': 1,
+            'alpha_4': 0,
+            'alpha_5': 10,
+            'alpha_6': 10
+        },
+        2: {
+            'alpha_1': 50,
+            'alpha_2': 100,
+            'alpha_3': 1,
+            'alpha_4': 1,
+            'alpha_5': 0,
+            'alpha_6': 0
+        },
+        3: {
+            'alpha_1': 100,
+            'alpha_2': 0,
+            'alpha_3': 1,
+            'alpha_4': 0,
+            'alpha_5': 10,
+            'alpha_6': 0
+        },
+        4: {
+            'alpha_1': 100,
+            'alpha_2': 0,
+            'alpha_3': 1,
+            'alpha_4': 5,
+            'alpha_5': 10,
+            'alpha_6': 10
+        }
+    }
 
-    benchmark_daily_SA(args)
+    benchmark_daily_SA(args, alphas)
 
 
-
-# if __name__ == '__main__':
-#     objWeightsCombinations = [
-#         [50, 100, 1, 0, 10, 10],
-#         [50, 100, 1, 1, 0, 0],
-#         [100, 0, 1, 0, 10, 0],
-#         [100, 0, 1, 5, 10, 10]
-#     ]
-
-#     objWeights = objWeightsCombinations[0]
-#     # Parameters
-#     neighbourProb = [0.25, 0.25, 0.25, 0.25, 0]
-
-#     normFactor = sum(neighbourProb)
-#     neighbourProb = [el/normFactor for el in neighbourProb]
-
-#     startT = 10
-#     kMax = 5000
-#     alpha = 0.8
-#     neighbourSizes = {
-#         'twDays': 1, 
-#         'twShift': 1, 
-#         'machineDays': 1, 
-#         'machineShift': 1
-#     }
-#     seed = 42
-
-#     for lambdaValue in [16,18]:
-#         print(f'lambda = {lambdaValue}')
-#         for window in [2,4]:
-#             print(f'window number = {window}')
-#             for instance in range(20):
-#                 print(f'instance number = {instance}')
-#                 inputData = Input(f'BatchSimulatedAnnealing/data/{lambdaValue}_{window}/{lambdaValue}_{window}_{instance}.pickle')
-#                 objective, assignment, startDays, _, timeElapsed = heuristicBestFit(inputData, objWeights, neighbourSizes, startT, kMax, alpha, neighbourProb, seed)
-                # instanceFile = f'data/avg{lambdaValue}_{window}windows/problem_instance_v2_{instance}.csv'
-                # dataFromFile = readFile(instanceFile)
-                # data = readData(instanceFile)
-                # windowSet = getWindowsSet(dataFromFile)
-                # old_assignment, _, _ = OLD_heuristicBestFit(data, windowSet, None)
-                # cost = calculateCosts(old_assignment, data)
-                # print(cost)
-                # solution = getSolutionToStore(data, old_assignment, dataFromFile['number_windows'])
-
-                # if solution['startDays'] != startDays:
-                #     print('Diversi risultati')
-                
-                # if solution['patientAppointments'] != assignment:
-                #     print(f'assegnamenti diversi: {lambdaValue}_{window}_{instance}')

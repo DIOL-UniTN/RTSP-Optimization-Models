@@ -97,7 +97,9 @@ class Fitness:
         penaltyCapacity = 100
         penaltyProtocol = 100
         self.objective -= self.penalty
-        self.penalty = sum(cap * -penaltyCapacity for daysCapacity in solution.residualCapacity for cap in daysCapacity if cap < 0)
+
+        self.penalty = -penaltyCapacity * solution.residualCapacity[solution.residualCapacity < 0].sum()
+        #self.penalty = sum(cap * -penaltyCapacity for daysCapacity in solution.residualCapacity for cap in daysCapacity if cap < 0)
         #self.penalty += sum(int(solution.startDays[patientsGrouped[pgInd]] > solution.startDays[patientsGrouped[pgInd+1]]) * penaltyProtocol for patientsGrouped in input.patientsGroupedByProtocol for pgInd in range(len(patientsGrouped)-1))
         self.objective += self.penalty
 

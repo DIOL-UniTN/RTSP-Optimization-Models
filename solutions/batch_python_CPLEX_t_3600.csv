@@ -1,4 +1,4 @@
-obj,code,instance,time to optimum,time to feasible,objective,solver status,f1,f2,f3,f4,f5,f6,memory used,seed
+obj,code,instance,time to optimum,time to feasible,objective,solver status,f1,f2,f3,f4,f5,f6,memory used,seed,fileName
 1,16_2,0,239.67110633850098,0,11351.0,Feasible,227.0,0.0,0.0,917.0,0.0,0.0,3.819316864013672,198743
 1,16_2,1,226.6213343143463,0,11351.0,Feasible,227.0,0.0,0.0,843.0,0.0,0.0,3.503887176513672,198743
 1,16_2,2,225.92485284805298,0,11351.0,Feasible,227.0,0.0,0.0,887.0,0.0,0.0,3.352985382080078,198743
