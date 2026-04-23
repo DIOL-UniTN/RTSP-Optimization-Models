@@ -1,0 +1,413 @@
+#------------------------------------------------------------------------------
+# irace: An implementation in R of (Elitist) Iterated Racing
+# Version: 4.3.c5b213a
+# Copyright (C) 2010-2025
+# Manuel Lopez-Ibanez     <manuel.lopez-ibanez@manchester.ac.uk>
+# Jeremie Dubois-Lacoste
+# Leslie Perez Caceres    <leslie.perez.caceres@ulb.ac.be>
+#
+# This is free software, and you are welcome to redistribute it under certain
+# conditions.  See the GNU General Public License for details. There is NO
+# WARRANTY; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# irace builds upon previous code from the race package:
+#     race: Racing methods for the selection of the best
+#     Copyright (C) 2003 Mauro Birattari
+#------------------------------------------------------------------------------
+# installed at: /usr/local/lib/R/site-library/irace
+# called with: -s scenario_bf.txt --parallel 7
+# 2025-11-19 00:51:09 CET: Reading parameter file '/data/home/cc.rambaldimigliore/Frimodig_IP/SimulatedAnnealing/parameters_prob.txt'.
+# 2025-11-19 00:51:09 CET: Read 1 configuration(s) from file '/data/home/cc.rambaldimigliore/Frimodig_IP/SimulatedAnnealing/configurations_bf.txt'
+# 2025-11-19 00:51:09 CET: Initialization
+# Elitist race
+# Elitist new instances: 1
+# Elitist limit: 2
+# nbIterations: 5
+# minNbSurvival: 5
+# nbParameters: 11
+# seed: 1323404914
+# confidence level: 0.95
+# budget: 1500
+# mu: 5
+# deterministic: FALSE
+
+# 2025-11-19 00:51:09 CET: Iteration 1 of 5
+# experimentsUsed: 0
+# remainingBudget: 1500
+# currentBudget: 300
+# nbConfigurations: 50
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . All alive configurations are elite and nothing is discarded.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|          1|         50|          7|     8978.000000|         50|00:14:27|   NA|  NA|    NA|
+|x|          2|         50|          7|     13465.00000|        100|00:14:29|+0.90|0.95|0.0058|
+|x|          3|         50|          7|     12219.33333|        150|00:15:07|+0.91|0.94|0.0073|
+|x|          4|         50|         46|     13919.75000|        200|00:10:06|+0.88|0.91|0.0531|
+|-|          5|         12|         46|     13415.40000|        250|00:09:48|-0.01|0.19|0.8226|
+|=|          6|         12|         46|     12772.83333|        262|00:03:45|+0.05|0.21|0.7535|
+|=|          7|         12|         46|     12668.14286|        274|00:03:33|+0.13|0.25|0.6865|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:          46    mean value:      12668.14286
+Description of the best-so-far configuration:
+   .ID. temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb .PARENT.
+46   46        6907 0.907          2           3            1             2       0.968          0.15      0.885         0.24         0.308       NA
+
+# 2025-11-19 02:02:29 CET: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+   temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb
+46        6907 0.907          2           3            1             2       0.968         0.150      0.885        0.240         0.308
+7         3324 0.928          2           3            2             3       0.514         0.385      0.338        0.537         0.261
+1         4335 0.840          2           2            4             3       0.874         0.148      0.900        0.249         0.667
+37        8777 0.944          1           2            5             1       0.905         0.213      0.947        0.802         0.121
+49        4415 0.956          1           3            4             2       0.718         0.900      0.135        0.990         0.558
+# 2025-11-19 02:02:29 CET: Iteration 2 of 5
+# experimentsUsed: 274
+# remainingBudget: 1226
+# currentBudget: 306
+# nbConfigurations: 42
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . All alive configurations are elite and nothing is discarded.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|          8|         42|         60|     11368.00000|         42|00:07:44|   NA|  NA|    NA|
+|x|          7|         42|         52|     11726.00000|         79|00:10:48|+0.58|0.79|0.0617|
+|x|          1|         42|         52|     10875.66667|        116|00:11:28|+0.68|0.79|0.0504|
+|x|          6|         42|         52|     10587.25000|        153|00:11:15|+0.74|0.80|0.0381|
+|-|          4|         15|         52|     12270.60000|        190|00:07:42|-0.06|0.15|0.7746|
+|=|          3|         15|         52|     11833.00000|        200|00:03:43|+0.06|0.21|0.6667|
+|-|          2|         12|         52|     12687.42857|        210|00:03:48|+0.17|0.29|0.5441|
+|-|          5|          8|         70|     12519.00000|        217|00:01:18|+0.00|0.13|0.8853|
+|=|          9|          8|         70|     13209.88889|        225|00:03:40|+0.05|0.16|0.8295|
+|=|         10|          8|         70|     13692.40000|        233|00:02:22|+0.10|0.19|0.8193|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:          70    mean value:      13692.40000
+Description of the best-so-far configuration:
+   .ID. temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb .PARENT.
+70   70        8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241        1
+
+# 2025-11-19 03:06:22 CET: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+   temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb
+70        8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241
+52        9370 0.957          2           3            2             2       0.960         0.313      0.563        0.358         0.059
+46        6907 0.907          2           3            1             2       0.968         0.150      0.885        0.240         0.308
+87        6387 0.859          2           3            1             1       0.828         0.601      0.697        0.190         0.141
+82        3607 0.835          2           3            2             3       0.934         0.646      0.912        0.217         0.274
+# 2025-11-19 03:06:22 CET: Iteration 3 of 5
+# experimentsUsed: 507
+# remainingBudget: 993
+# currentBudget: 331
+# nbConfigurations: 34
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . All alive configurations are elite and nothing is discarded.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|         11|         34|        100|     15489.00000|         34|00:09:29|   NA|  NA|    NA|
+|x|          3|         34|        112|     12539.00000|         63|00:09:08|+0.59|0.80|0.0036|
+|x|          9|         34|        110|     14594.66667|         92|00:09:11|+0.69|0.80|0.0044|
+|x|          8|         34|         94|     13805.50000|        121|00:05:55|+0.49|0.61|0.0265|
+|-|          6|         19|         98|     12965.80000|        150|00:09:09|-0.09|0.13|1.0611|
+|=|          2|         19|         98|     13772.83333|        164|00:03:56|-0.07|0.11|1.0073|
+|=|         10|         19|         70|     14394.57143|        178|00:02:46|-0.10|0.06|1.0447|
+|=|          5|         19|         70|     14017.62500|        192|00:02:33|-0.04|0.09|1.0032|
+|=|          1|         19|         70|     13469.33333|        206|00:04:06|-0.06|0.06|1.0173|
+|=|          7|         19|        108|     13303.10000|        220|00:03:50|-0.05|0.06|1.0230|
+|=|          4|         19|         70|     13859.72727|        234|00:02:44|-0.05|0.05|1.0121|
+|=|         12|         19|         70|     13749.08333|        253|00:03:39|-0.01|0.07|0.9871|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:          70    mean value:      13749.08333
+Description of the best-so-far configuration:
+   .ID. temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb .PARENT.
+70   70        8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241        1
+
+# 2025-11-19 04:12:54 CET: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb
+70         8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241
+100        8623 0.912          2           3            1             2       0.944         0.152      0.989        0.286         0.218
+106        7907 0.977          1           3            4             2       0.907         0.134      0.317        0.179         0.031
+98         6452 0.962          1           3            1             2       0.712         0.491      0.916        0.095         0.165
+103        7397 0.846          2           3            2             2       0.879         0.121      0.338        0.007         0.154
+# 2025-11-19 04:12:54 CET: Iteration 4 of 5
+# experimentsUsed: 760
+# remainingBudget: 740
+# currentBudget: 370
+# nbConfigurations: 33
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . All alive configurations are elite and nothing is discarded.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|         13|         33|        126|     14625.00000|         33|00:06:12|   NA|  NA|    NA|
+|x|          8|         33|        117|     12998.50000|         61|00:05:12|+0.63|0.81|0.1397|
+|x|          7|         33|        128|     12711.33333|         89|00:07:37|+0.01|0.34|0.7786|
+|x|          6|         33|        128|     11930.75000|        117|00:07:49|+0.05|0.29|0.7582|
+|=|         11|         33|        128|     12658.20000|        145|00:07:29|+0.10|0.28|0.7327|
+|-|          2|         21|         98|     13505.00000|        173|00:07:34|-0.02|0.15|0.9890|
+|=|          5|         21|         98|     13203.42857|        189|00:03:28|+0.01|0.15|0.9795|
+|=|         12|         21|        103|     13138.25000|        205|00:03:22|+0.06|0.18|0.9289|
+|=|          1|         21|         70|     12693.44444|        221|00:05:31|+0.04|0.14|0.9426|
+|=|          9|         21|        139|     13246.50000|        237|00:05:37|+0.05|0.15|0.9193|
+|-|          3|         13|        139|     12911.90909|        253|00:05:27|-0.02|0.07|0.9422|
+|=|          4|         13|        139|     13420.08333|        261|00:02:16|-0.03|0.06|0.9403|
+|=|         10|         13|        139|     13776.15385|        269|00:02:17|-0.01|0.07|0.9199|
+|=|         14|         13|        139|     13689.85714|        282|00:03:40|-0.03|0.05|0.9425|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:         139    mean value:      13689.85714
+Description of the best-so-far configuration:
+    .ID. temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb .PARENT.
+139  139        7797  0.98          1           3            4             2       0.812           0.4      0.663        0.128         0.103      106
+
+# 2025-11-19 05:26:29 CET: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb
+139        7797 0.980          1           3            4             2       0.812         0.400      0.663        0.128         0.103
+70         8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241
+106        7907 0.977          1           3            4             2       0.907         0.134      0.317        0.179         0.031
+144        9012 0.836          2           3            1             2       0.985         0.248      0.906        0.445         0.085
+103        7397 0.846          2           3            2             2       0.879         0.121      0.338        0.007         0.154
+# 2025-11-19 05:26:29 CET: Iteration 5 of 5
+# experimentsUsed: 1042
+# remainingBudget: 458
+# currentBudget: 458
+# nbConfigurations: 35
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . All alive configurations are elite and nothing is discarded.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|         15|         35|        163|     13174.00000|         35|00:08:46|   NA|  NA|    NA|
+|x|          7|         35|        153|     12743.50000|         65|00:08:30|+0.53|0.77|0.0387|
+|x|          1|         35|        165|     11402.00000|         95|00:09:16|+0.30|0.53|0.0473|
+|x|          2|         35|        165|     13002.50000|        125|00:08:40|+0.35|0.51|0.0408|
+|-|         10|         23|        165|     14014.60000|        155|00:05:52|-0.08|0.13|1.0464|
+|=|          6|         23|        153|     13336.33333|        173|00:05:33|-0.05|0.13|1.0174|
+|=|          3|         23|        153|     12795.14286|        191|00:05:35|+0.02|0.16|0.9536|
+|=|         14|         23|        153|     12708.50000|        209|00:05:25|+0.06|0.17|0.9443|
+|=|         13|         23|        153|     12927.55556|        227|00:03:28|+0.02|0.13|0.9614|
+|=|          8|         23|        172|     12766.30000|        245|00:03:27|-0.00|0.10|0.9617|
+|=|          9|         23|        153|     13309.63636|        263|00:05:42|+0.03|0.12|0.9425|
+|-|         11|         18|        153|     13491.41667|        281|00:05:20|+0.02|0.10|0.9679|
+|=|          5|         18|        153|     13330.30769|        294|00:02:23|-0.00|0.08|0.9740|
+|=|          4|         18|        150|     13759.50000|        307|00:02:29|+0.00|0.07|0.9624|
+|=|         12|         18|        150|     13678.26667|        320|00:02:19|-0.00|0.06|0.9589|
+|=|         16|         18|        150|     13584.50000|        338|00:03:23|+0.01|0.07|0.9505|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:         150    mean value:      13584.50000
+Description of the best-so-far configuration:
+    .ID. temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb .PARENT.
+150  150        9543 0.955          1           3            4             2       0.794         0.251      0.609        0.032         0.102      139
+
+# 2025-11-19 06:52:45 CET: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb
+150        9543 0.955          1           3            4             2       0.794         0.251      0.609        0.032         0.102
+165        8268 0.881          2           3            5             3       0.970         0.232      0.535        0.090         0.191
+153        8533 0.941          1           3            4             2       0.713         0.537      0.783        0.049         0.040
+160        8124 0.918          1           3            4             2       0.779         0.341      0.808        0.028         0.006
+70         8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241
+# 2025-11-19 06:52:45 CET: Iteration 6 of 6
+# experimentsUsed: 1380
+# remainingBudget: 120
+# currentBudget: 120
+# nbConfigurations: 11
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . All alive configurations are elite and nothing is discarded.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|         17|         11|        150|     8431.000000|         11|00:02:23|   NA|  NA|    NA|
+|x|         15|         11|        150|     10958.00000|         17|00:01:46|-0.53|0.24|1.4185|
+|x|         12|         11|         70|     11461.33333|         23|00:01:10|-0.05|0.30|0.9946|
+|x|          9|         11|        150|     13280.25000|         29|00:01:57|-0.14|0.15|1.0911|
+|=|          2|         11|        150|     14183.60000|         35|00:01:50|-0.10|0.12|1.0235|
+|=|         16|         11|        150|     13849.33333|         41|00:01:12|-0.07|0.11|1.0042|
+|=|          5|         11|        150|     13496.42857|         47|00:01:12|+0.03|0.17|0.9570|
+|=|          1|         11|        150|     12940.25000|         53|00:01:55|+0.05|0.17|0.9323|
+|-|         13|          8|        150|     13130.00000|         59|00:01:11|+0.01|0.12|0.8567|
+|=|          7|          8|        150|     13023.10000|         62|00:01:46|-0.02|0.08|0.8828|
+|=|          8|          8|        150|     12875.18182|         65|00:01:07|+0.01|0.10|0.8458|
+|=|          4|          8|        180|     13380.50000|         68|00:01:14|+0.05|0.13|0.8118|
+|=|          3|          8|        150|     13094.23077|         71|00:01:51|+0.01|0.08|0.8670|
+|=|         10|          8|        180|     13442.71429|         74|00:01:12|+0.03|0.10|0.8553|
+|=|         11|          8|        150|     13582.53333|         77|00:01:46|+0.02|0.09|0.8584|
+|=|         14|          8|        150|     13491.75000|         80|00:01:50|-0.01|0.06|0.8751|
+|=|          6|          8|        150|     13281.35294|         83|00:01:50|-0.02|0.04|0.8909|
+|=|         18|          8|        150|     12953.94444|         91|00:02:21|-0.01|0.05|0.8792|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:         150    mean value:      12953.94444
+Description of the best-so-far configuration:
+    .ID. temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb .PARENT.
+150  150        9543 0.955          1           3            4             2       0.794         0.251      0.609        0.032         0.102      139
+
+# 2025-11-19 07:22:26 CET: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb
+150        9543 0.955          1           3            4             2       0.794         0.251      0.609        0.032         0.102
+180        8428 0.903          1           3            5             3       0.967         0.092      0.482        0.064         0.219
+165        8268 0.881          2           3            5             3       0.970         0.232      0.535        0.090         0.191
+70         8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241
+153        8533 0.941          1           3            4             2       0.713         0.537      0.783        0.049         0.040
+# 2025-11-19 07:22:26 CET: Iteration 7 of 7
+# experimentsUsed: 1471
+# remainingBudget: 29
+# currentBudget: 29
+# nbConfigurations: 6
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . All alive configurations are elite and nothing is discarded.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|         19|          6|        180|     8429.000000|          6|00:01:10|   NA|  NA|    NA|
+|x|          7|          6|        180|     10262.50000|          7|00:01:43|-0.77|0.11|1.3242|
+|x|          9|          6|        153|     13038.66667|          8|00:01:56|-0.28|0.15|0.9700|
+|x|         11|          6|        153|     13651.75000|          9|00:01:45|+0.00|0.25|0.7403|
+|=|         17|          6|        150|     12617.00000|         10|00:01:11|+0.06|0.25|0.7947|
+|=|         10|          6|        150|     13518.83333|         11|00:01:12|+0.04|0.20|0.8009|
+|=|          6|          6|        150|     13004.00000|         12|00:01:52|-0.00|0.14|0.8583|
+|=|         18|          6|        150|     12302.00000|         13|00:01:10|+0.01|0.13|0.8351|
+|=|          3|          6|        150|     12002.00000|         14|00:01:49|+0.05|0.16|0.8186|
+|=|          8|          6|        150|     11941.40000|         15|00:01:08|-0.00|0.10|0.8338|
+|=|         12|          6|        150|     11995.90909|         16|00:01:08|-0.03|0.06|0.8406|
+|=|          1|          6|        150|     11750.16667|         17|00:01:53|-0.04|0.05|0.8540|
+|=|          5|          6|        150|     11721.61538|         18|00:01:07|-0.01|0.07|0.8261|
+|=|         16|          6|         70|     11714.71429|         19|00:01:06|-0.00|0.07|0.8345|
+|=|         14|          6|        165|     11712.86667|         20|00:01:49|-0.00|0.06|0.8379|
+|=|         13|          6|        165|     11896.25000|         21|00:01:08|+0.02|0.08|0.8141|
+|=|          2|          6|        180|     12296.05882|         22|00:01:47|+0.03|0.08|0.8149|
+|=|          4|          6|        180|     12668.05556|         23|00:01:10|+0.02|0.08|0.8085|
+|=|         15|          6|        180|     12715.73684|         24|00:01:43|+0.03|0.08|0.8076|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:         180    mean value:      12715.73684
+Description of the best-so-far configuration:
+    .ID. temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb .PARENT.
+180  180        8428 0.903          1           3            5             3       0.967         0.092      0.482        0.064         0.219      165
+
+# 2025-11-19 07:50:22 CET: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb
+180        8428 0.903          1           3            5             3       0.967         0.092      0.482        0.064         0.219
+150        9543 0.955          1           3            4             2       0.794         0.251      0.609        0.032         0.102
+165        8268 0.881          2           3            5             3       0.970         0.232      0.535        0.090         0.191
+70         8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241
+153        8533 0.941          1           3            4             2       0.713         0.537      0.783        0.049         0.040
+# 2025-11-19 07:50:22 CET: Stopped because there is not enough budget left to race more than the minimum (5).
+# You may either increase the budget or set 'minNbSurvival' to a lower value.
+# Iteration: 8
+# nbIterations: 8
+# experimentsUsed: 1495
+# timeUsed: 0
+# remainingBudget: 5
+# currentBudget: 5
+# number of elites: 5
+# nbConfigurations: 5
+# Total CPU user time: 154535.4, CPU sys time: 163.343, Wall-clock time: 25152.42
+# 2025-11-19 07:50:22 CET: Starting post-selection:
+# Configurations selected: 180, 150, 165, 70, 153.
+# Pending instances: 0, 0, 0, 0, 0.
+# 2025-11-19 07:50:22 CET: seed: 1323404914
+# Configurations: 5
+# Available experiments: 5
+# minSurvival: 1
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . All alive configurations are elite and nothing is discarded.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|.|         15|          5|         70|     13411.00000|          0|00:00:00|   NA|  NA|    NA|
+|.|         19|          5|         70|     10923.00000|          0|00:00:00|-0.30|0.35|0.8673|
+|.|          6|          5|         70|     10487.33333|          0|00:00:00|-0.13|0.24|0.8372|
+|.|          5|          5|         70|     10710.25000|          0|00:00:00|+0.00|0.25|0.7318|
+|.|         14|          5|         70|     10999.80000|          0|00:00:00|-0.16|0.07|0.9163|
+|.|          9|          5|         70|     12289.33333|          0|00:00:00|-0.11|0.07|0.9179|
+|.|          2|          5|         70|     13081.42857|          0|00:00:00|-0.13|0.03|0.9235|
+|.|         16|          5|         70|     12906.87500|          0|00:00:00|-0.11|0.03|0.8946|
+|.|          3|          5|         70|     12541.22222|          0|00:00:00|-0.09|0.03|0.8617|
+|.|         18|          5|         70|     12016.50000|          0|00:00:00|-0.09|0.02|0.8765|
+|.|          7|          5|         70|     12035.81818|          0|00:00:00|-0.08|0.02|0.8602|
+|.|         10|          5|         70|     12535.75000|          0|00:00:00|-0.08|0.01|0.8699|
+|.|          8|          5|         70|     12447.69231|          0|00:00:00|-0.08|0.00|0.8621|
+|.|          1|          5|         70|     12207.35714|          0|00:00:00|-0.07|0.00|0.8571|
+|.|          4|          5|         70|     12660.46667|          0|00:00:00|-0.07|0.01|0.8482|
+|.|         11|          5|         70|     12840.00000|          0|00:00:00|-0.06|0.01|0.8474|
+|.|         17|          5|         70|     12581.23529|          0|00:00:00|-0.04|0.02|0.8386|
+|.|         13|          5|         70|     12695.83333|          0|00:00:00|-0.04|0.02|0.8276|
+|.|         12|          5|         70|     12687.21053|          0|00:00:00|-0.03|0.02|0.8204|
+|=|         20|          5|        150|     12738.00000|          5|00:01:47|-0.02|0.03|0.8215|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:         150    mean value:      12738.00000
+Description of the best-so-far configuration:
+    .ID. temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb .PARENT.
+150  150        9543 0.955          1           3            4             2       0.794         0.251      0.609        0.032         0.102      139
+
+# 2025-11-19 07:52:10 CET: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb
+150        9543 0.955          1           3            4             2       0.794         0.251      0.609        0.032         0.102
+165        8268 0.881          2           3            5             3       0.970         0.232      0.535        0.090         0.191
+180        8428 0.903          1           3            5             3       0.967         0.092      0.482        0.064         0.219
+70         8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241
+153        8533 0.941          1           3            4             2       0.713         0.537      0.783        0.049         0.040
+# Total CPU user time: 155077.3, CPU sys time: 163.716, Wall-clock time: 25260.42
+# Best configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    temperature alpha twDaysMove twShiftMove machDaysMove machShiftMove shiftTwProb shiftMachProb swapTwProb swapMachProb shiftDaysProb
+150        9543 0.955          1           3            4             2       0.794         0.251      0.609        0.032         0.102
+165        8268 0.881          2           3            5             3       0.970         0.232      0.535        0.090         0.191
+180        8428 0.903          1           3            5             3       0.967         0.092      0.482        0.064         0.219
+70         8948 0.908          1           3            5             3       0.845         0.052      0.478        0.123         0.241
+153        8533 0.941          1           3            4             2       0.713         0.537      0.783        0.049         0.040
+# Best configurations as commandlines (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+150 -temp 9543 -a 0.955 -tdm 1 -tsm 3 -mdm 4 -msm 2 -sht 0.794 -shm 0.251 -swt 0.609 -swm 0.032 -shd 0.102
+165 -temp 8268 -a 0.881 -tdm 2 -tsm 3 -mdm 5 -msm 3 -sht 0.97 -shm 0.232 -swt 0.535 -swm 0.09 -shd 0.191
+180 -temp 8428 -a 0.903 -tdm 1 -tsm 3 -mdm 5 -msm 3 -sht 0.967 -shm 0.092 -swt 0.482 -swm 0.064 -shd 0.219
+70  -temp 8948 -a 0.908 -tdm 1 -tsm 3 -mdm 5 -msm 3 -sht 0.845 -shm 0.052 -swt 0.478 -swm 0.123 -shd 0.241
+153 -temp 8533 -a 0.941 -tdm 1 -tsm 3 -mdm 4 -msm 2 -sht 0.713 -shm 0.537 -swt 0.783 -swm 0.049 -shd 0.04
+
+
+# Testing of elite configurations: 1 
+# Testing iteration configurations: FALSE 
+# 2025-11-19 07:52:10 CET: No test instances, skip testing
