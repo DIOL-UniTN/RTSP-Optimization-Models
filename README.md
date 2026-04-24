@@ -1,6 +1,6 @@
 # RTSP Optimization
 
-This repository contains the code, benchmark instances, and supplementary material for the paper _Comparing Optimization Models for Radiotherapy Scheduling_.
+This repository contains the code, benchmark instances, and supplementary material for the pre-print paper _Comparing Optimization Models for Radiotherapy Scheduling_.
 
 The repository includes:
 
@@ -29,8 +29,6 @@ RTSP_optimization/
 ├── batch_CG_CPLEX.py           # Daily batch column generation with CPLEX Python API
 ├── environment.yml
 ├── environment_CPLEX.yml
-├── _MIC__online_heuristic_modified_bpp.pdf
-└── submission_71_SupplementaryMaterials.pdf
 ```
 
 ## Installation
