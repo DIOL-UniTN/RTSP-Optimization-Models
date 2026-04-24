@@ -3,3 +3,9 @@ __pycache__/*
 solutions_bak/*
 */__pycache__/*
 */.DS_Store
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
