@@ -1,4 +1,4 @@
-# RTSP Optimization
+# Comparing Optimization Models for Radiotherapy Scheduling
 
 This repository contains the code, benchmark instances, and supplementary material for the pre-print paper _Comparing Optimization Models for Radiotherapy Scheduling_.
 
